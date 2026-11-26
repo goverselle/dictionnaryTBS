@@ -373,10 +373,21 @@ def _split_primitive(word):
     return tokens
 
 
+def _entree_de(word, decomp_map):
+    """Entrée du dictionnaire désignée par un fondateur : le mot lui-même, ou l'adjectif
+    sans sa copule (ÊTRE ATTENTIF → ATTENTIF, ÊTRE BEAU → BEAU)."""
+    if word in decomp_map:
+        return word
+    if word.startswith("ÊTRE ") and word[5:].strip() in decomp_map:
+        return word[5:].strip()
+    return None
+
+
 def _render_decomp_node(word, decomp_map, op_map, visited, depth, max_depth=6):
     if not word:
         return ''
-    is_entry = word in decomp_map
+    cle = _entree_de(word, decomp_map)
+    is_entry = cle is not None
     classes = ["tree-label"]
     if is_entry:
         classes.append("tree-label--entry")
@@ -384,13 +395,13 @@ def _render_decomp_node(word, decomp_map, op_map, visited, depth, max_depth=6):
         classes.append("tree-label--primitive")
     attrs = f' class="{" ".join(classes)}"'
     if is_entry:
-        attrs += f' data-entry="{word}"'
+        attrs += f' data-entry="{cle}"'
     label = f'<span{attrs}>{word}</span>'
 
-    if is_entry and word not in visited and depth < max_depth:
-        f1, f2 = decomp_map[word]
-        v2 = visited | {word}
-        op = op_map.get(word, "")
+    if is_entry and cle not in visited and depth < max_depth:
+        f1, f2 = decomp_map[cle]
+        v2 = visited | {cle}
+        op = op_map.get(cle, "")
         op_attr = f' data-op="{op}"' if op else ''
         children = (
             f'<ul{op_attr}>'
@@ -478,7 +489,7 @@ def _render_decomp_tree(entry, aspect_item, decomp_map, op_map):
     f2 = aspect_item.get("fondateur2", "")
 
     def _decomposable(w):
-        return bool(w) and (w in decomp_map or len(_split_primitive(w)) >= 2)
+        return bool(w) and (_entree_de(w, decomp_map) is not None or len(_split_primitive(w)) >= 2)
 
     if not _decomposable(f1) and not _decomposable(f2):
         return ""
