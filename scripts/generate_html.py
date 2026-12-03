@@ -693,7 +693,10 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                     html += '</tr></thead>\n<tbody>\n'
                     for row in v["tableau"]:
                         cls = f' class="{row["classe"]}"' if row.get("classe") else ""
-                        html += f'<tr{cls}>' + "".join(f"<td>{c}</td>" for c in row["cellules"]) + '</tr>\n'
+                        cells = list(row["cellules"])
+                        if row.get("aspect"):
+                            cells[1] += f'<span class="verif-aspect">{colorize_formula(row["aspect"])}</span>'
+                        html += f'<tr{cls}>' + "".join(f"<td>{c}</td>" for c in cells) + '</tr>\n'
                     html += '</tbody></table></div>\n'
                 for par in v.get("conclusion", []):
                     html += f'<p>{par}</p>\n'

@@ -1264,10 +1264,10 @@ html, body {
 
 .verif-aspect {
     display: block;
-    margin-top: 0.15rem;
-    font-size: 0.56rem;
-    letter-spacing: 0.04em;
-    color: var(--fg-dim);
+    margin-top: 0.2rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.02em;
+    color: var(--fg);
 }
 
 /* ======================== BOUTON MODIFIER ======================== */

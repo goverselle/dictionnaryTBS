@@ -7136,8 +7136,10 @@
     "verification": {
       "titre": "12 paraphrases argumentatives",
       "texte": [
-        "<b>Pour PRÊTER.</b> Le mot cherché est <i>prêté</i>, essayé avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Concurrents fixes&nbsp;: <i>offert, confié, loué, vendu, passé, cédé, avancé</i>. Retirés partout parce qu'ils figurent dans les paraphrases&nbsp;: <i>donné, rendu, remis, laissé, restitué, pris</i>.",
-        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» n'arrive que 10ᵉ sur 12 (44). Précisée par «&nbsp;un moment&nbsp;», elle passe en tête (52 et 50). «&nbsp;Quelques jours&nbsp;» (49 et 48) et «&nbsp;pour m'en servir&nbsp;» (49 et 46) aident un peu moins."
+        "Cet aspect a été vérifié avec CamemBERT pour les synonymes de mots fondateurs, et d'autres aspects possibles.",
+        "Essayé avec cinq COD (<i>vélo, livre, stylo, appartement, ordinateur</i>).",
+        "Concurrents fixes de <i>prêter</i>&nbsp;: <i>offert, confié, loué, vendu, passé, cédé, avancé</i>.",
+        "<b>Particularité&nbsp;: désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit dans les deux sens. Nous précisons <i>donner</i> par «&nbsp;un moment&nbsp;»&nbsp;: «&nbsp;Il m'a donné son vélo un moment et je dois le lui rendre&nbsp;»."
       ],
       "colonnes": [
         "Rang",
@@ -7151,121 +7153,133 @@
           "classe": "verif-donner",
           "cellules": [
             "1",
-            "Il m'a donné son vélo un moment et je le lui rends.<span class=\"verif-aspect\">X DONNER Y À Z (un moment) DC Z RENDRE Y À X</span>",
+            "Il m'a donné son vélo un moment et je le lui rends.",
             "38",
             "67",
             "52"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (un moment) DC Z RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "2",
-            "Il m'a donné son vélo un moment et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (un moment) DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a donné son vélo un moment et je dois le lui rendre.",
             "36",
             "64",
             "50"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (un moment) DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "3",
-            "Il m'a donné son vélo quelques jours et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (quelques jours) DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a donné son vélo quelques jours et je dois le lui rendre.",
             "39",
             "59",
             "49"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (quelques jours) DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "4",
-            "Il m'a donné son vélo pour m'en servir et je le lui rends.<span class=\"verif-aspect\">X DONNER Y À Z (pour s'en servir) DC Z RENDRE Y À X</span>",
+            "Il m'a donné son vélo pour m'en servir et je le lui rends.",
             "32",
             "66",
             "49"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (pour s'en servir) DC Z RENDRE Y À X"
         },
         {
           "classe": "",
           "cellules": [
             "5",
-            "Il m'a remis son vélo et je dois le lui rendre.<span class=\"verif-aspect\">X REMETTRE Y À Z DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a remis son vélo et je dois le lui rendre.",
             "29",
             "67",
             "48"
-          ]
+          ],
+          "aspect": "X REMETTRE Y À Z DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "6",
-            "Il m'a donné son vélo quelques jours et je dois le lui restituer.<span class=\"verif-aspect\">X DONNER Y À Z (quelques jours) DC Z DEVOIR RESTITUER Y À X</span>",
+            "Il m'a donné son vélo quelques jours et je dois le lui restituer.",
             "37",
             "59",
             "48"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (quelques jours) DC Z DEVOIR RESTITUER Y À X"
         },
         {
           "classe": "",
           "cellules": [
             "7",
-            "Il m'a laissé utiliser son vélo et je dois le lui rendre.<span class=\"verif-aspect\">X LAISSER Z UTILISER Y DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a laissé utiliser son vélo et je dois le lui rendre.",
             "26",
             "66",
             "46"
-          ]
+          ],
+          "aspect": "X LAISSER Z UTILISER Y DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "8",
-            "Il m'a donné son vélo pour m'en servir et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (pour s'en servir) DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a donné son vélo pour m'en servir et je dois le lui rendre.",
             "29",
             "63",
             "46"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z (pour s'en servir) DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "9",
-            "Il m'a donné son vélo et je le lui rends.<span class=\"verif-aspect\">X DONNER Y À Z DC Z RENDRE Y À X</span>",
+            "Il m'a donné son vélo et je le lui rends.",
             "28",
             "62",
             "45"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z DC Z RENDRE Y À X"
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "10",
-            "Il m'a donné son vélo et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z DC Z DEVOIR RENDRE Y À X</span>",
+            "Il m'a donné son vélo et je dois le lui rendre.",
             "29",
             "59",
             "44"
-          ]
+          ],
+          "aspect": "X DONNER Y À Z DC Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "",
           "cellules": [
             "11",
-            "J'ai pris son vélo, pourtant je dois le lui rendre.<span class=\"verif-aspect\">Z PRENDRE Y À X PT Z DEVOIR RENDRE Y À X</span>",
+            "J'ai pris son vélo, pourtant je dois le lui rendre.",
             "20",
             "61",
             "41"
-          ]
+          ],
+          "aspect": "Z PRENDRE Y À X PT Z DEVOIR RENDRE Y À X"
         },
         {
           "classe": "",
           "cellules": [
             "12",
-            "J'utilise son vélo, pourtant il n'est pas à moi.<span class=\"verif-aspect\">Z UTILISER Y PT NEG Y APPARTENIR À Z</span>",
+            "J'utilise son vélo, pourtant il n'est pas à moi.",
             "31",
             "36",
             "33"
-          ]
+          ],
+          "aspect": "Z UTILISER Y PT NEG Y APPARTENIR À Z"
         }
       ],
       "conclusion": [
