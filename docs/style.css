@@ -1206,6 +1206,61 @@ html, body {
     margin-right: 0.5rem;
 }
 
+/* ======================== VÉRIFICATION (CamemBERT) ======================== */
+
+.verif {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    font-size: 0.72rem;
+    color: var(--fg);
+    background: #fafafa;
+}
+
+.verif summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.verif-label {
+    font-size: 0.55rem;
+    font-weight: 700;
+    color: #fff;
+    background: #2a4f7a;
+    padding: 0.08rem 0.35rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-right: 0.5rem;
+}
+
+.verif p { margin: 0.6rem 0; line-height: 1.5; }
+
+.verif-scroll { overflow-x: auto; }
+
+.verif-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.68rem;
+    margin: 0.5rem 0;
+}
+
+.verif-table th, .verif-table td {
+    padding: 0.2rem 0.4rem;
+    border-bottom: 1px solid #e2e2e2;
+    text-align: right;
+}
+
+.verif-table th:nth-child(2), .verif-table td:nth-child(2) { text-align: left; }
+
+.verif-table th {
+    border-bottom: 1.5px solid #333;
+    font-weight: 600;
+}
+
+.verif-table tr.verif-temoin td { font-style: italic; background: #eef2f7; }
+.verif-table tr.verif-donner td:nth-child(2) { color: #8a3b12; }
+.verif-table tr.verif-pret td { color: #999; }
+
 /* ======================== BOUTON MODIFIER ======================== */
 
 .entry-toolbar {
