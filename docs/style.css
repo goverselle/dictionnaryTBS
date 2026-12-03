@@ -1262,6 +1262,14 @@ html, body {
 .verif-table tr.verif-donner td { background: var(--bg-aspect); }
 .verif-table tr.verif-pret td { color: var(--fg-dim); }
 
+.verif-aspect {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.56rem;
+    letter-spacing: 0.04em;
+    color: var(--fg-dim);
+}
+
 /* ======================== BOUTON MODIFIER ======================== */
 
 .entry-toolbar {
