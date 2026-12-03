@@ -101,6 +101,47 @@
         </div>
     </div>
 
+    <!-- MODAL MÉTHODE CAMEMBERT -->
+    <div class="modal-overlay" id="verif-ref-overlay">
+        <div class="modal modal--carre-ref">
+            <div class="modal-header">
+                <span class="modal-title">Vérification par CamemBERT — méthode</span>
+                <button class="modal-close" id="verif-ref-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="carre-ref-note">
+                    On vérifie qu'un aspect fait bien trouver le mot de l'entrée. Chaque paraphrase
+                    de l'aspect est donnée au modèle de langue <strong>CamemBERT</strong>
+                    (versions <em>base</em> et <em>large</em>), qui doit retrouver le mot manquant&nbsp;:
+                    la paraphrase est placée soit avant le blanc («&nbsp;… : il me l'a ___.&nbsp;»),
+                    soit après («&nbsp;Il m'a ___ son vélo : …&nbsp;»). Chaque phrase est essayée
+                    avec plusieurs objets, et le score est la moyenne.
+                </p>
+                <p class="carre-ref-note">
+                    <strong>Le score</strong> est la part du mot de l'entrée parmi une liste fixe
+                    de concurrents, la même pour toutes les paraphrases. On ne compare pas la
+                    probabilité brute, qui dépend trop des mots présents dans la phrase.
+                </p>
+                <p class="carre-ref-note">
+                    <strong>Recopie.</strong> Le modèle tend à reproposer un mot déjà présent
+                    dans la phrase&nbsp;: après «&nbsp;il m'a donné…&nbsp;», il propose
+                    <em>donné</em>. Les mots qui figurent dans l'une des paraphrases sont donc
+                    retirés des concurrents <strong>pour toutes</strong> les paraphrases&nbsp;;
+                    les retirer seulement là où ils apparaissent avantagerait ces paraphrases.
+                    Une paraphrase qui contient le mot de l'entrée lui-même ne prouve rien.
+                </p>
+                <p class="carre-ref-note">
+                    <strong>Témoin.</strong> Une phrase sans paraphrase («&nbsp;C'est son vélo :
+                    il me l'a ___.&nbsp;») donne ce que le modèle propose sans aide. Une
+                    paraphrase ne compte que par ce qu'elle ajoute à ce niveau de base.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-pill btn-pill--dim" id="verif-ref-dismiss">Fermer</button>
+            </div>
+        </div>
+    </div>
+
     <!-- MODAL RÉFÉRENCE CARRÉ -->
     <div class="modal-overlay" id="carre-ref-overlay">
         <div class="modal modal--carre-ref">
@@ -634,6 +675,12 @@
                 });
                 return;
             }
+            var verifBtn = e.target.closest('.btn-verif-info');
+            if (verifBtn) {
+                e.preventDefault();
+                document.getElementById('verif-ref-overlay').classList.add('modal-overlay--open');
+                return;
+            }
             var decompBtn = e.target.closest('.btn-decomp-info');
             if (decompBtn) {
                 document.getElementById('decomp-ref-overlay').classList.add('modal-overlay--open');
@@ -666,6 +713,17 @@
         });
         carreRefOverlay.addEventListener('click', function (e) {
             if (e.target === carreRefOverlay) carreRefOverlay.classList.remove('modal-overlay--open');
+        });
+
+        // Fermeture modale méthode CamemBERT
+        var verifRefOverlay = document.getElementById('verif-ref-overlay');
+        ['verif-ref-close', 'verif-ref-dismiss'].forEach(function (id) {
+            document.getElementById(id).addEventListener('click', function () {
+                verifRefOverlay.classList.remove('modal-overlay--open');
+            });
+        });
+        verifRefOverlay.addEventListener('click', function (e) {
+            if (e.target === verifRefOverlay) verifRefOverlay.classList.remove('modal-overlay--open');
         });
 
         // Fermeture modale décomposition

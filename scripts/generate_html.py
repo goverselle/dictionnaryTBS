@@ -676,21 +676,20 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                         html += f'<div class="qb-source">Lexicalisé par : {links}</div>\n'
                     html += '</div>\n'
 
-            # Nota bene
-            if entry.get("nb"):
-                html += f'<div class="nb"><span class="nb-label">NB</span> {entry["nb"]}</div>\n'
-
             # Vérification par un modèle de langue (CamemBERT)
             v = entry.get("verification")
             if v:
-                html += '<details class="verif">\n'
-                html += f'<summary><span class="verif-label">Vérification</span> {v["titre"]}</summary>\n'
+                html += '<div class="section-title">Vérification par CamemBERT</div>\n'
+                html += '<details class="collapsible verif">\n'
+                html += (f'<summary class="collapsible-toggle">{v["titre"]}'
+                         '<button class="section-info btn-verif-info" '
+                         'title="Méthode de la vérification">?</button></summary>\n')
+                html += '<div class="verif-corps">\n'
                 for par in v.get("texte", []):
                     html += f'<p>{par}</p>\n'
                 if v.get("tableau"):
-                    cols = v["colonnes"]
                     html += '<div class="verif-scroll"><table class="verif-table">\n<thead><tr>'
-                    html += "".join(f"<th>{c}</th>" for c in cols)
+                    html += "".join(f"<th>{c}</th>" for c in v["colonnes"])
                     html += '</tr></thead>\n<tbody>\n'
                     for row in v["tableau"]:
                         cls = f' class="{row["classe"]}"' if row.get("classe") else ""
@@ -698,7 +697,12 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                     html += '</tbody></table></div>\n'
                 for par in v.get("conclusion", []):
                     html += f'<p>{par}</p>\n'
-                html += '</details>\n'
+                html += '</div>\n</details>\n'
+
+            # Nota bene
+            if entry.get("nb"):
+                html += f'<div class="nb"><span class="nb-label">NB</span> {entry["nb"]}</div>\n'
+
 
             html += '</div>\n'
     

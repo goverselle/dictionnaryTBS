@@ -7134,19 +7134,18 @@
     "template_syntaxique": "X PRÊTER Y À Z",
     "updated": "2026-12-03",
     "verification": {
-      "titre": "par CamemBERT : 49 paraphrases de l'aspect",
+      "titre": "46 paraphrases de l'aspect",
       "texte": [
-        "<b>Méthode.</b> On donne chaque paraphrase à CamemBERT (modèles <i>base</i> et <i>large</i>), qui doit trouver le verbe manquant, la paraphrase étant placée avant ou après le blanc : « Il m'a donné son vélo et je dois le lui rendre : il me l'a ___. » et « Il m'a ___ son vélo : il m'a donné son vélo et je dois le lui rendre. » Chaque phrase est essayée avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Le score est la part de <i>prêté</i> parmi neuf concurrents fixes (<i>offert, vendu, cédé, avancé, transmis, fourni, envoyé, apporté, échangé</i>), en moyenne sur les cinq objets.",
-        "<b>Précautions.</b> Le modèle recopie les verbes déjà présents dans la phrase : après « il m'a donné… », il propose <i>donné</i>. Les verbes qui figurent dans l'une des paraphrases (<i>donné, rendu, remis, laissé, restitué, pris, passé, confié, loué</i>) sont donc retirés des concurrents pour toutes les phrases : chaque paraphrase est jugée face aux mêmes rivaux. Une phrase témoin sans paraphrase (« C'est son vélo : il me l'a ___. », « Il m'a ___ son vélo. ») donne le niveau de base, 38. Une paraphrase ne compte que par ce qu'elle ajoute à ce niveau.",
-        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens : offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir : la paraphrase littérale « Il m'a donné son vélo et je dois le lui rendre » obtient 39, au niveau du témoin (36ᵉ sur 44). Il a fallu préciser le transfert temporaire : « un moment », « quelques jours », « pour m'en servir » remontent le score à 44–51. Les correctifs qui nient le don sans dire le transfert (« pas pour de bon », « je ne le garde pas ») restent sous le témoin, et « Ce n'est pas un cadeau, je dois le lui rendre » tombe à 11 : le mot <i>cadeau</i> attire <i>offert</i>, même nié. En tête viennent les paraphrases qui disent le transfert sans <i>donner</i> : « mettre à disposition », « autoriser à se servir », « avoir pour quelques jours »."
+        "<b>Pour PRÊTER.</b> Le mot cherché est <i>prêté</i>, essayé avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Concurrents fixes&nbsp;: <i>offert, vendu, cédé, avancé, transmis, fourni, envoyé, apporté, échangé</i>. Retirés partout parce qu'ils figurent dans les paraphrases&nbsp;: <i>donné, rendu, remis, laissé, restitué, pris, passé, confié, loué</i>. Niveau du témoin&nbsp;: 38.",
+        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» obtient 39, au niveau du témoin (33ᵉ sur 41). Il a fallu préciser le transfert temporaire&nbsp;: «&nbsp;un moment&nbsp;», «&nbsp;quelques jours&nbsp;», «&nbsp;pour m'en servir&nbsp;» remontent le score à 44–51. Les correctifs qui nient le don sans dire le transfert («&nbsp;pas pour de bon&nbsp;», «&nbsp;je ne le garde pas&nbsp;») restent sous le témoin, et «&nbsp;Ce n'est pas un cadeau, je dois le lui rendre&nbsp;» tombe à 11&nbsp;: le mot <i>cadeau</i> attire <i>offert</i>, même nié. En tête viennent les paraphrases qui disent le transfert sans <i>donner</i>&nbsp;: «&nbsp;autoriser à se servir&nbsp;», «&nbsp;avoir pour quelques jours&nbsp;», «&nbsp;passer pour quelques jours&nbsp;»."
       ],
       "colonnes": [
         "Rang",
         "Paraphrase",
-        "base, avant",
-        "base, après",
-        "large, avant",
-        "large, après",
+        "Base<br>avant",
+        "Base<br>après",
+        "Large<br>avant",
+        "Large<br>après",
         "Moy."
       ],
       "tableau": [
@@ -7154,432 +7153,396 @@
           "classe": "",
           "cellules": [
             "1",
-            "Il a mis son vélo à ma disposition pour la semaine.",
-            "58",
-            "62",
-            "85",
-            "85",
-            "<b>73</b>"
+            "Il m'a autorisé à me servir de son vélo.",
+            "25",
+            "72",
+            "71",
+            "80",
+            "62"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "2",
-            "Il m'a autorisé à me servir de son vélo.",
-            "25",
-            "72",
-            "71",
-            "80",
-            "<b>62</b>"
+            "J'ai son vélo pour quelques jours.",
+            "69",
+            "60",
+            "57",
+            "55",
+            "60"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "3",
-            "J'ai son vélo pour quelques jours.",
+            "Il m'a passé son vélo pour quelques jours.",
+            "50",
+            "59",
+            "59",
             "69",
-            "60",
-            "57",
-            "55",
-            "<b>60</b>"
+            "59"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "4",
-            "Il m'a passé son vélo pour quelques jours.",
-            "50",
-            "59",
-            "59",
-            "69",
-            "<b>59</b>"
+            "Je me sers de son vélo en attendant qu'il en ait besoin.",
+            "39",
+            "54",
+            "71",
+            "73",
+            "59"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "5",
-            "Je me sers de son vélo en attendant qu'il en ait besoin.",
-            "39",
-            "54",
-            "71",
-            "73",
-            "<b>59</b>"
+            "Je lui ai emprunté son vélo.",
+            "28",
+            "29",
+            "75",
+            "98",
+            "58"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "6",
-            "Il a mis son vélo à ma disposition et je dois le lui rendre.",
-            "35",
-            "42",
-            "70",
-            "85",
-            "<b>58</b>"
+            "Je lui rapporte son vélo dès que j'ai fini.",
+            "33",
+            "53",
+            "75",
+            "59",
+            "55"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "7",
-            "Je lui ai emprunté son vélo.",
-            "28",
-            "29",
-            "75",
-            "98",
-            "<b>58</b>"
+            "Il m'a laissé utiliser son vélo et je dois le lui rendre.",
+            "26",
+            "39",
+            "67",
+            "86",
+            "55"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "8",
-            "Je lui rapporte son vélo dès que j'ai fini.",
-            "33",
-            "53",
-            "75",
-            "59",
-            "<b>55</b>"
+            "Il m'a confié son vélo le temps du week-end.",
+            "54",
+            "45",
+            "44",
+            "71",
+            "54"
           ]
         },
         {
-          "classe": "",
+          "classe": "verif-donner",
           "cellules": [
             "9",
-            "Il m'a laissé utiliser son vélo et je dois le lui rendre.",
-            "26",
-            "39",
-            "67",
-            "86",
-            "<b>55</b>"
+            "Il m'a donné son vélo un moment et je le lui rends.",
+            "38",
+            "38",
+            "66",
+            "62",
+            "51"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "10",
-            "Il m'a confié son vélo le temps du week-end.",
-            "54",
-            "45",
-            "44",
-            "71",
-            "<b>54</b>"
+            "Il m'a dépanné avec son vélo.",
+            "27",
+            "34",
+            "58",
+            "83",
+            "51"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "11",
-            "Il a mis son vélo à ma disposition et je dois le lui restituer.",
+            "Il m'a remis son vélo, à charge pour moi de le lui rendre.",
+            "26",
             "33",
-            "37",
-            "63",
-            "81",
-            "<b>53</b>"
-          ]
-        },
-        {
-          "classe": "verif-donner",
-          "cellules": [
-            "12",
-            "Il m'a donné son vélo un moment et je le lui rends.",
-            "38",
-            "38",
-            "66",
-            "62",
-            "<b>51</b>"
+            "73",
+            "69",
+            "50"
           ]
         },
         {
           "classe": "",
           "cellules": [
+            "12",
+            "Il me récupérera son vélo la semaine prochaine.",
+            "57",
+            "42",
+            "54",
+            "44",
+            "49"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
             "13",
-            "Il m'a dépanné avec son vélo.",
-            "27",
-            "34",
-            "58",
-            "83",
-            "<b>51</b>"
+            "Il m'a donné son vélo un moment et je dois le lui rendre.",
+            "35",
+            "32",
+            "62",
+            "66",
+            "49"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "14",
-            "Il m'a remis son vélo, à charge pour moi de le lui rendre.",
-            "26",
-            "33",
-            "73",
-            "69",
-            "<b>50</b>"
+            "Il m'a permis de prendre son vélo.",
+            "31",
+            "41",
+            "48",
+            "74",
+            "48"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "15",
-            "Il me récupérera son vélo la semaine prochaine.",
-            "57",
-            "42",
-            "54",
-            "44",
-            "<b>49</b>"
-          ]
-        },
-        {
-          "classe": "verif-donner",
-          "cellules": [
-            "16",
-            "Il m'a donné son vélo un moment et je dois le lui rendre.",
+            "J'utilise son vélo, mais il n'est pas à moi.",
             "35",
-            "32",
-            "62",
-            "66",
-            "<b>49</b>"
+            "42",
+            "40",
+            "74",
+            "48"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "17",
-            "Il m'a permis de prendre son vélo.",
+            "16",
+            "J'ai pris son vélo, pourtant je dois le lui rendre.",
+            "18",
             "31",
-            "41",
-            "48",
-            "74",
-            "<b>48</b>"
+            "61",
+            "80",
+            "47"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "17",
+            "Il m'a donné son vélo provisoirement.",
+            "60",
+            "29",
+            "49",
+            "52",
+            "47"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "18",
-            "J'utilise son vélo, mais il n'est pas à moi.",
-            "35",
-            "42",
-            "40",
-            "74",
-            "<b>48</b>"
+            "Il m'a dit que je pouvais prendre son vélo quelques jours.",
+            "23",
+            "53",
+            "62",
+            "50",
+            "47"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "19",
-            "J'ai pris son vélo, pourtant je dois le lui rendre.",
-            "18",
-            "31",
-            "61",
-            "80",
-            "<b>47</b>"
+            "J'utilise son vélo, pourtant il n'est pas à moi.",
+            "33",
+            "46",
+            "36",
+            "72",
+            "47"
           ]
         },
         {
-          "classe": "verif-donner",
+          "classe": "",
           "cellules": [
             "20",
-            "Il m'a donné son vélo provisoirement.",
-            "60",
-            "29",
-            "49",
-            "52",
-            "<b>47</b>"
+            "Il m'a remis son vélo et je dois le lui rendre.",
+            "28",
+            "20",
+            "70",
+            "65",
+            "46"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "21",
-            "Il m'a dit que je pouvais prendre son vélo quelques jours.",
-            "23",
-            "53",
-            "62",
-            "50",
-            "<b>47</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "22",
-            "J'utilise son vélo, pourtant il n'est pas à moi.",
-            "33",
-            "46",
-            "36",
-            "72",
-            "<b>47</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "23",
-            "Il m'a remis son vélo et je dois le lui rendre.",
-            "28",
-            "20",
-            "70",
-            "65",
-            "<b>46</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "24",
             "Il m'a filé son vélo, je dois le lui ramener.",
             "16",
             "14",
             "74",
             "78",
-            "<b>46</b>"
+            "46"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "22",
+            "Il m'a donné son vélo pour m'en servir et je le lui rends.",
+            "33",
+            "26",
+            "65",
+            "59",
+            "46"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "23",
+            "Il m'a donné son vélo quelques jours et je dois le lui restituer.",
+            "37",
+            "31",
+            "58",
+            "54",
+            "45"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "24",
+            "Il m'a donné son vélo quelques jours et je dois le lui rendre.",
+            "36",
+            "30",
+            "55",
+            "57",
+            "45"
           ]
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "25",
-            "Il m'a donné son vélo pour m'en servir et je le lui rends.",
-            "33",
-            "26",
-            "65",
-            "59",
-            "<b>46</b>"
+            "Il m'a donné son vélo pour m'en servir et je dois le lui rendre.",
+            "29",
+            "22",
+            "61",
+            "63",
+            "44"
           ]
         },
         {
-          "classe": "verif-donner",
+          "classe": "",
           "cellules": [
             "26",
-            "Il m'a donné son vélo quelques jours et je dois le lui restituer.",
-            "37",
-            "31",
-            "58",
-            "54",
-            "<b>45</b>"
+            "Il m'a laissé utiliser son vélo, mais il reste à lui.",
+            "32",
+            "47",
+            "25",
+            "66",
+            "43"
           ]
         },
         {
           "classe": "verif-donner",
           "cellules": [
             "27",
-            "Il m'a donné son vélo quelques jours et je dois le lui rendre.",
-            "36",
-            "30",
-            "55",
-            "57",
-            "<b>45</b>"
-          ]
-        },
-        {
-          "classe": "verif-donner",
-          "cellules": [
-            "28",
-            "Il m'a donné son vélo pour m'en servir et je dois le lui rendre.",
-            "29",
-            "22",
-            "61",
-            "63",
-            "<b>44</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "29",
-            "Il m'a laissé utiliser son vélo, mais il reste à lui.",
-            "32",
-            "47",
-            "25",
-            "66",
-            "<b>43</b>"
-          ]
-        },
-        {
-          "classe": "verif-donner",
-          "cellules": [
-            "30",
             "Il m'a donné son vélo et je le lui rends.",
             "29",
             "24",
             "60",
             "52",
-            "<b>41</b>"
+            "41"
           ]
         },
         {
           "classe": "verif-donner",
           "cellules": [
-            "31",
+            "28",
             "Il m'a donné son vélo pour la semaine, gratuitement.",
             "34",
             "26",
             "64",
             "40",
-            "<b>41</b>"
+            "41"
           ]
         },
         {
           "classe": "verif-donner",
           "cellules": [
-            "32",
+            "29",
             "Il m'a donné son vélo à condition que je le lui rende.",
             "15",
             "31",
             "65",
             "51",
-            "<b>40</b>"
+            "40"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "33",
+            "30",
             "Il m'a rendu service en me laissant son vélo.",
             "25",
             "37",
             "55",
             "43",
-            "<b>40</b>"
+            "40"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "34",
+            "31",
             "Il ne m'a rien fait payer pour son vélo, mais je dois le lui rendre.",
             "13",
             "22",
             "60",
             "64",
-            "<b>40</b>"
+            "40"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "35",
+            "32",
             "Il m'a laissé son vélo jusqu'à dimanche.",
             "30",
             "28",
             "57",
             "44",
-            "<b>40</b>"
+            "40"
           ]
         },
         {
           "classe": "verif-donner",
           "cellules": [
-            "36",
+            "33",
             "Il m'a donné son vélo et je dois le lui rendre.",
             "29",
             "20",
             "57",
             "50",
-            "<b>39</b>"
+            "39"
           ]
         },
         {
@@ -7591,103 +7554,103 @@
             "46",
             "35",
             "37",
-            "<b>38</b>"
+            "38"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "37",
+            "34",
             "J'ai un vélo, mais c'est le sien.",
             "40",
             "21",
             "37",
             "37",
-            "<b>34</b>"
+            "34"
+          ]
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "35",
+            "J'ai le vélo de Paul en ce moment, il faut que je le lui rapporte.",
+            "16",
+            "44",
+            "47",
+            "19",
+            "31"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "36",
+            "Il m'a donné son vélo, mais je ne le garde pas.",
+            "37",
+            "21",
+            "29",
+            "35",
+            "31"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "37",
+            "Il m'a donné son vélo, mais pas pour de bon.",
+            "22",
+            "15",
+            "43",
+            "37",
+            "29"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "38",
-            "J'ai le vélo de Paul en ce moment, il faut que je le lui rapporte.",
+            "Ce vélo n'est pas à moi, il me l'a juste laissé.",
+            "14",
             "16",
-            "44",
-            "47",
-            "19",
-            "<b>31</b>"
+            "35",
+            "50",
+            "29"
           ]
         },
         {
-          "classe": "verif-donner",
+          "classe": "",
           "cellules": [
             "39",
-            "Il m'a donné son vélo, mais je ne le garde pas.",
-            "37",
-            "21",
-            "29",
-            "35",
-            "<b>31</b>"
+            "Il m'a laissé son vélo sans rien me demander.",
+            "20",
+            "16",
+            "31",
+            "43",
+            "27"
           ]
         },
         {
-          "classe": "verif-donner",
+          "classe": "",
           "cellules": [
             "40",
-            "Il m'a donné son vélo, mais pas pour de bon.",
-            "22",
-            "15",
-            "43",
-            "37",
-            "<b>29</b>"
+            "Il m'a fait confiance pour son vélo.",
+            "19",
+            "26",
+            "24",
+            "36",
+            "26"
           ]
         },
         {
           "classe": "",
           "cellules": [
             "41",
-            "Ce vélo n'est pas à moi, il me l'a juste laissé.",
-            "14",
-            "16",
-            "35",
-            "50",
-            "<b>29</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "42",
-            "Il m'a laissé son vélo sans rien me demander.",
-            "20",
-            "16",
-            "31",
-            "43",
-            "<b>27</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "43",
-            "Il m'a fait confiance pour son vélo.",
-            "19",
-            "26",
-            "24",
-            "36",
-            "<b>26</b>"
-          ]
-        },
-        {
-          "classe": "",
-          "cellules": [
-            "44",
             "Ce n'est pas un cadeau, je dois le lui rendre.",
             "1",
             "9",
             "17",
             "15",
-            "<b>11</b>"
+            "11"
           ]
         },
         {
@@ -7752,8 +7715,8 @@
         }
       ],
       "conclusion": [
-        "En brun : paraphrases avec <i>donner</i>. En gris : paraphrases qui contiennent <i>prêt</i> ou <i>prêté</i> ; leur score vient de la recopie du mot et ne prouve rien.",
-        "<b>Ce que montre la mesure.</b> Ce qui fait trouver <i>prêter</i>, c'est un transfert de Y de X à Z, temporaire, avec retour à X : presque toutes les paraphrases qui le disent dépassent le témoin, et les meilleures sont celles où le caractère temporaire est le plus net. En revanche, <i>donner</i> pris seul oriente le modèle vers le don : il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne. Le second segment DEVOIR RENDRE n'est pas indispensable pour le modèle : « Il a mis son vélo à ma disposition pour la semaine », sans <i>rendre</i>, obtient le meilleur score.",
+        "Sur fond bleu&nbsp;: paraphrases avec <i>donner</i>. En gris&nbsp;: paraphrases qui contiennent <i>prêt</i> ou <i>prêté</i>&nbsp;; leur score vient de la recopie du mot et ne prouve rien.",
+        "<b>Ce que montre la mesure.</b> Ce qui fait trouver <i>prêter</i>, c'est un transfert de Y de X à Z, temporaire, avec retour à X&nbsp;: presque toutes les paraphrases qui le disent dépassent le témoin, et les meilleures sont celles où le caractère temporaire est le plus net. En revanche, <i>donner</i> pris seul oriente le modèle vers le don&nbsp;: il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne. Le second segment DEVOIR RENDRE n'est pas indispensable pour le modèle&nbsp;: les trois premières paraphrases ne contiennent pas <i>rendre</i>.",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
     }
