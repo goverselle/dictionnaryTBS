@@ -7136,8 +7136,8 @@
     "verification": {
       "titre": "46 paraphrases de l'aspect",
       "texte": [
-        "<b>Pour PRÊTER.</b> Le mot cherché est <i>prêté</i>, essayé avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Concurrents fixes&nbsp;: <i>offert, vendu, cédé, avancé, transmis, fourni, envoyé, apporté, échangé</i>. Retirés partout parce qu'ils figurent dans les paraphrases&nbsp;: <i>donné, rendu, remis, laissé, restitué, pris, passé, confié, loué</i>. Niveau du témoin&nbsp;: 38.",
-        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» obtient 39, au niveau du témoin (33ᵉ sur 41). Il a fallu préciser le transfert temporaire&nbsp;: «&nbsp;un moment&nbsp;», «&nbsp;quelques jours&nbsp;», «&nbsp;pour m'en servir&nbsp;» remontent le score à 44–51. Les correctifs qui nient le don sans dire le transfert («&nbsp;pas pour de bon&nbsp;», «&nbsp;je ne le garde pas&nbsp;») restent sous le témoin, et «&nbsp;Ce n'est pas un cadeau, je dois le lui rendre&nbsp;» tombe à 11&nbsp;: le mot <i>cadeau</i> attire <i>offert</i>, même nié. En tête viennent les paraphrases qui disent le transfert sans <i>donner</i>&nbsp;: «&nbsp;autoriser à se servir&nbsp;», «&nbsp;avoir pour quelques jours&nbsp;», «&nbsp;passer pour quelques jours&nbsp;»."
+        "<b>Pour PRÊTER.</b> Le mot cherché est <i>prêté</i>, essayé avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Concurrents fixes&nbsp;: <i>offert, vendu, cédé, avancé, transmis, fourni, envoyé, apporté, échangé</i>. Retirés partout parce qu'ils figurent dans les paraphrases&nbsp;: <i>donné, rendu, remis, laissé, restitué, pris, passé, confié, loué</i>.",
+        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» obtient 39 et n'arrive que 33ᵉ sur 41. Il a fallu préciser le transfert temporaire&nbsp;: «&nbsp;un moment&nbsp;», «&nbsp;quelques jours&nbsp;», «&nbsp;pour m'en servir&nbsp;» remontent le score à 44–51. Les correctifs qui nient le don sans dire le transfert («&nbsp;pas pour de bon&nbsp;», «&nbsp;je ne le garde pas&nbsp;») restent en bas du classement (29 et 31), et «&nbsp;Ce n'est pas un cadeau, je dois le lui rendre&nbsp;» tombe à 11&nbsp;: le mot <i>cadeau</i> attire <i>offert</i>, même nié. En tête viennent les paraphrases qui disent le transfert sans <i>donner</i>&nbsp;: «&nbsp;autoriser à se servir&nbsp;», «&nbsp;avoir pour quelques jours&nbsp;», «&nbsp;passer pour quelques jours&nbsp;»."
       ],
       "colonnes": [
         "Rang",
@@ -7546,18 +7546,6 @@
           ]
         },
         {
-          "classe": "verif-temoin",
-          "cellules": [
-            "—",
-            "<i>Témoin, sans paraphrase</i>",
-            "32",
-            "46",
-            "35",
-            "37",
-            "38"
-          ]
-        },
-        {
           "classe": "",
           "cellules": [
             "34",
@@ -7716,7 +7704,7 @@
       ],
       "conclusion": [
         "Sur fond bleu&nbsp;: paraphrases avec <i>donner</i>. En gris&nbsp;: paraphrases qui contiennent <i>prêt</i> ou <i>prêté</i>&nbsp;; leur score vient de la recopie du mot et ne prouve rien.",
-        "<b>Ce que montre la mesure.</b> Ce qui fait trouver <i>prêter</i>, c'est un transfert de Y de X à Z, temporaire, avec retour à X&nbsp;: presque toutes les paraphrases qui le disent dépassent le témoin, et les meilleures sont celles où le caractère temporaire est le plus net. En revanche, <i>donner</i> pris seul oriente le modèle vers le don&nbsp;: il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne. Le second segment DEVOIR RENDRE n'est pas indispensable pour le modèle&nbsp;: les trois premières paraphrases ne contiennent pas <i>rendre</i>.",
+        "<b>Ce que montre la mesure.</b> Ce qui fait trouver <i>prêter</i>, c'est un transfert de Y de X à Z, temporaire, avec retour à X&nbsp;: les paraphrases les mieux classées sont celles où ce caractère temporaire est le plus net. En revanche, <i>donner</i> pris seul oriente le modèle vers le don&nbsp;: il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne. Le second segment DEVOIR RENDRE n'est pas indispensable pour le modèle&nbsp;: les trois premières paraphrases ne contiennent pas <i>rendre</i>.",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
     }
