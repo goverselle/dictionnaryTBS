@@ -43,6 +43,10 @@ class Handler(SimpleHTTPRequestHandler):
                 entry["headword"] = hw
                 index = {e["headword"].upper(): i for i, e in enumerate(dictionnaire)}
                 if hw in index:
+                    # Garder les champs que l'éditeur ne connaît pas (vérification…)
+                    for k, val in dictionnaire[index[hw]].items():
+                        if k in ("verification", "herite") and k not in entry:
+                            entry[k] = val
                     dictionnaire[index[hw]] = entry
                     action = "mis à jour"
                 else:

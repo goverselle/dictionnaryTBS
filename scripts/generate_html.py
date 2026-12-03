@@ -680,6 +680,26 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
             if entry.get("nb"):
                 html += f'<div class="nb"><span class="nb-label">NB</span> {entry["nb"]}</div>\n'
 
+            # Vérification par un modèle de langue (CamemBERT)
+            v = entry.get("verification")
+            if v:
+                html += '<details class="verif">\n'
+                html += f'<summary><span class="verif-label">Vérification</span> {v["titre"]}</summary>\n'
+                for par in v.get("texte", []):
+                    html += f'<p>{par}</p>\n'
+                if v.get("tableau"):
+                    cols = v["colonnes"]
+                    html += '<div class="verif-scroll"><table class="verif-table">\n<thead><tr>'
+                    html += "".join(f"<th>{c}</th>" for c in cols)
+                    html += '</tr></thead>\n<tbody>\n'
+                    for row in v["tableau"]:
+                        cls = f' class="{row["classe"]}"' if row.get("classe") else ""
+                        html += f'<tr{cls}>' + "".join(f"<td>{c}</td>" for c in row["cellules"]) + '</tr>\n'
+                    html += '</tbody></table></div>\n'
+                for par in v.get("conclusion", []):
+                    html += f'<p>{par}</p>\n'
+                html += '</details>\n'
+
             html += '</div>\n'
     
     return html
