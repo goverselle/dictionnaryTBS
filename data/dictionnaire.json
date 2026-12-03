@@ -7847,7 +7847,295 @@
       ]
     },
     "nb": "",
-    "updated": "2026-04-23"
+    "updated": "2026-12-03",
+    "verification": {
+      "titre": "24 paraphrases argumentatives",
+      "texte": [
+        "Cet aspect a été vérifié avec CamemBERT pour les synonymes de mots fondateurs, et d'autres aspects possibles.",
+        "Essayé avec cinq COD (<i>vélo, livre, stylo, appartement, ordinateur</i>), dans la phrase «&nbsp;[paraphrase]&nbsp;: je le lui ai ___.&nbsp;»",
+        "Concurrents fixes de <i>rendre</i>&nbsp;: <i>restitué, retourné, offert, prêté, rapporté, renvoyé, ramené, laissé, remis, confié, passé, envoyé, vendu, cédé</i>.",
+        "<b>Particularité&nbsp;: les synonymes de <i>rendre</i>.</b> <i>Restituer</i> et <i>retourner</i> ne figurent dans aucune paraphrase&nbsp;: ce sont des synonymes de <i>rendre</i>, et les phrases qui les contenaient obtenaient de meilleurs scores parce qu'elles disaient déjà le mot cherché (jusqu'à 52). Ils restent parmi les concurrents.",
+        "<i>Donner</i> n'a pas besoin d'être désambiguïsé ici&nbsp;: précisé par «&nbsp;à réparer&nbsp;» («&nbsp;Il m'a donné son vélo à réparer&nbsp;»), il change les scores de trois points au plus, et l'ordre reste le même."
+      ],
+      "colonnes": [
+        "Rang",
+        "Paraphrase argumentative",
+        "Base",
+        "Large",
+        "Moy."
+      ],
+      "tableau": [
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "1",
+            "Il m'a donné son vélo et je le lui donne.",
+            "8",
+            "69",
+            "38"
+          ],
+          "aspect": "Z AVOIR DONNÉ Y À X DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "2",
+            "Il m'a donné son vélo et je dois le lui donner.",
+            "12",
+            "58",
+            "35"
+          ],
+          "aspect": "Z AVOIR DONNÉ Y À X DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "3",
+            "Il m'a donné son vélo et je le lui apporte.",
+            "4",
+            "64",
+            "34"
+          ],
+          "aspect": "Z AVOIR DONNÉ Y À X DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "4",
+            "Il me donne son vélo et je le lui donne.",
+            "5",
+            "59",
+            "32"
+          ],
+          "aspect": "Z DONNER Y À X DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "5",
+            "Il me donne son vélo et je le lui apporte.",
+            "3",
+            "53",
+            "28"
+          ],
+          "aspect": "Z DONNER Y À X DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "6",
+            "Il me donne son vélo et je dois le lui donner.",
+            "7",
+            "46",
+            "27"
+          ],
+          "aspect": "Z DONNER Y À X DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "7",
+            "J'ai pris son vélo et je dois le lui donner.",
+            "6",
+            "45",
+            "25"
+          ],
+          "aspect": "X AVOIR PRIS Y À Z DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "8",
+            "J'ai pris son vélo et je le lui donne.",
+            "4",
+            "45",
+            "25"
+          ],
+          "aspect": "X AVOIR PRIS Y À Z DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "9",
+            "Il m'a donné son vélo et je dois le lui apporter.",
+            "5",
+            "42",
+            "23"
+          ],
+          "aspect": "Z AVOIR DONNÉ Y À X DC X DEVOIR APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "10",
+            "J'ai pris son vélo et je le lui apporte.",
+            "3",
+            "44",
+            "23"
+          ],
+          "aspect": "X AVOIR PRIS Y À Z DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "11",
+            "Il me donne son vélo et je dois le lui apporter.",
+            "4",
+            "33",
+            "19"
+          ],
+          "aspect": "Z DONNER Y À X DC X DEVOIR APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "12",
+            "J'ai pris son vélo et je dois le lui apporter.",
+            "3",
+            "33",
+            "18"
+          ],
+          "aspect": "X AVOIR PRIS Y À Z DC X DEVOIR APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "13",
+            "Je prends son vélo et je le lui donne.",
+            "3",
+            "33",
+            "18"
+          ],
+          "aspect": "X PRENDRE Y À Z DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "14",
+            "Je reçois son vélo et je le lui donne.",
+            "2",
+            "32",
+            "17"
+          ],
+          "aspect": "X RECEVOIR Y DE Z DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "15",
+            "Je prends son vélo et je dois le lui donner.",
+            "4",
+            "30",
+            "17"
+          ],
+          "aspect": "X PRENDRE Y À Z DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "16",
+            "J'ai reçu son vélo et je le lui apporte.",
+            "1",
+            "31",
+            "16"
+          ],
+          "aspect": "X AVOIR REÇU Y DE Z DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "17",
+            "Je reçois son vélo et je le lui apporte.",
+            "1",
+            "32",
+            "16"
+          ],
+          "aspect": "X RECEVOIR Y DE Z DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "18",
+            "Je prends son vélo et je le lui apporte.",
+            "2",
+            "30",
+            "16"
+          ],
+          "aspect": "X PRENDRE Y À Z DC X APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "19",
+            "J'ai reçu son vélo et je le lui donne.",
+            "2",
+            "30",
+            "16"
+          ],
+          "aspect": "X AVOIR REÇU Y DE Z DC X DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "20",
+            "Je reçois son vélo et je dois le lui donner.",
+            "3",
+            "23",
+            "13"
+          ],
+          "aspect": "X RECEVOIR Y DE Z DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "21",
+            "J'ai reçu son vélo et je dois le lui donner.",
+            "3",
+            "23",
+            "13"
+          ],
+          "aspect": "X AVOIR REÇU Y DE Z DC X DEVOIR DONNER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "22",
+            "Je prends son vélo et je dois le lui apporter.",
+            "3",
+            "18",
+            "10"
+          ],
+          "aspect": "X PRENDRE Y À Z DC X DEVOIR APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "23",
+            "J'ai reçu son vélo et je dois le lui apporter.",
+            "2",
+            "16",
+            "9"
+          ],
+          "aspect": "X AVOIR REÇU Y DE Z DC X DEVOIR APPORTER Y À Z"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "24",
+            "Je reçois son vélo et je dois le lui apporter.",
+            "2",
+            "13",
+            "7"
+          ],
+          "aspect": "X RECEVOIR Y DE Z DC X DEVOIR APPORTER Y À Z"
+        }
+      ],
+      "conclusion": [
+        "Sur fond bleu&nbsp;: l'aspect de l'entrée.",
+        "<b>Ce que montre la mesure.</b> L'aspect de l'entrée, PERF(Z DONNER Y À X) DC X DONNER Y À Z («&nbsp;Il m'a donné son vélo et je le lui donne&nbsp;»), arrive en tête (38). Le premier transfert doit être accompli&nbsp;: Z AVOIR DONNÉ obtient 33 en moyenne, contre 26 pour Z DONNER, et X AVOIR PRIS 23 contre 15 pour X PRENDRE. Il doit aussi être vu du côté de celui qui a donné&nbsp;: avec X AVOIR REÇU ou X RECEVOIR, les scores tombent à 13. Comme second segment, DONNER l'emporte sur APPORTER, et DEVOIR n'ajoute rien.",
+        "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
+      ]
+    }
   },
   {
     "headword": "RÉPONDRE",
