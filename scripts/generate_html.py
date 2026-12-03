@@ -43,6 +43,16 @@ def colorize_formula(text):
         return v
     return re.sub(r'\b(DC|PT|NEG|[XYZW])\b', _repl, text)
 
+
+# Icône « vérifié par CamemBERT » (liste, en-tête d'entrée, titre de section)
+VERIF_ICON = (
+    '<span class="verif-icon" title="Aspect vérifié par CamemBERT">'
+    '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">'
+    '<circle cx="8" cy="8" r="7" fill="#2a7a2a"/>'
+    '<path d="M4.6 8.3l2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" '
+    'stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
+)
+
 # Chemins
 ROOT_DIR = Path(__file__).parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -131,6 +141,7 @@ def generate_sidebar(by_letter):
             hint = f"{f1} — {f2}" if f1 and f2 else ""
             is_paradoxal, has_dc, has_pt = _entry_tags(entry)
             paradox = ' <span class="sb-paradox">⇄</span>' if is_paradoxal else ""
+            verif = VERIF_ICON if entry.get("verification") else ""
             fondateurs_text = f"{f1} | {f2}"
             html += (
                 f'  <a class="sb-word" data-entry="{hw}"'
@@ -138,7 +149,7 @@ def generate_sidebar(by_letter):
                 f' data-normatif="{str(has_dc).lower()}"'
                 f' data-transgressif="{str(has_pt).lower()}"'
                 f' data-fondateurs="{fondateurs_text}">'
-                f'<span class="sb-word-name">{hw}{paradox}</span>'
+                f'<span class="sb-word-name">{hw}{paradox}{verif}</span>'
                 f'<span class="sb-word-hint">{hint}</span>'
                 f'</a>\n'
             )
@@ -572,13 +583,14 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
         for entry in by_letter[letter]:
             headword = entry["headword"]
             paradox_badge = ' <span class="paradox-badge" title="Mot paradoxal">⇄</span>' if entry.get("paradoxal") else ""
+            verif_badge = VERIF_ICON if entry.get("verification") else ""
             html += f'''
             <div class="entry" id="entry-{headword}">
                 <div class="entry-toolbar">
                     <button class="btn-raw" data-hw="{headword}">{{ }} JSON</button>
                     <button class="btn-net" data-hw="{headword}">◉ Réseau</button>
                 </div>
-                <div class="headword">{headword}{paradox_badge}</div>
+                <div class="headword">{headword}{paradox_badge}{verif_badge}</div>
                 <div class="entry-updated">MAJ : {format_date_fr(entry.get("updated", ""))}</div>
             '''
             if entry.get("template_syntaxique"):
@@ -679,7 +691,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
             # Vérification par un modèle de langue (CamemBERT)
             v = entry.get("verification")
             if v:
-                html += '<div class="section-title">Vérification par CamemBERT</div>\n'
+                html += f'<div class="section-title">Vérification par CamemBERT {VERIF_ICON}</div>\n'
                 html += '<details class="collapsible verif">\n'
                 html += (f'<summary class="collapsible-toggle">{v["titre"]}'
                          '<button class="section-info btn-verif-info" '
