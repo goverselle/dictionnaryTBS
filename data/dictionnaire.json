@@ -7137,7 +7137,7 @@
       "titre": "12 paraphrases argumentatives",
       "texte": [
         "<b>Pour PRÊTER.</b> Le mot cherché est <i>prêté</i>, essayé avec cinq objets (<i>vélo, livre, stylo, appartement, ordinateur</i>). Concurrents fixes&nbsp;: <i>offert, confié, loué, vendu, passé, cédé, avancé</i>. Retirés partout parce qu'ils figurent dans les paraphrases&nbsp;: <i>donné, rendu, remis, laissé, restitué, pris</i>.",
-        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» arrive dernière (12ᵉ sur 12, 38). Précisée par «&nbsp;un moment&nbsp;», elle remonte au 2ᵉ et au 3ᵉ rang (50 et 48), juste derrière «&nbsp;Il m'a laissé utiliser son vélo et je dois le lui rendre&nbsp;» (52). «&nbsp;Quelques jours&nbsp;» et «&nbsp;pour m'en servir&nbsp;» aident moins (43–46)."
+        "<b>Désambiguïser <i>donner</i>.</b> <i>Donner</i> a deux sens&nbsp;: offrir (la propriété de Y passe à Z) et transférer (Y passe entre les mains de Z). L'aspect emploie <i>donner</i> au sens de transférer, mais le modèle le lit au sens d'offrir&nbsp;: la paraphrase littérale «&nbsp;Il m'a donné son vélo et je dois le lui rendre&nbsp;» arrive dernière (12ᵉ sur 12, 38). Précisée par «&nbsp;pour un moment&nbsp;», elle remonte au 2ᵉ et au 5ᵉ rang (46 et 46), juste derrière «&nbsp;Il m'a laissé utiliser son vélo et je dois le lui rendre&nbsp;» (52). «&nbsp;Quelques jours&nbsp;» donne des scores voisins (43–46), «&nbsp;pour m'en servir&nbsp;» un peu moins (43–44)."
       ],
       "colonnes": [
         "Rang",
@@ -7165,30 +7165,18 @@
           "classe": "verif-donner",
           "cellules": [
             "2",
-            "Il m'a donné son vélo un moment et je le lui rends.<span class=\"verif-aspect\">X DONNER Y À Z (un moment) DC Z RENDRE Y À X</span>",
-            "38",
-            "39",
-            "67",
-            "55",
-            "50"
-          ]
-        },
-        {
-          "classe": "verif-donner",
-          "cellules": [
-            "3",
-            "Il m'a donné son vélo un moment et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (un moment) DC Z DEVOIR RENDRE Y À X</span>",
-            "36",
-            "33",
-            "64",
-            "59",
-            "48"
+            "Il m'a donné son vélo pour un moment et je le lui rends.<span class=\"verif-aspect\">X DONNER Y À Z (pour un moment) DC Z RENDRE Y À X</span>",
+            "34",
+            "37",
+            "60",
+            "54",
+            "46"
           ]
         },
         {
           "classe": "",
           "cellules": [
-            "4",
+            "3",
             "J'ai pris son vélo, pourtant je dois le lui rendre.<span class=\"verif-aspect\">Z PRENDRE Y À X PT Z DEVOIR RENDRE Y À X</span>",
             "20",
             "34",
@@ -7200,12 +7188,24 @@
         {
           "classe": "verif-donner",
           "cellules": [
-            "5",
+            "4",
             "Il m'a donné son vélo quelques jours et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (quelques jours) DC Z DEVOIR RENDRE Y À X</span>",
             "39",
             "31",
             "59",
             "52",
+            "46"
+          ]
+        },
+        {
+          "classe": "verif-donner",
+          "cellules": [
+            "5",
+            "Il m'a donné son vélo pour un moment et je dois le lui rendre.<span class=\"verif-aspect\">X DONNER Y À Z (pour un moment) DC Z DEVOIR RENDRE Y À X</span>",
+            "33",
+            "32",
+            "62",
+            "56",
             "46"
           ]
         },
@@ -7296,7 +7296,7 @@
       ],
       "conclusion": [
         "Sur fond bleu&nbsp;: paraphrases avec <i>donner</i>.",
-        "<b>Ce que montre la mesure.</b> Les paraphrases les mieux classées disent un transfert temporaire de Y de X à Z, avec retour à X. <i>Donner</i> pris seul oriente le modèle vers le don&nbsp;: il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne&nbsp;; ainsi précisée, elle se place juste après LAISSER UTILISER. DEVOIR n'ajoute rien pour le modèle&nbsp;: avec ou sans <i>devoir</i>, les scores restent proches (38 et 40, 48 et 50).",
+        "<b>Ce que montre la mesure.</b> Les paraphrases les mieux classées disent un transfert temporaire de Y de X à Z, avec retour à X. <i>Donner</i> pris seul oriente le modèle vers le don&nbsp;: il faut le désambiguïser, au sens de transférer, pour que la paraphrase de l'aspect fonctionne&nbsp;; ainsi précisée par «&nbsp;pour un moment&nbsp;», elle se place juste après LAISSER UTILISER. DEVOIR n'ajoute rien pour le modèle&nbsp;: avec ou sans <i>devoir</i>, les scores restent proches (38 et 40, 46 et 46).",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
     }
