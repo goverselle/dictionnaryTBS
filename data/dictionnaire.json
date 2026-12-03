@@ -7134,7 +7134,7 @@
     "template_syntaxique": "X PRÊTER Y À Z",
     "updated": "2026-12-03",
     "verification": {
-      "titre": "12 paraphrases argumentatives",
+      "titre": "13 paraphrases argumentatives",
       "texte": [
         "Cet aspect a été vérifié avec CamemBERT pour les synonymes de mots fondateurs, et d'autres aspects possibles.",
         "Essayé avec cinq COD (<i>vélo, livre, stylo, appartement, ordinateur</i>).",
@@ -7263,6 +7263,17 @@
           "classe": "",
           "cellules": [
             "11",
+            "J'ai pris son vélo pour un moment, pourtant je dois le lui rendre.",
+            "22",
+            "60",
+            "41"
+          ],
+          "aspect": "Z PRENDRE Y À X (pour un moment) PT Z DEVOIR RENDRE Y À X"
+        },
+        {
+          "classe": "",
+          "cellules": [
+            "12",
             "J'ai pris son vélo, pourtant je dois le lui rendre.",
             "20",
             "61",
@@ -7273,7 +7284,7 @@
         {
           "classe": "",
           "cellules": [
-            "12",
+            "13",
             "J'utilise son vélo, pourtant il n'est pas à moi.",
             "31",
             "36",
@@ -7284,7 +7295,7 @@
       ],
       "conclusion": [
         "Sur fond bleu&nbsp;: paraphrases avec <i>donner</i>.",
-        "<b>Ce que montre la mesure.</b> Les deux premières places reviennent à X DONNER Y À Z DC Z RENDRE Y À X, à condition que <i>donner</i> soit pris au sens de transférer («&nbsp;un moment&nbsp;»). Les aspects en PT viennent en dernier (PRENDRE PT DEVOIR RENDRE&nbsp;: 41&nbsp;; UTILISER PT NEG APPARTENIR&nbsp;: 33)&nbsp;: le modèle reconnaît <i>prêter</i> dans un enchaînement en DC. DEVOIR n'ajoute rien pour le modèle&nbsp;: avec ou sans <i>devoir</i>, les scores restent proches (44 et 45, 50 et 52). Les écarts entre les dix premières paraphrases sont faibles (44 à 52).",
+        "<b>Ce que montre la mesure.</b> Les deux premières places reviennent à X DONNER Y À Z DC Z RENDRE Y À X, à condition que <i>donner</i> soit pris au sens de transférer («&nbsp;un moment&nbsp;»). Les aspects en PT viennent en dernier (PRENDRE PT DEVOIR RENDRE&nbsp;: 41&nbsp;; UTILISER PT NEG APPARTENIR&nbsp;: 33)&nbsp;: le modèle reconnaît <i>prêter</i> dans un enchaînement en DC. Ajouter «&nbsp;pour un moment&nbsp;» à PRENDRE PT DEVOIR RENDRE ne change pas son score (41)&nbsp;: la précision aide <i>donner</i> parce qu'elle lève son ambiguïté, alors que <i>prendre</i> n'en a pas. DEVOIR n'ajoute rien pour le modèle&nbsp;: avec ou sans <i>devoir</i>, les scores restent proches (44 et 45, 50 et 52).",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
     }
