@@ -2702,12 +2702,7 @@
       "externe": [
         {
           "quasibloc": "X DONNER Y À Z (Z DEVOIR RENDRE Y À X)",
-          "exemples": [
-            {
-              "phrase": "Pierre a une dette envers Marie.",
-              "ea": "Marie a donné quelque chose à Pierre, donc Pierre doit le rendre à Marie."
-            }
-          ]
+          "exemples": []
         },
         {
           "quasibloc": "X AVOIR Y (X DONNER Y À Z)",

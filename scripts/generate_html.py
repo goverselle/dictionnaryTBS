@@ -391,6 +391,10 @@ def _entree_de(word, decomp_map):
         return word
     if word.startswith("ÊTRE ") and word[5:].strip() in decomp_map:
         return word[5:].strip()
+    # Fondateur modalisé : DEVOIR RENDRE → RENDRE, POUVOIR AMÉLIORER → AMÉLIORER
+    for modal in ("DEVOIR ", "POUVOIR ", "VOULOIR "):
+        if word.startswith(modal) and word[len(modal):].strip() in decomp_map:
+            return word[len(modal):].strip()
     return None
 
 
