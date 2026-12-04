@@ -713,11 +713,15 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                 html += '<div class="verif-corps">\n'
                 for par in v.get("texte", []):
                     html += f'<p>{par}</p>\n'
-                if v.get("tableau"):
+                tableaux = v.get("tableaux") or (
+                    [{"colonnes": v["colonnes"], "lignes": v["tableau"]}] if v.get("tableau") else [])
+                for t in tableaux:
+                    if t.get("titre"):
+                        html += f'<p>{t["titre"]}</p>\n'
                     html += '<div class="verif-scroll"><table class="verif-table">\n<thead><tr>'
-                    html += "".join(f"<th>{c}</th>" for c in v["colonnes"])
+                    html += "".join(f"<th>{c}</th>" for c in t["colonnes"])
                     html += '</tr></thead>\n<tbody>\n'
-                    for row in v["tableau"]:
+                    for row in t["lignes"]:
                         cls = f' class="{row["classe"]}"' if row.get("classe") else ""
                         cells = list(row["cellules"])
                         if row.get("aspect"):
