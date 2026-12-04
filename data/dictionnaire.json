@@ -7906,8 +7906,9 @@
       ],
       "externe": []
     },
-    "nb": "Test de possibilité : « Il a risqué sa vie, mais il ne pouvait pas la perdre » est contradictoire, donc POUVOIR PERDRE appartient à la signification interne.",
-    "updated": "2026-12-04"
+    "nb": "« Il a risqué sa vie, mais il ne pouvait pas la perdre » est contradictoire, donc POUVOIR PERDRE appartient à la signification interne.",
+    "updated": "2026-12-04",
+    "nb_label": "Pourquoi POUVOIR"
   },
   {
     "headword": "RÉAGIR",

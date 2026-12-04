@@ -45,7 +45,7 @@ class Handler(SimpleHTTPRequestHandler):
                 if hw in index:
                     # Garder les champs que l'éditeur ne connaît pas (vérification…)
                     for k, val in dictionnaire[index[hw]].items():
-                        if k in ("verification", "herite") and k not in entry:
+                        if k in ("verification", "herite", "nb_label") and k not in entry:
                             entry[k] = val
                     dictionnaire[index[hw]] = entry
                     action = "mis à jour"

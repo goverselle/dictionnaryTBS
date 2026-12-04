@@ -734,7 +734,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
 
             # Nota bene
             if entry.get("nb"):
-                html += f'<div class="nb"><span class="nb-label">NB</span> {entry["nb"]}</div>\n'
+                html += f'<div class="nb"><span class="nb-label">{entry.get("nb_label", "NB")}</span> {entry["nb"]}</div>\n'
 
 
             html += '</div>\n'
