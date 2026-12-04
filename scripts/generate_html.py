@@ -391,17 +391,30 @@ def _entree_de(word, decomp_map):
         return word
     if word.startswith("ÊTRE ") and word[5:].strip() in decomp_map:
         return word[5:].strip()
-    # Fondateur modalisé : DEVOIR RENDRE → RENDRE, POUVOIR AMÉLIORER → AMÉLIORER
-    for modal in ("DEVOIR ", "POUVOIR ", "VOULOIR "):
-        if word.startswith(modal) and word[len(modal):].strip() in decomp_map:
-            return word[len(modal):].strip()
     return None
+
+
+_MODAL_RE = re.compile(r"^(NEG\s+)?(DEVOIR|POUVOIR|VOULOIR)\s+(.+)$")
+# Toutes les entrées, pour relier aussi les mots sans fondateurs (PERDRE…)
+_HEADWORDS = set()
 
 
 def _render_decomp_node(word, decomp_map, op_map, visited, depth, max_depth=6):
     if not word:
         return ''
+    # Fondateur modalisé (POUVOIR PERDRE, DEVOIR RENDRE, VOULOIR AVOIR) : toujours décomposé
+    # en son modal et son verbe, chacun décomposé à son tour s'il a une entrée.
+    m = _MODAL_RE.match(word)
+    if m and depth < max_depth:
+        label = f'<span class="tree-label tree-label--primitive">{word}</span>'
+        kids = "".join(
+            f'<li>{_render_decomp_node(w, decomp_map, op_map, visited, depth + 1, max_depth)}</li>'
+            for w in (m.group(2), m.group(3).strip())
+        )
+        return label + f'<ul>{kids}</ul>'
     cle = _entree_de(word, decomp_map)
+    if cle is None and word in _HEADWORDS:
+        cle = word
     is_entry = cle is not None
     classes = ["tree-label"]
     if is_entry:
@@ -413,7 +426,7 @@ def _render_decomp_node(word, decomp_map, op_map, visited, depth, max_depth=6):
         attrs += f' data-entry="{cle}"'
     label = f'<span{attrs}>{word}</span>'
 
-    if is_entry and cle not in visited and depth < max_depth:
+    if is_entry and cle in decomp_map and cle not in visited and depth < max_depth:
         f1, f2 = decomp_map[cle]
         v2 = visited | {cle}
         op = op_map.get(cle, "")
@@ -427,10 +440,7 @@ def _render_decomp_node(word, decomp_map, op_map, visited, depth, max_depth=6):
         return label + children
 
     # Primitive composée : décomposer en tokens (feuilles)
-    # SAUF si c'est un fondateur modalisé (POUVOIR X, DEVOIR X, VOULOIR X) → garder tel quel
-    _MODAL_PREFIXES = ('POUVOIR ', 'DEVOIR ', 'VOULOIR ')
-    is_modalized = any(word.startswith(p) for p in _MODAL_PREFIXES)
-    if not is_entry and depth < max_depth and not is_modalized:
+    if not is_entry and depth < max_depth:
         tokens = _split_primitive(word)
         if len(tokens) >= 2:
             parts = []
@@ -777,6 +787,8 @@ def generate_html(entries, types_criteres, template):
     html = html.replace("{{SIDEBAR}}", generate_sidebar(by_letter))
     html = html.replace("{{SIDEBAR_LETTERS}}", generate_toc_letters(by_letter))
     decomp_map = _build_decomp_map(entries)
+    _HEADWORDS.clear()
+    _HEADWORDS.update(e["headword"] for e in entries)
     op_map = _build_operator_map(entries)
     aspect_index = _build_aspect_index(entries)
     fondateur_index = _build_fondateur_index(sorted_entries)
