@@ -1449,19 +1449,19 @@
     "headword": "CHERCHER",
     "letter": "C",
     "template_syntaxique": "X CHERCHER Y",
-    "updated": "2026-11-02",
+    "updated": "2026-12-05",
     "signification": {
       "interne": [
         {
-          "aspect": "X REGARDER DC X VOULOIR AVOIR Y",
-          "fondateur1": "REGARDER",
-          "fondateur2": "VOULOIR AVOIR",
+          "aspect": "X VOULOIR AVOIR Y DC X REGARDER",
+          "fondateur1": "VOULOIR AVOIR",
+          "fondateur2": "REGARDER",
           "criteres": [],
           "square_value": null,
           "exemples": [
             {
               "phrase": "Il cherche ses clés.",
-              "ea": "Il regarde, donc il veut avoir ses clés."
+              "ea": "Il veut avoir ses clés, donc il regarde."
             }
           ]
         }
