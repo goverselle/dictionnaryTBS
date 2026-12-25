@@ -226,14 +226,28 @@
           ],
           "fondateur1": "ÊTRE GRAVE",
           "fondateur2": "S'INQUIÉTER",
-          "criteres": [],
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur B : « Il est anxieux, pourtant il ne s'inquiète pas » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur A : « C'est grave, pourtant il est anxieux » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Carré : NEG GRAVE DC NEG S'INQUIÉTER = serein ; GRAVE DC S'INQUIÉTER = inquiet ; GRAVE PT NEG S'INQUIÉTER = insouciant."
+            }
+          ],
           "square_value": 2
         }
       ],
       "externe": []
     },
-    "template_syntaxique": "X ÊTRE ANXIEUX",
-    "updated": "2026-04-23"
+    "template_syntaxique": "X ÊTRE ANXIEUX DE Y",
+    "nb": "Pyramide jusqu'aux primitifs : ANXIEUX = NEG Y ÊTRE GRAVE PT X S'INQUIÉTER DE Y ; GRAVE = Y ÊTRE MAL DC Y ÊTRE IMPORTANT ; IMPORTANT = Y ARRIVER DC X DEVOIR PENSER À Y ; S'INQUIÉTER = Y POUVOIR ÊTRE MAL DC X PENSER À Y. Primitifs atteints : MAL, ARRIVER, DEVOIR, PENSER, POUVOIR. Au fond de la pyramide, le PT oppose NEG X DEVOIR PENSER À Y (point de vue du locuteur) à X PENSER À Y (point de vue de X). Le même MAL figure dans les deux branches.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "APPARAÎTRE",
@@ -383,7 +397,8 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "nb": "Primitif sémantique. Non décomposable.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "ASSIGNER",
@@ -2148,7 +2163,8 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "nb": "Primitif sémantique. Non décomposable.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "DIALOGUE",
@@ -3964,9 +3980,36 @@
   {
     "headword": "GRAVE",
     "letter": "G",
-    "template_syntaxique": "",
+    "template_syntaxique": "Y ÊTRE GRAVE",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "Y ÊTRE MAL DC Y ÊTRE IMPORTANT",
+          "exemples": [
+            {
+              "phrase": "C'est grave.",
+              "ea": "C'est mal, donc c'est important."
+            },
+            {
+              "phrase": "Ce n'est pas grave.",
+              "ea": "C'est mal, pourtant ce n'est pas important."
+            }
+          ],
+          "fondateur1": "ÊTRE MAL",
+          "fondateur2": "ÊTRE IMPORTANT",
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Test de contradiction : « C'est grave, pourtant ça n'a pas d'importance » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "La négation « ce n'est pas grave » conserve MAL (« c'est dommage, mais pas grave ») : NEG GRAVE = Y ÊTRE MAL PT NEG Y ÊTRE IMPORTANT."
+            }
+          ],
+          "square_value": null
+        }
+      ],
       "externe": [
         {
           "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
@@ -3992,7 +4035,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "GUERRE",
@@ -4371,9 +4414,44 @@
   {
     "headword": "IMPORTANT",
     "letter": "I",
-    "template_syntaxique": "",
+    "template_syntaxique": "Y ÊTRE IMPORTANT POUR X",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "Y ARRIVER DC X DEVOIR PENSER À Y",
+          "exemples": [
+            {
+              "phrase": "C'est important pour toi.",
+              "ea": "Ça arrive, donc tu dois y penser."
+            },
+            {
+              "phrase": "Ce n'est pas important.",
+              "ea": "Ça arrive, pourtant tu n'as pas à y penser."
+            }
+          ],
+          "fondateur1": "ARRIVER",
+          "fondateur2": "DEVOIR PENSER",
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur B : « C'est important, pourtant tu n'as pas à y penser » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur A : « Rien n'est arrivé, pourtant c'est important » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Carré : PT NEG DEVOIR PENSER = sans importance ; NEG ARRIVER DC NEG DEVOIR PENSER ; NEG ARRIVER PT DEVOIR PENSER = prévoyance."
+            },
+            {
+              "type": 4,
+              "texte": "Fréquence (Zipf, wordfreq) : important 5,2, arriver 5,0, devoir 5,0, penser 5,1 → critère de simplicité respecté. CONCERNER (3,3) a été rejeté car beaucoup trop rare."
+            }
+          ],
+          "square_value": null
+        }
+      ],
       "externe": [
         {
           "quasibloc": "NEG Y ÊTRE IMPORTANT (NEG X PENSER À Y)",
@@ -4407,7 +4485,8 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "nb": "À vérifier : pour les emplois tournés vers le futur (« il est important que tu viennes »), A pourrait être Y POUVOIR ARRIVER.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "IMPOSSIBLE",
@@ -5023,6 +5102,17 @@
     "nb": "MAIN renvoie à l'action concrète, au travail, au faire. Le sens de l'aide émotionnelle n'appartient pas à MAIN mais aux expressions lexicalisées (tendre la main, main sur l'épaule). « Quand je suis triste, elle est une main » n'évoque pas la consolation mais l'accomplissement de tâches. « Avoir la main sur quelque chose » (avoir accès, donc pouvoir intervenir), « prêter la main » (aider à faire) exploitent cet aspect.",
     "template_syntaxique": "X AVOIR UNE MAIN",
     "updated": "2026-04-23"
+  },
+  {
+    "headword": "MAL",
+    "letter": "M",
+    "template_syntaxique": "Y ÊTRE MAL",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "nb": "Primitif sémantique. Non décomposable.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "MALADE",
@@ -6427,7 +6517,8 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "nb": "Primitif sémantique. Non décomposable.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "PERDRE",
@@ -8293,9 +8384,36 @@
   {
     "headword": "S'INQUIÉTER",
     "letter": "S",
-    "template_syntaxique": "",
+    "template_syntaxique": "X S'INQUIÉTER DE Y",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "Y POUVOIR ÊTRE MAL DC X PENSER À Y",
+          "exemples": [
+            {
+              "phrase": "Il s'inquiète de son examen.",
+              "ea": "Ça peut mal tourner, donc il y pense."
+            }
+          ],
+          "fondateur1": "POUVOIR ÊTRE MAL",
+          "fondateur2": "PENSER",
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur B : « Il s'inquiète, pourtant il n'y pense pas » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Test de contradiction sur A : « Il s'inquiète, pourtant rien ne peut mal tourner » est contradictoire."
+            },
+            {
+              "type": 4,
+              "texte": "Carré : PT NEG PENSER = insouciant ; NEG POUVOIR ÊTRE MAL DC NEG PENSER = tranquille ; NEG POUVOIR ÊTRE MAL PT PENSER = « ça ne peut pas mal tourner, pourtant il y pense »."
+            }
+          ],
+          "square_value": null
+        }
+      ],
       "externe": [
         {
           "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
@@ -8321,7 +8439,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "S'ÉTEINDRE",
