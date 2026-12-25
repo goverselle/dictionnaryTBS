@@ -243,9 +243,89 @@
           "square_value": 2
         }
       ],
-      "externe": []
+      "externe": [
+        {
+          "quasibloc": "NEG X SAVOIR Y (X ÊTRE ANXIEUX)",
+          "exemples": [
+            {
+              "phrase": "Sans nouvelles de l'hôpital, elle tourne en rond.",
+              "ea": "Elle ne sait pas comment ça va finir, donc elle est anxieuse."
+            },
+            {
+              "phrase": "Il ignore encore le verdict, mais il reste calme.",
+              "ea": "Il ne sait pas comment ça va finir, pourtant il n'est pas anxieux."
+            }
+          ]
+        },
+        {
+          "quasibloc": "NEG X CONTRÔLER Y (X ÊTRE ANXIEUX)",
+          "exemples": [
+            {
+              "phrase": "En avion, il serre les accoudoirs pendant tout le vol.",
+              "ea": "Il ne contrôle pas la situation, donc il est anxieux."
+            },
+            {
+              "phrase": "Elle laisse faire le pilote et dort jusqu'à l'atterrissage.",
+              "ea": "Elle ne contrôle pas la situation, pourtant elle n'est pas anxieuse."
+            }
+          ]
+        },
+        {
+          "quasibloc": "X ÊTRE ANXIEUX (NEG X DORMIR)",
+          "exemples": [
+            {
+              "phrase": "La veille de l'oral, il n'a pas fermé l'œil.",
+              "ea": "Il est anxieux, donc il ne dort pas."
+            },
+            {
+              "phrase": "Elle était anxieuse, et pourtant elle a dormi toute la nuit.",
+              "ea": "Elle est anxieuse, pourtant elle dort."
+            }
+          ]
+        },
+        {
+          "quasibloc": "X ÊTRE ANXIEUX (Z RASSURER X)",
+          "exemples": [
+            {
+              "phrase": "Le médecin prend le temps de lui expliquer chaque étape.",
+              "ea": "Il est anxieux, donc on le rassure."
+            },
+            {
+              "phrase": "Personne ne lui a dit un mot avant l'opération.",
+              "ea": "Il est anxieux, pourtant on ne le rassure pas."
+            }
+          ]
+        },
+        {
+          "quasibloc": "X ÊTRE ANXIEUX (X VÉRIFIER Y)",
+          "exemples": [
+            {
+              "phrase": "Elle est revenue deux fois voir si le gaz était coupé.",
+              "ea": "Elle est anxieuse, donc elle vérifie."
+            },
+            {
+              "phrase": "Il avait peur d'oublier son passeport, et il est parti sans regarder.",
+              "ea": "Il est anxieux, pourtant il ne vérifie pas."
+            }
+          ]
+        },
+        {
+          "quasibloc": "X ÊTRE ANXIEUX (NEG X SE CONCENTRER)",
+          "exemples": [
+            {
+              "phrase": "Ses résultats tardent, il n'arrive pas à lire une page.",
+              "ea": "Il est anxieux, donc il ne se concentre pas."
+            },
+            {
+              "phrase": "Anxieuse, elle a pourtant rendu un devoir impeccable.",
+              "ea": "Elle est anxieuse, pourtant elle se concentre."
+            }
+          ]
+        }
+      ]
     },
     "template_syntaxique": "X ÊTRE ANXIEUX DE Y",
+    "nb": "Quasi-blocs propres : NEG SAVOIR, NEG CONTRÔLER. Hérités de S'INQUIÉTER : NEG DORMIR, RASSURER, VÉRIFIER ; hérité de PENSER : NEG SE CONCENTRER.",
     "updated": "2026-12-25"
   },
   {
