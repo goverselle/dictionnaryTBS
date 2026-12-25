@@ -13,6 +13,10 @@ import re
 from pathlib import Path
 from datetime import datetime
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from qb_parse import split_quasibloc, RIGHT  # noqa: E402
+
 
 MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin',
            'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
@@ -550,7 +554,8 @@ def _build_fondateur_index(entries):
 
 def _build_qb_source_index(entries):
     """Index : quasi-bloc normalisé → liste de headwords dont l'aspect interne le lexicalise.
-    Pour chaque qb L (R), on cherche les aspects L DC R, L PT R, L DC flip(R), L PT flip(R)."""
+    Pour chaque qb L (R), on cherche les aspects L DC R, L PT R, L DC flip(R), L PT flip(R) ;
+    pour chaque qb (L) R, les transposés L DC R et flip(L) PT R."""
     aspect_to_hw = {}
     for e in entries:
         for asp in e.get("signification", {}).get("interne", []):
@@ -562,21 +567,22 @@ def _build_qb_source_index(entries):
     for e in entries:
         for qb_item in e.get("signification", {}).get("externe", []):
             qb = qb_item.get("quasibloc", "")
-            m = re.match(r'^(.*?)\s*\((.*)\)\s*$', qb)
-            if not m:
+            parsed = split_quasibloc(qb)
+            if not parsed:
                 continue
-            left, right = m.group(1).strip(), m.group(2).strip()
-            if right.startswith("NEG "):
-                flipped = right[4:]
+            left, right, form = parsed
+
+            def _flip(seg):
+                return seg[4:] if seg.startswith("NEG ") else "NEG " + seg
+            if form == RIGHT:
+                candidates = [f"{left} DC {right}", f"{_flip(left)} PT {right}"]
             else:
-                flipped = "NEG " + right
+                candidates = [f"{left} {conn} {r}" for conn in ("DC", "PT") for r in (right, _flip(right))]
             sources = set()
-            for conn in ("DC", "PT"):
-                for r in (right, flipped):
-                    candidate = f"{left} {conn} {r}"
-                    key = _normalize_aspect_for_match(candidate)
-                    for hw in aspect_to_hw.get(key, []):
-                        sources.add(hw)
+            for candidate in candidates:
+                key = _normalize_aspect_for_match(candidate)
+                for hw in aspect_to_hw.get(key, []):
+                    sources.add(hw)
             if sources:
                 qb_norm = re.sub(r"\s+", " ", qb).strip().lower()
                 idx[(e["headword"], qb_norm)] = sorted(sources)

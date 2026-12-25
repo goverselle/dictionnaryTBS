@@ -52,7 +52,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X VOIR Y (X AIMER Y)",
+          "quasibloc": "(X VOIR Y) X AIMER Y",
           "exemples": [
             {
               "phrase": "Viens voir ce coucher de soleil !",
@@ -61,7 +61,7 @@
           ]
         },
         {
-          "quasibloc": "X GOÛTER Y (X AIMER Y)",
+          "quasibloc": "(X GOÛTER Y) X AIMER Y",
           "exemples": [
             {
               "phrase": "Tu dois absolument goûter sa tarte.",
@@ -84,7 +84,7 @@
         }
       ]
     },
-    "updated": "2026-04-27"
+    "updated": "2026-12-25"
   },
   {
     "headword": "AMÉLIORER",
@@ -120,7 +120,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X TERMINER Y (NEG X POUVOIR AMÉLIORER Y)",
+          "quasibloc": "(X TERMINER Y) NEG X POUVOIR AMÉLIORER Y",
           "exemples": [
             {
               "phrase": "Ce travail est parfait.",
@@ -131,7 +131,7 @@
       ]
     },
     "template_syntaxique": "X AMÉLIORER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ANCIEN",
@@ -245,28 +245,28 @@
       ],
       "externe": [
         {
-          "quasibloc": "NEG X SAVOIR Y (X ÊTRE ANXIEUX)",
+          "quasibloc": "(NEG X SAVOIR Y) X ÊTRE ANXIEUX",
           "exemples": [
             {
               "phrase": "Sans nouvelles de l'hôpital, elle tourne en rond.",
               "ea": "Elle ne sait pas comment ça va finir, donc elle est anxieuse."
             },
             {
-              "phrase": "Il ignore encore le verdict, mais il reste calme.",
-              "ea": "Il ne sait pas comment ça va finir, pourtant il n'est pas anxieux."
+              "phrase": "Il sait très bien comment ça va finir, et pourtant il est anxieux.",
+              "ea": "Il sait comment ça va finir, pourtant il est anxieux."
             }
           ]
         },
         {
-          "quasibloc": "NEG X CONTRÔLER Y (X ÊTRE ANXIEUX)",
+          "quasibloc": "(NEG X CONTRÔLER Y) X ÊTRE ANXIEUX",
           "exemples": [
             {
               "phrase": "En avion, il serre les accoudoirs pendant tout le vol.",
               "ea": "Il ne contrôle pas la situation, donc il est anxieux."
             },
             {
-              "phrase": "Elle laisse faire le pilote et dort jusqu'à l'atterrissage.",
-              "ea": "Elle ne contrôle pas la situation, pourtant elle n'est pas anxieuse."
+              "phrase": "Il tient lui-même le volant, et pourtant il est anxieux.",
+              "ea": "Il contrôle la situation, pourtant il est anxieux."
             }
           ]
         },
@@ -462,7 +462,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X VOIR Y (Y DEVOIR ARRIVER)",
+          "quasibloc": "(X VOIR Y) Y DEVOIR ARRIVER",
           "exemples": [
             {
               "phrase": "L'horizon s'éclaircit.",
@@ -558,16 +558,20 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X FAIRE UN EFFORT (X ATTEINDRE Y)",
+          "quasibloc": "(X FAIRE UN EFFORT) X ATTEINDRE Y",
           "exemples": [
             {
               "phrase": "C6 est un haut niveau de la connaissance d'une langue.",
               "ea": "Pour atteindre le niveau C6, il faut faire beaucoup d'effort."
+            },
+            {
+              "phrase": "Vous pouvez atteindre le niveau A2 sans faire trop d'effort.",
+              "ea": "Pas besoin de faire un effort, donc on atteint."
             }
           ]
         },
         {
-          "quasibloc": "X VISER Y (X ATTEINDRE Y)",
+          "quasibloc": "(X VISER Y) X ATTEINDRE Y",
           "exemples": [
             {
               "phrase": "Un geste précis.",
@@ -582,19 +586,10 @@
               "ea": "En ayant ce mot, tu diras ce que tu veux."
             }
           ]
-        },
-        {
-          "quasibloc": "NEG X FAIRE UN EFFORT (X ATTEINDRE Y)",
-          "exemples": [
-            {
-              "phrase": "Vous pouvez atteindre le niveau A2 sans faire trop d'effort.",
-              "ea": "Pas besoin de faire un effort, donc on atteint."
-            }
-          ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ATTENDRE",
@@ -639,7 +634,7 @@
     "headword": "ATTENTIF",
     "letter": "A",
     "template_syntaxique": "X ÊTRE ATTENTIF À Y",
-    "updated": "2026-11-07",
+    "updated": "2026-12-25",
     "signification": {
       "interne": [
         {
@@ -675,7 +670,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE DANGEREUX (X ÊTRE ATTENTIF À Y)",
+          "quasibloc": "(Y ÊTRE DANGEREUX) X ÊTRE ATTENTIF À Y",
           "exemples": [
             {
               "phrase": "Il était attentif à la route.",
@@ -755,7 +750,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X PAYER À Z (X AVOIR Y)",
+          "quasibloc": "(X PAYER À Z) X AVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre achète les pommes à Marie.",
@@ -791,7 +786,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE (X AVOIR Y)",
+          "quasibloc": "(X FAIRE) X AVOIR Y",
           "exemples": [
             {
               "phrase": "C'est facile à comprendre.",
@@ -800,6 +795,14 @@
             {
               "phrase": "Un exercice facile.",
               "ea": "On le fait, donc on réussit."
+            },
+            {
+              "phrase": "Il a eu la chance de le rencontrer.",
+              "ea": "Il n'a pas fait d'effort, pourtant il l'a rencontré."
+            },
+            {
+              "phrase": "Quelle chance !",
+              "ea": "Tu n'as rien fait, pourtant tu as obtenu."
             }
           ]
         },
@@ -856,7 +859,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (X AVOIR Y)",
+          "quasibloc": "(X FAIRE Y) X AVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre obtient une bonne note.",
@@ -901,20 +904,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X FAIRE (NEG X AVOIR Y)",
-          "exemples": [
-            {
-              "phrase": "Il a eu la chance de le rencontrer.",
-              "ea": "Il n'a pas fait d'effort, pourtant il l'a rencontré."
-            },
-            {
-              "phrase": "Quelle chance !",
-              "ea": "Tu n'as rien fait, pourtant tu as obtenu."
-            }
-          ]
-        },
-        {
-          "quasibloc": "X FAIRE Y (X AVOIR Z)",
+          "quasibloc": "(NEG X FAIRE Y) NEG X AVOIR Z",
           "exemples": [
             {
               "phrase": "J'ai échoué à l'examen.",
@@ -923,7 +913,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE NÉCESSAIRE (X AVOIR Y)",
+          "quasibloc": "(NEG Y ÊTRE NÉCESSAIRE) NEG X AVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre est pauvre.",
@@ -932,7 +922,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE CHER (NEG X AVOIR Y)",
+          "quasibloc": "(NEG Y ÊTRE CHER) X AVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre est riche.",
@@ -945,7 +935,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE (X VOULOIR AVOIR Y)",
+          "quasibloc": "(X FAIRE) X VOULOIR AVOIR Y",
           "exemples": [
             {
               "phrase": "Il travaille.",
@@ -966,7 +956,7 @@
           ]
         },
         {
-          "quasibloc": "X SE SERVIR DE Y (X AVOIR W)",
+          "quasibloc": "(X SE SERVIR DE Y) X AVOIR W",
           "exemples": [
             {
               "phrase": "Ce manteau est utile en hiver.",
@@ -1027,7 +1017,7 @@
           ]
         },
         {
-          "quasibloc": "X REGARDER (X VOULOIR AVOIR Y)",
+          "quasibloc": "(X REGARDER) X VOULOIR AVOIR Y",
           "exemples": [
             {
               "phrase": "Il cherche ses clés.",
@@ -1036,7 +1026,7 @@
           ]
         },
         {
-          "quasibloc": "X CHERCHER Y (X AVOIR Y)",
+          "quasibloc": "(X CHERCHER Y) X AVOIR Y",
           "exemples": [
             {
               "phrase": "J'ai trouvé mes clés.",
@@ -1047,7 +1037,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-10-26"
+    "updated": "2026-12-25"
   },
   {
     "headword": "AVOIR LE DROIT",
@@ -1081,7 +1071,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "NEG DANGER (NEG AVOIR PEUR)",
+          "quasibloc": "(DANGER) AVOIR PEUR",
           "exemples": [
             {
               "phrase": "Il n'y a pas de danger, pourtant il a peur.",
@@ -1095,7 +1085,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "BANAL",
@@ -1166,7 +1156,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X FAIRE W (Y ÊTRE BEAU)",
+          "quasibloc": "(X FAIRE W) Y ÊTRE BEAU",
           "exemples": [
             {
               "phrase": "Il a embelli sa pièce.",
@@ -1177,7 +1167,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE BEAU",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "BEAUCOUP",
@@ -1187,7 +1177,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y COÛTER W (W ÊTRE BEAUCOUP)",
+          "quasibloc": "(Y COÛTER W) W ÊTRE BEAUCOUP",
           "exemples": [
             {
               "phrase": "Ce manteau est cher.",
@@ -1197,7 +1187,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "BESOIN",
@@ -1511,7 +1501,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X PASSER (Y CHANGER)",
+          "quasibloc": "(X PASSER) Y CHANGER",
           "exemples": [
             {
               "phrase": "Les temps changent.",
@@ -1521,7 +1511,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "CHER",
@@ -1767,7 +1757,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X PARTAGER Y AVEC Z (X COMPRENDRE Z)",
+          "quasibloc": "(X PARTAGER Y AVEC Z) X COMPRENDRE Z",
           "exemples": [
             {
               "phrase": "Cette danse des abeilles est en fait une langue.",
@@ -1776,7 +1766,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE DIFFICILE (NEG X COMPRENDRE Y)",
+          "quasibloc": "(NEG Y ÊTRE DIFFICILE) X COMPRENDRE Y",
           "exemples": [
             {
               "phrase": "Pierre est intelligent.",
@@ -1788,7 +1778,7 @@
     },
     "nb": "Ce qui explique pourquoi les deux sont possibles : Z comprend X et Z comprend Y, c'est-à-dire comprendre quelqu'un et comprendre quelque chose.",
     "template_syntaxique": "X COMPRENDRE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "COMPULSIF",
@@ -1841,7 +1831,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X FAIRE Y (X POUVOIR CONTINUER Y)",
+          "quasibloc": "(NEG X FAIRE Y) NEG X POUVOIR CONTINUER Y",
           "exemples": [
             {
               "phrase": "Il y a un problème.",
@@ -1861,7 +1851,7 @@
     },
     "template_syntaxique": "X CONTINUER DE Y",
     "nb": "CONTINUER est la doxa du bloc FAIRE — FAIRE : inverse normatif de CESSER (PERF X FAIRE Y PT NEG X FAIRE Y).",
-    "updated": "2026-05-04"
+    "updated": "2026-12-25"
   },
   {
     "headword": "CONVAINCRE",
@@ -1959,7 +1949,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X GENRER Z DE Y (Y CORRESPONDRE À Z)",
+          "quasibloc": "(NEG X GENRER Z DE Y) NEG Y CORRESPONDRE À Z",
           "exemples": [
             {
               "phrase": "Sa mère continue de le mégenrer.",
@@ -1977,7 +1967,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "COURAGEUX",
@@ -2231,7 +2221,7 @@
           ]
         },
         {
-          "quasibloc": "X POUVOIR (X DEVOIR)",
+          "quasibloc": "(X POUVOIR) X DEVOIR",
           "exemples": [
             {
               "phrase": "Tu peux le faire, donc tu dois le faire.",
@@ -2394,7 +2384,7 @@
           ]
         },
         {
-          "quasibloc": "X IDENTIFIER Z COMME Y (X DIRE Y)",
+          "quasibloc": "(X IDENTIFIER Z COMME Y) X DIRE Y",
           "exemples": [
             {
               "phrase": "Tout le monde a fait l'effort de me genrer correctement.",
@@ -2424,19 +2414,11 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR Y (X DIRE Y)",
+          "quasibloc": "(X AVOIR Y) X DIRE Y",
           "exemples": [
-            {
-              "phrase": "Les mots me manquent.",
-              "ea": "Je voudrais dire, pourtant je n'ai pas de mots."
-            },
             {
               "phrase": "Il cherche ses mots.",
               "ea": "Il veut dire quelque chose, donc il cherche des mots."
-            },
-            {
-              "phrase": "Le mot juste.",
-              "ea": "On a un seul mot, pourtant on dit pleinement."
             }
           ]
         },
@@ -2476,7 +2458,7 @@
           ]
         },
         {
-          "quasibloc": "Z POSER UNE QUESTION À X (X DIRE Y À Z)",
+          "quasibloc": "(Z POSER UNE QUESTION À X) X DIRE Y À Z",
           "exemples": [
             {
               "phrase": "Pierre répond à Marie.",
@@ -2485,7 +2467,7 @@
           ]
         },
         {
-          "quasibloc": "X VOULOIR AVOIR Y (X DIRE A)",
+          "quasibloc": "(X VOULOIR AVOIR Y) X DIRE A",
           "exemples": [
             {
               "phrase": "Je voudrais un café, s'il vous plaît.",
@@ -2494,7 +2476,7 @@
           ]
         },
         {
-          "quasibloc": "X VOULOIR FAIRE Y (X DIRE A)",
+          "quasibloc": "(X VOULOIR FAIRE Y) X DIRE A",
           "exemples": [
             {
               "phrase": "Anna veut manger une pomme, mais elle ne le dit pas.",
@@ -2504,7 +2486,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DISPARAÎTRE",
@@ -2580,7 +2562,7 @@
           "exemples": []
         },
         {
-          "quasibloc": "X AVOIR Y (X DONNER Y À Z)",
+          "quasibloc": "(X AVOIR Y) X DONNER Y À Z",
           "exemples": [
             {
               "phrase": "Pierre partage son gâteau avec Marie.",
@@ -2589,7 +2571,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE ARGENT (X DONNER Y À Z)",
+          "quasibloc": "(Y ÊTRE ARGENT) X DONNER Y À Z",
           "exemples": [
             {
               "phrase": "Pierre paye le boulanger.",
@@ -2607,7 +2589,7 @@
           ]
         },
         {
-          "quasibloc": "X PASSER (X DONNER À Z)",
+          "quasibloc": "(X PASSER) X DONNER À Z",
           "exemples": [
             {
               "phrase": "Laisse passer du temps, tu verras, cela ira mieux.",
@@ -2616,7 +2598,7 @@
           ]
         },
         {
-          "quasibloc": "Z PAYER À X (X DONNER Y À Z)",
+          "quasibloc": "(Z PAYER À X) X DONNER Y À Z",
           "exemples": [
             {
               "phrase": "Marie vend des pommes à Pierre.",
@@ -2655,7 +2637,7 @@
           ]
         },
         {
-          "quasibloc": "Z AVOIR BESOIN DE Y (NEG Z DONNER Y À X)",
+          "quasibloc": "(NEG Z AVOIR BESOIN DE Y) Z DONNER Y À X",
           "exemples": [
             {
               "phrase": "Elle a sacrifié son écharpe pour toi.",
@@ -2667,7 +2649,7 @@
     },
     "nb": "Les deux fondateurs sont AVOIR : X AVOIR (passé) et Z AVOIR (présent). Le transfert de possession est au cœur du mot.",
     "template_syntaxique": "X DONNER Y À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DOULOUREUX",
@@ -2763,7 +2745,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X SAVOIR Y (X DÉCIDER)",
+          "quasibloc": "(X SAVOIR Y) X DÉCIDER",
           "exemples": [
             {
               "phrase": "Maintenant je sais, je peux trancher.",
@@ -2781,7 +2763,7 @@
         }
       ]
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DÉCLARER",
@@ -2853,7 +2835,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "NEG X AVOIR BESOIN DE Y (NEG X DÉPENSER Y)",
+          "quasibloc": "(NEG X AVOIR BESOIN DE Y) NEG X DÉPENSER Y",
           "exemples": [
             {
               "phrase": "Pierre est économe.",
@@ -2871,7 +2853,7 @@
           ]
         },
         {
-          "quasibloc": "NEG Y COÛTER (X VOULOIR DÉPENSER Y)",
+          "quasibloc": "(Y COÛTER) NEG X VOULOIR DÉPENSER Y",
           "exemples": [
             {
               "phrase": "Pierre est radin : il n'a jamais offert un café à personne sur son lieu de travail.",
@@ -2891,7 +2873,7 @@
     },
     "nb": "",
     "template_syntaxique": "X DÉPENSER",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DÉRANGER",
@@ -2901,7 +2883,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y SE RÉPÉTER (Y DÉRANGER X)",
+          "quasibloc": "(Y SE RÉPÉTER) Y DÉRANGER X",
           "exemples": [
             {
               "phrase": "Le bruit de l'horloge m'énerve.",
@@ -2911,7 +2893,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DÉTAIL",
@@ -2941,7 +2923,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE PRÉCIEUX (NEG X DÉTRUIRE Y)",
+          "quasibloc": "(NEG Y ÊTRE PRÉCIEUX) X DÉTRUIRE Y",
           "exemples": [
             {
               "phrase": "C'est la guerre.",
@@ -2962,7 +2944,8 @@
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "EFFET",
@@ -3164,7 +3147,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X VOULOIR AVOIR Y (X ESSAYER Y)",
+          "quasibloc": "(X VOULOIR AVOIR Y) X ESSAYER Y",
           "exemples": [
             {
               "phrase": "Pierre tente sa chance.",
@@ -3174,7 +3157,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "EXAMINER",
@@ -3401,7 +3384,7 @@
           ]
         },
         {
-          "quasibloc": "X DIRE Y À Z (Z DEVOIR FAIRE Y)",
+          "quasibloc": "(X DIRE Y À Z) Z DEVOIR FAIRE Y",
           "exemples": [
             {
               "phrase": "Fermez la porte.",
@@ -3410,7 +3393,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR Y (X FAIRE W)",
+          "quasibloc": "(X AVOIR Y) X FAIRE W",
           "exemples": [
             {
               "phrase": "Le marteau est un instrument.",
@@ -3437,7 +3420,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR Y (X POUVOIR FAIRE)",
+          "quasibloc": "(X AVOIR Y) X POUVOIR FAIRE",
           "exemples": [
             {
               "phrase": "Quand Marie est malade, Pierre est une main : il fait toutes les tâches ménagères.",
@@ -3459,7 +3442,7 @@
           ]
         },
         {
-          "quasibloc": "X DIRE (Z FAIRE)",
+          "quasibloc": "(X DIRE) Z FAIRE",
           "exemples": [
             {
               "phrase": "Il obéit à ses parents.",
@@ -3472,7 +3455,7 @@
           ]
         },
         {
-          "quasibloc": "Z DIRE Y À X (X FAIRE Y)",
+          "quasibloc": "(Z DIRE Y À X) X FAIRE Y",
           "exemples": [
             {
               "phrase": "Marie persuade Pierre d'aller avec elle.",
@@ -3481,7 +3464,7 @@
           ]
         },
         {
-          "quasibloc": "DANGER (NEG FAIRE)",
+          "quasibloc": "(DANGER) NEG FAIRE",
           "exemples": [
             {
               "phrase": "Sois prudent !",
@@ -3516,7 +3499,7 @@
           ]
         },
         {
-          "quasibloc": "Z AVOIR BESOIN DE Y (X FAIRE Y POUR Z)",
+          "quasibloc": "(Z AVOIR BESOIN DE Y) X FAIRE Y POUR Z",
           "exemples": [
             {
               "phrase": "Le serveur sert les clients.",
@@ -3525,7 +3508,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR Y (X POUVOIR FAIRE W)",
+          "quasibloc": "(X AVOIR Y) X POUVOIR FAIRE W",
           "exemples": [
             {
               "phrase": "Pierre a le temps pour préparer le dîner.",
@@ -3534,7 +3517,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR Y (Y DEVOIR FAIRE)",
+          "quasibloc": "(X AVOIR Y) Y DEVOIR FAIRE",
           "exemples": [
             {
               "phrase": "C'est le bon moment pour agir.",
@@ -3721,7 +3704,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAIRE ATTENTION",
@@ -3731,7 +3714,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE DÉTAIL (NEG X FAIRE ATTENTION À Y)",
+          "quasibloc": "(NEG Y ÊTRE DÉTAIL) X FAIRE ATTENTION À Y",
           "exemples": [
             {
               "phrase": "Pierre est méticuleux.",
@@ -3740,7 +3723,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE IMPORTANT (X FAIRE ATTENTION À Y)",
+          "quasibloc": "(NEG Y ÊTRE IMPORTANT) NEG X FAIRE ATTENTION À Y",
           "exemples": [
             {
               "phrase": "Pierre néglige sa santé.",
@@ -3754,7 +3737,7 @@
         }
       ]
     },
-    "updated": "2026-11-07"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAIRE PENSER",
@@ -3764,7 +3747,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Z PENSER Y (NEG X FAIRE PENSER Z À W)",
+          "quasibloc": "(NEG Z PENSER Y) X FAIRE PENSER Z À W",
           "exemples": [
             {
               "phrase": "Tu me distrais.",
@@ -3774,7 +3757,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAIRE PEUR",
@@ -3821,7 +3804,7 @@
           ]
         },
         {
-          "quasibloc": "X POUVOIR ATTEINDRE Y (X DEVOIR FAIRE UN EFFORT)",
+          "quasibloc": "(X POUVOIR ATTEINDRE Y) X DEVOIR FAIRE UN EFFORT",
           "exemples": [
             {
               "phrase": "A2 est un bas niveau de la connaissance d'une langue.",
@@ -3831,7 +3814,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAIRE À",
@@ -3938,7 +3921,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X APPUYER Y (X FONCTIONNER W)",
+          "quasibloc": "(X APPUYER Y) X FONCTIONNER W",
           "exemples": [
             {
               "phrase": "C'est un bouton.",
@@ -3948,7 +3931,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "GENRER",
@@ -4886,7 +4869,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X UTILISER Y (X JOUER AVEC Y)",
+          "quasibloc": "(X UTILISER Y) X JOUER AVEC Y",
           "exemples": [
             {
               "phrase": "Cette poupée est un jouet.",
@@ -4896,7 +4879,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "JOUET",
@@ -4930,7 +4913,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE DOULOUREUX (X JOUIR Y)",
+          "quasibloc": "(Y ÊTRE DOULOUREUX) X JOUIR Y",
           "exemples": [
             {
               "phrase": "Pierre est un vrai masochiste.",
@@ -4944,7 +4927,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "LANGUE",
@@ -5388,7 +5371,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X FAIRE (Y ÊTRE MIEUX)",
+          "quasibloc": "(X FAIRE) Y ÊTRE MIEUX",
           "exemples": [
             {
               "phrase": "Il a amélioré son français.",
@@ -5402,7 +5385,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MONOLOGUE",
@@ -5485,7 +5468,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X AVOIR Y (X POUVOIR MORDRE)",
+          "quasibloc": "(X AVOIR Y) X POUVOIR MORDRE",
           "exemples": [
             {
               "phrase": "Cette fille a des dents.",
@@ -5495,7 +5478,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MORT",
@@ -5519,7 +5502,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X FAIRE Y (X ÊTRE MORT)",
+          "quasibloc": "(X FAIRE Y) X ÊTRE MORT",
           "exemples": [
             {
               "phrase": "Marie s'est suicidée.",
@@ -5529,7 +5512,7 @@
         }
       ]
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MORT NATURELLE",
@@ -5627,16 +5610,24 @@
       ],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE ACCIDENT (X MOURIR DE Y)",
+          "quasibloc": "(Y ÊTRE ACCIDENT) X MOURIR DE Y",
           "exemples": [
             {
               "phrase": "Les civils ont péri dans un raid.",
               "ea": "Les raids sont survenus, donc les civils sont morts."
+            },
+            {
+              "phrase": "Il est mort de mort naturelle.",
+              "ea": "Ce n'était pas un accident, pourtant il en est mort."
+            },
+            {
+              "phrase": "Elle s'est éteinte paisiblement.",
+              "ea": "Rien ne lui est survenu de violent, pourtant elle est morte."
             }
           ]
         },
         {
-          "quasibloc": "X SUBIR Y (X MOURIR)",
+          "quasibloc": "(X SUBIR Y) X MOURIR",
           "exemples": [
             {
               "phrase": "Pierre a succombé à ses blessures.",
@@ -5645,24 +5636,11 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (Z MOURIR)",
+          "quasibloc": "(X FAIRE Y) Z MOURIR",
           "exemples": [
             {
               "phrase": "Marie a tué l'espoir.",
               "ea": "Marie a fait quelque chose, des suites de quoi l'espoir est mort."
-            }
-          ]
-        },
-        {
-          "quasibloc": "NEG Y ÊTRE ACCIDENT (NEG X MOURIR DE Y)",
-          "exemples": [
-            {
-              "phrase": "Il est mort de mort naturelle.",
-              "ea": "Ce n'était pas un accident, pourtant il en est mort."
-            },
-            {
-              "phrase": "Elle s'est éteinte paisiblement.",
-              "ea": "Rien ne lui est survenu de violent, pourtant elle est morte."
             }
           ]
         },
@@ -5690,7 +5668,7 @@
         }
       ]
     },
-    "updated": "2026-11-02"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MÉGENRER",
@@ -5803,7 +5781,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X FAIRE Y (Y ÊTRE NORMAL)",
+          "quasibloc": "(X FAIRE Y) Y ÊTRE NORMAL",
           "exemples": [
             {
               "phrase": "C'est habituel pour Pierre.",
@@ -5814,7 +5792,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE NORMAL",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "NOURRITURE",
@@ -5981,7 +5959,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X VOULOIR Y (X OBTENIR Y)",
+          "quasibloc": "(X VOULOIR Y) X OBTENIR Y",
           "exemples": [
             {
               "phrase": "Ce repas m'a satisfait.",
@@ -5996,7 +5974,7 @@
       ]
     },
     "template_syntaxique": "X OBTENIR Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "OBÉIR",
@@ -6442,7 +6420,7 @@
           ]
         },
         {
-          "quasibloc": "X VOULOIR AVOIR Y (X DEVOIR PAYER W)",
+          "quasibloc": "(X VOULOIR AVOIR Y) X DEVOIR PAYER W",
           "exemples": [
             {
               "phrase": "Ce manteau coûte 200 euros.",
@@ -6451,7 +6429,7 @@
           ]
         },
         {
-          "quasibloc": "NEG Y COÛTER (NEG X DEVOIR PAYER)",
+          "quasibloc": "(NEG Y COÛTER) NEG X DEVOIR PAYER",
           "exemples": [
             {
               "phrase": "L'entrée au musée est gratuite aujourd'hui.",
@@ -6473,7 +6451,7 @@
           ]
         },
         {
-          "quasibloc": "Z DEVOIR À Z (Z PAYER)",
+          "quasibloc": "(Z DEVOIR À Z) Z PAYER",
           "exemples": [
             {
               "phrase": "Pierre rembourse Marie.",
@@ -6502,7 +6480,7 @@
       ]
     },
     "template_syntaxique": "X PAYER Y À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PENSER",
@@ -6512,7 +6490,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Z DIRE Y À X (X PENSER Y)",
+          "quasibloc": "(Z DIRE Y À X) X PENSER Y",
           "exemples": [
             {
               "phrase": "Marie a convaincu Pierre de devenir un militant pour l'écologie.",
@@ -6530,7 +6508,7 @@
           ]
         },
         {
-          "quasibloc": "NEG Y ÊTRE IMPORTANT (NEG X PENSER À Y)",
+          "quasibloc": "(Y ÊTRE IMPORTANT) X PENSER À Y",
           "exemples": [
             {
               "phrase": "Il est mesquin de marchander.",
@@ -6547,7 +6525,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X SAVOIR Y (NEG X PENSER Y)",
+          "quasibloc": "(X SAVOIR Y) X PENSER Y",
           "exemples": [
             {
               "phrase": "Je soupçonne Pierre d'avoir menti.",
@@ -6567,7 +6545,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X CHOISIR Y (NEG X PERDRE W)",
+          "quasibloc": "(NEG X CHOISIR Y) X PERDRE W",
           "exemples": [
             {
               "phrase": "C'est un dilemme.",
@@ -6588,7 +6566,8 @@
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "PERMETTRE",
@@ -6769,7 +6748,7 @@
           ]
         },
         {
-          "quasibloc": "X VOULOIR (X POUVOIR)",
+          "quasibloc": "(X VOULOIR) X POUVOIR",
           "exemples": [
             {
               "phrase": "Quand on veut, on peut.",
@@ -6798,7 +6777,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PRENDRE",
@@ -6821,7 +6800,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "*X* PASSER (*X* PRENDRE À Z)",
+          "quasibloc": "(*X* PASSER) *X* PRENDRE À Z",
           "exemples": [
             {
               "phrase": "Avec le temps, j'ai moins d'énergie.",
@@ -6830,7 +6809,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X PAYER À Z (NEG X PRENDRE Y)",
+          "quasibloc": "(X PAYER À Z) X PRENDRE Y",
           "exemples": [
             {
               "phrase": "Il a volé les pommes.",
@@ -6842,7 +6821,7 @@
     },
     "template_syntaxique": "X PRENDRE Y",
     "nb": "FACILE et PRENDRE partagent le même aspect (X FAIRE DC X AVOIR Y) mais diffèrent par l'application : FACILE porte l'accent sur Y (l'objet est aisé à obtenir), PRENDRE sur X (l'agent s'empare). Cette parenté se voit dans les locutions du type « il suffit de prendre » : il n'y a qu'à faire le geste pour l'avoir.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PREUVE",
@@ -7227,7 +7206,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "Z PAYER À X (X PRÊTER À Z)",
+          "quasibloc": "(Z PAYER À X) X PRÊTER À Z",
           "exemples": [
             {
               "phrase": "Pierre loue un appartement.",
@@ -7239,7 +7218,7 @@
     },
     "nb": "PRÊTER et EMPRUNTER ont le même aspect différencié par application.",
     "template_syntaxique": "X PRÊTER Y À Z",
-    "updated": "2026-12-03",
+    "updated": "2026-12-25",
     "verification": {
       "titre": "13 paraphrases argumentatives",
       "texte": [
@@ -7628,13 +7607,13 @@
       ],
       "externe": [
         {
-          "quasibloc": "X DONNER Y À Z (Z DEVOIR RENDRE Y À X)",
+          "quasibloc": "(X DONNER Y À Z) Z DEVOIR RENDRE Y À X",
           "exemples": []
         }
       ]
     },
     "nb": "",
-    "updated": "2026-12-03",
+    "updated": "2026-12-25",
     "verification": {
       "titre": "24 paraphrases argumentatives",
       "texte": [
@@ -8006,17 +7985,12 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y DEVOIR SE PASSER (X RESTER)",
+          "quasibloc": "(Y DEVOIR SE PASSER) X RESTER",
           "exemples": [
             {
               "phrase": "Pierre attend le bus.",
               "ea": "Le bus devrait arriver, donc Pierre reste là."
-            }
-          ]
-        },
-        {
-          "quasibloc": "NEG Y DEVOIR SE PASSER (NEG X RESTER)",
-          "exemples": [
+            },
             {
               "phrase": "Pierre traîne au café.",
               "ea": "Rien ne doit se passer, pourtant Pierre reste là."
@@ -8029,7 +8003,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "REVENIR",
@@ -8039,7 +8013,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X PASSER (NEG X REVENIR)",
+          "quasibloc": "(X PASSER) NEG X REVENIR",
           "exemples": [
             {
               "phrase": "Le temps perdu ne se rattrape pas.",
@@ -8049,7 +8023,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "RICHE",
@@ -8122,7 +8096,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y SE PRODUIRE (X RÉAGIR À Y)",
+          "quasibloc": "(NEG Y SE PRODUIRE) NEG X RÉAGIR À Y",
           "exemples": [
             {
               "phrase": "Cet événement est tout à fait normal.",
@@ -8140,7 +8114,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "RÉCALCITRANT",
@@ -8205,7 +8179,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE FAUTE (X DEVOIR RÉPONDRE DE Y)",
+          "quasibloc": "(Y ÊTRE FAUTE) X DEVOIR RÉPONDRE DE Y",
           "exemples": [
             {
               "phrase": "Tu es responsable de tes propres malheurs.",
@@ -8222,7 +8196,7 @@
           ]
         },
         {
-          "quasibloc": "X SAVOIR Y (X RÉPONDRE)",
+          "quasibloc": "(X SAVOIR Y) X RÉPONDRE",
           "exemples": [
             {
               "phrase": "Il savait, il a répondu tout de suite.",
@@ -8241,7 +8215,7 @@
       ]
     },
     "template_syntaxique": "X RÉPONDRE À Z",
-    "updated": "2026-09-21"
+    "updated": "2026-12-25"
   },
   {
     "headword": "RÉSILIENCE",
@@ -8284,7 +8258,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE PROBLÈME (X POUVOIR RÉSOUDRE Y)",
+          "quasibloc": "(Y ÊTRE PROBLÈME) X POUVOIR RÉSOUDRE Y",
           "exemples": [
             {
               "phrase": "Voilà la solution.",
@@ -8301,7 +8275,8 @@
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "RÊVER",
@@ -8364,7 +8339,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "NEG X VOULOIR FAIRE Y (X POUVOIR S'EMPÊCHER Y)",
+          "quasibloc": "(X VOULOIR FAIRE Y) NEG X POUVOIR S'EMPÊCHER Y",
           "exemples": [
             {
               "phrase": "Pierre achète compulsivement.",
@@ -8374,7 +8349,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "S'ENNUYER",
@@ -8384,7 +8359,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE UNIFORME (X S'ENNUYER)",
+          "quasibloc": "(Y ÊTRE UNIFORME) X S'ENNUYER",
           "exemples": [
             {
               "phrase": "Ce sermon est monotone.",
@@ -8394,7 +8369,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "S'IDENTIFIER",
@@ -8455,11 +8430,11 @@
       ],
       "externe": [
         {
-          "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
+          "quasibloc": "(NEG Y ÊTRE GRAVE) NEG X S'INQUIÉTER DE Y",
           "exemples": []
         },
         {
-          "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
+          "quasibloc": "(Y ÊTRE GRAVE) X S'INQUIÉTER DE Y",
           "exemples": []
         }
       ]
@@ -8614,7 +8589,7 @@
           ]
         },
         {
-          "quasibloc": "Z DIRE Y (X SAVOIR Y)",
+          "quasibloc": "(Z DIRE Y) X SAVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre a compris Marie.",
@@ -8627,7 +8602,7 @@
           ]
         },
         {
-          "quasibloc": "NEG Z DIRE Y (NEG X SAVOIR Y)",
+          "quasibloc": "(NEG Z DIRE Y) NEG X SAVOIR Y",
           "exemples": [
             {
               "phrase": "Le journaliste a passé sous silence cette affaire.",
@@ -8640,7 +8615,7 @@
           ]
         },
         {
-          "quasibloc": "X MONTRER Y À Z (Z SAVOIR W)",
+          "quasibloc": "(X MONTRER Y À Z) Z SAVOIR W",
           "exemples": [
             {
               "phrase": "Cette rose est la preuve de mes sentiments.",
@@ -8649,7 +8624,7 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE POSSIBLE (X SAVOIR Y)",
+          "quasibloc": "(Y ÊTRE POSSIBLE) X SAVOIR Y",
           "exemples": [
             {
               "phrase": "Pierre est sûr de l'honnêteté de Paul.",
@@ -8693,7 +8668,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (X SAVOIR W DE Z)",
+          "quasibloc": "(X FAIRE Y) X SAVOIR W DE Z",
           "exemples": [
             {
               "phrase": "C'est un test.",
@@ -8715,7 +8690,7 @@
         }
       ]
     },
-    "updated": "2026-09-21"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE FIER",
@@ -8725,7 +8700,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Z DEVOIR FAIRE Y (X SE FIER À Z)",
+          "quasibloc": "(Z DEVOIR FAIRE Y) X SE FIER À Z",
           "exemples": [
             {
               "phrase": "C'est une voiture fiable.",
@@ -8738,15 +8713,12 @@
             {
               "phrase": "Confie-lui les clés, il est fiable.",
               "ea": "Il doit t'ouvrir, donc tu peux t'en remettre à lui."
-            },
-            {
-              "phrase": "Ce n'est pas une source fiable.",
-              "ea": "Elle devrait informer, pourtant on ne s'y fie pas."
             }
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE PASSER",
@@ -8765,7 +8737,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (Y SE PASSER)",
+          "quasibloc": "(X FAIRE Y) Y SE PASSER",
           "exemples": [
             {
               "phrase": "Pierre a causé l'effondrement du marché.",
@@ -8774,7 +8746,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (W SE PASSER)",
+          "quasibloc": "(X FAIRE Y) W SE PASSER",
           "exemples": [
             {
               "phrase": "Ce médicament fait de l'effet.",
@@ -8787,7 +8759,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X ATTENDRE Y (NEG Y SE PASSER)",
+          "quasibloc": "(X ATTENDRE Y) Y SE PASSER",
           "exemples": [
             {
               "phrase": "La réponse est immédiate.",
@@ -8854,7 +8826,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE PRODUIRE",
@@ -8892,7 +8864,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE TRAUMATIQUE (NEG X SE RELEVER)",
+          "quasibloc": "(NEG Y ÊTRE TRAUMATIQUE) X SE RELEVER",
           "exemples": [
             {
               "phrase": "Elle a fait preuve d'une grande résilience après son accident.",
@@ -8910,7 +8882,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE RÉPÉTER",
@@ -9058,7 +9030,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "NEG X ÊTRE MALADE (NEG X SE VOIR)",
+          "quasibloc": "(NEG X ÊTRE MALADE) NEG X SE VOIR",
           "exemples": [
             {
               "phrase": "Pierre est en bonne santé.",
@@ -9071,7 +9043,7 @@
           ]
         },
         {
-          "quasibloc": "X ÊTRE MALADE (X SE VOIR)",
+          "quasibloc": "(X ÊTRE MALADE) X SE VOIR",
           "exemples": [
             {
               "phrase": "Le patient est symptomatique.",
@@ -9085,7 +9057,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SEMBLER",
@@ -9906,7 +9878,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X SÉPARER DE Y (NEG W UNIR X ET Y)",
+          "quasibloc": "(NEG X SÉPARER DE Y) *W* UNIR X ET Y",
           "exemples": [
             {
               "phrase": "La Vierge est notre porte vers le ciel.",
@@ -9916,7 +9888,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "UTILE",
@@ -9984,7 +9956,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR BESOIN Y (X UTILISER Y)",
+          "quasibloc": "(X AVOIR BESOIN Y) X UTILISER Y",
           "exemples": [
             {
               "phrase": "J'ai besoin d'enfoncer ce clou.",
@@ -9999,7 +9971,7 @@
       ]
     },
     "template_syntaxique": "X UTILISER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VACANT",
@@ -10034,7 +10006,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "Y ÊTRE VIEUX (NEG X VALORISER Y)",
+          "quasibloc": "(Y ÊTRE VIEUX) NEG X VALORISER Y",
           "exemples": [
             {
               "phrase": "Un style vieillot.",
@@ -10044,7 +10016,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VENDRE",
@@ -10245,7 +10217,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "PERF (X MOURIR) (NEG X VIVRE)",
+          "quasibloc": "(PERF (NEG X MOURIR)) X VIVRE",
           "exemples": [
             {
               "phrase": "Pierre a ressuscité.",
@@ -10257,7 +10229,7 @@
     },
     "nb": "VIVRE implique une continuité de l'être : ce qui a été continue d'être.",
     "template_syntaxique": "X VIVRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VOIR",
@@ -10375,7 +10347,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X AVOIR Y (X VOULOIR AVOIR Y)",
+          "quasibloc": "(NEG X AVOIR Y) X VOULOIR AVOIR Y",
           "exemples": [
             {
               "phrase": "J'ai besoin d'une voiture.",
@@ -10439,7 +10411,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VULGAIRE",

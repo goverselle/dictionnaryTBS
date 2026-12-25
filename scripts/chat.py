@@ -24,6 +24,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional, List, Dict
 
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from qb_parse import split_quasibloc  # noqa: E402
+
 import spacy
 import mlconjug3
 
@@ -179,15 +183,13 @@ def parse_template(template: str, headword: str) -> Dict[str, str]:
 # =====================================================================
 
 def parse_quasibloc(qb: str):
-    """Parse un quasi-bloc ``A (B)`` en ``(seg_left, seg_right)``.
-    Retourne ``None`` si le format ne match pas."""
-    if not qb:
+    """Parse un quasi-bloc ``x (y)`` ou ``(x) y`` en ``(x, y)`` : antécédent
+    et conséquent de l'aspect normatif ``x DC y``, quel que soit le côté
+    du mot décrit (voir qb_parse.py). ``None`` si le format ne match pas."""
+    parsed = split_quasibloc((qb or "").replace("*", ""))
+    if not parsed:
         return None
-    qb = qb.replace("*", "").strip()
-    m = re.match(r"^(.*?)\s*\((.*)\)\s*$", qb)
-    if not m:
-        return None
-    return m.group(1).strip(), m.group(2).strip()
+    return parsed[0], parsed[1]
 
 
 def parse_aspect(aspect: str):

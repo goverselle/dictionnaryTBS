@@ -3,10 +3,16 @@
 Extracteur de quasi-blocs depuis les aspects internes du dictionnaire TBS.
 
 Pour chaque aspect interne ``L conn R`` d'une entrée, on construit un
-quasi-bloc unique ``L (R)`` (ou ``L (flip(R))`` si ``conn = PT``, d'après
-le carré argumentatif ``A PT B ≡ A DC NEG B``). Ce qb est ajouté au
-champ ``signification.externe`` de **chaque** mot atomique cité dans
-les segments L et R. Si le mot cité n'a pas d'entrée, un stub minimal
+quasi-bloc pour chaque mot atomique cité, dans la notation de Carel
+(Parler, pp. 41-46) : le mot est le segment fixe, hors parenthèse.
+
+- mot du segment L : ``L (R)`` si ``conn = DC``, ``L (NEG R)`` si ``conn = PT``
+  (converses ``L DC R`` / ``L PT NEG R``) ;
+- mot du segment R : ``(L) R`` si ``conn = DC``, ``(NEG L) R`` si ``conn = PT``
+  (transposés ``L DC R`` / ``NEG L PT R``).
+
+Les doubles NEG s'annulent. Le qb est ajouté au champ
+``signification.externe`` du mot. Si le mot cité n'a pas d'entrée, un stub minimal
 est créé avec un ``interne`` vide.
 
 Usage :
@@ -126,46 +132,82 @@ def _apply_neg(seg: str) -> str:
     return f"NEG {seg}".strip()
 
 
-def build_quasibloc(parsed_aspect, raw_aspect: str) -> str:
-    """Construit la chaîne de quasi-bloc à partir d'un aspect parsé.
+def build_quasibloc(parsed_aspect, raw_aspect: str = "", side: str = "L") -> str:
+    """Construit le quasi-bloc d'un aspect pour un mot du segment ``side``.
 
-    La forme retournée suit la convention ``<seg_gauche> (<seg_droit>)``
-    normalisée en forme DC : si le connecteur est PT, on flippe le
-    segment droit (A PT B ≡ A DC NEG B, A PT NEG B ≡ A DC B).
-    Cela garantit qu'un aspect normatif et son transgressif produisent
-    le même quasi-bloc unique.
+    ``side = "L"`` (mot à gauche) : ``L (R)``, avec R flippé si PT.
+    ``side = "R"`` (mot à droite) : ``(L) R``, avec L flippé si PT.
+    Un aspect normatif et son transgressif donnent ainsi le même qb.
     """
     n1, seg1, conn, n2, seg2 = parsed_aspect
-    left = seg1
-    if n1:
-        left = _apply_neg(left)
-    right = seg2
-    if n2:
-        right = _apply_neg(right)
+    left = _apply_neg(seg1) if n1 else seg1
+    right = _apply_neg(seg2) if n2 else seg2
     if conn == "PT":
-        right = flip_segment(right)
+        if side == "R":
+            left = flip_segment(left)
+        else:
+            right = flip_segment(right)
     left = re.sub(r"\s+", " ", left).strip()
     right = re.sub(r"\s+", " ", right).strip()
-    return f"{left} ({right})"
+    return f"({left}) {right}" if side == "R" else f"{left} ({right})"
+
+
+def normalize_pronominal(p: str) -> str:
+    """``SE ARRÊTER`` → ``S'ARRÊTER`` ; apostrophe typographique → droite."""
+    p = p.replace("\u2019", "'")
+    return re.sub(r"^SE ([AEIOUYÀÂÉÈÊËÎÏÔÙÛÜH])", r"S'\1", p)
+
+
+def segment_words(seg: str) -> set:
+    """Mots-entrées auxquels un segment renvoie : le prédicat nettoyé,
+    sans le modal (``DEVOIR PAYER`` → PAYER) et le modal seul
+    (``DEVOIR PAYER`` → DEVOIR), ``ÊTRE`` + adjectif réduit à l'adjectif."""
+    seg = re.sub(r"\s+", " ", seg.replace("*", "")).strip()
+    m = re.match(r"^PERF\s*\((.*)\)$", seg)
+    inner = m.group(1).strip() if m else seg
+    inner = re.sub(r"^NEG\s+", "", inner)
+    inner = re.sub(r"^([XYZW])\s+NEG\s+", r"\1 ", inner)
+    seg = f"PERF ({inner})" if m else inner
+    words = set()
+    for (p, *_rest) in extract_predicates(seg):
+        p = normalize_pronominal(clean_pred_name(p or ""))
+        if not p or p in SKIP_PREDS or p in ROLE_VARS:
+            continue
+        words.add(p)
+        toks = p.split()
+        # locutions : « AVOIR BESOIN » renvoie aussi à BESOIN, « ÊTRE ACCIDENT » à ACCIDENT
+        for i in range(len(toks)):
+            for j in range(i + 1, len(toks) + 1):
+                words.add(" ".join(toks[i:j]))
+        base = strip_modal(p)
+        if base != p:
+            words.add(base)
+            words.add(p.split()[0])
+    return words
+
+
+def collect_predicates_by_side(parsed_aspect) -> List[Tuple[str, str]]:
+    """Prédicats atomiques des deux segments, avec leur côté
+    (``"L"`` ou ``"R"``). Marqueurs PERF/NEG et variables exclus ; un
+    modal en tête est retiré (``POUVOIR ATTEINDRE`` → ATTEINDRE)."""
+    _n1, seg1, _conn, _n2, seg2 = parsed_aspect
+    out = []
+    for side, seg in (("L", seg1), ("R", seg2)):
+        for (p, _sv, _ov, _rv, _perf) in extract_predicates(seg):
+            p = clean_pred_name(p or "")
+            if not p or p in SKIP_PREDS or p in ROLE_VARS:
+                continue
+            p = strip_modal(p)
+            if p and (p, side) not in out:
+                out.append((p, side))
+    return out
 
 
 def collect_predicates(parsed_aspect) -> List[str]:
-    """Retourne la liste des prédicats atomiques mentionnés dans les deux
-    segments d'un aspect, en excluant les marqueurs PERF et les
-    variables de rôle. Les prédicats composés (ex. ``POUVOIR ATTEINDRE``)
-    sont retournés tels quels, comme un seul prédicat."""
-    _n1, seg1, _conn, _n2, seg2 = parsed_aspect
+    """Liste des prédicats des deux segments, sans le côté."""
     preds = []
-    for seg in (seg1, seg2):
-        for (p, _sv, _ov, _rv, _perf) in extract_predicates(seg):
-            p = clean_pred_name(p or "")
-            if not p or p in SKIP_PREDS:
-                continue
-            if p in ROLE_VARS:
-                continue
-            p = strip_modal(p)
-            if not p or p in preds:
-                continue
+    for p, _side in collect_predicates_by_side(parsed_aspect):
+        if p not in preds:
             preds.append(p)
     return preds
 
@@ -221,10 +263,9 @@ def main(apply: bool) -> int:
             parsed = parse_aspect(raw)
             if not parsed:
                 continue
-            qb = build_quasibloc(parsed, raw)
             exemples = item.get("exemples", []) or []
-            preds = collect_predicates(parsed)
-            for p in preds:
+            for p, side in collect_predicates_by_side(parsed):
+                qb = build_quasibloc(parsed, raw, side)
                 key = (p, normalize_qb_key(qb))
                 if key in seen_keys:
                     continue

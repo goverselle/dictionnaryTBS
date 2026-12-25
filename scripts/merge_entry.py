@@ -28,7 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from chat import parse_aspect, extract_predicates, ROLE_VARS  # noqa: E402
 from extract_quasiblocs import (                                # noqa: E402
-    build_quasibloc, collect_predicates, normalize_qb_key,
+    build_quasibloc, collect_predicates_by_side, normalize_qb_key,
     create_stub,
 )
 
@@ -86,10 +86,9 @@ def _extract_quasiblocs(dictionnaire, new_entries):
             parsed = parse_aspect(raw)
             if not parsed:
                 continue
-            qb = build_quasibloc(parsed, raw)
             exemples = item.get("exemples", []) or []
-            preds = collect_predicates(parsed)
-            for p in preds:
+            for p, side in collect_predicates_by_side(parsed):
+                qb = build_quasibloc(parsed, raw, side)
                 if p not in by_hw:
                     stub = create_stub(p)
                     by_hw[p] = stub
