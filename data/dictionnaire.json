@@ -4008,7 +4008,16 @@
           "square_value": null
         }
       ],
-      "externe": []
+      "externe": [
+        {
+          "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
+          "exemples": []
+        },
+        {
+          "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
+          "exemples": []
+        }
+      ]
     },
     "updated": "2026-12-25"
   },
@@ -4427,7 +4436,16 @@
           "square_value": null
         }
       ],
-      "externe": []
+      "externe": [
+        {
+          "quasibloc": "NEG Y ÊTRE IMPORTANT (NEG X PENSER À Y)",
+          "exemples": []
+        },
+        {
+          "quasibloc": "Y ÊTRE IMPORTANT (X FAIRE ATTENTION À Y)",
+          "exemples": []
+        }
+      ]
     },
     "nb": "À vérifier : pour les emplois tournés vers le futur (« il est important que tu viennes »), A pourrait être Y POUVOIR ARRIVER.",
     "updated": "2026-12-25"
@@ -8356,7 +8374,16 @@
           "square_value": null
         }
       ],
-      "externe": []
+      "externe": [
+        {
+          "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
+          "exemples": []
+        },
+        {
+          "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
+          "exemples": []
+        }
+      ]
     },
     "updated": "2026-12-25"
   },
