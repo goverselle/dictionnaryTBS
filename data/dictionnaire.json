@@ -2,9 +2,44 @@
   {
     "headword": "ACCIDENT",
     "letter": "A",
-    "template_syntaxique": "",
+    "template_syntaxique": "X AVOIR UN ACCIDENT",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "Y ÊTRE MAL DC NEG PERF (Y DEVOIR ARRIVER À X)",
+          "exemples": [
+            {
+              "phrase": "Il a eu un accident de voiture en rentrant du travail.",
+              "ea": "C'était mauvais, donc ça n'aurait pas dû lui arriver."
+            },
+            {
+              "phrase": "Un accident sur le chantier a blessé deux ouvriers.",
+              "ea": "C'était mauvais, donc ça n'aurait pas dû leur arriver."
+            }
+          ],
+          "fondateur1": "ÊTRE MAL",
+          "fondateur2": "DEVOIR ARRIVER",
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Lien doxal : ce qui est mauvais ne doit pas arriver."
+            },
+            {
+              "type": 4,
+              "texte": "Négation : « ce n'était pas un accident » conserve MAL et donne la converse Y ÊTRE MAL PT PERF (Y DEVOIR ARRIVER À X) : c'était prémédité."
+            },
+            {
+              "type": 4,
+              "texte": "NEG PERF (Y DEVOIR ARRIVER À X), « ne pas avoir dû arriver », présuppose que Y est arrivé ; au niveau inférieur : PERF (Y ARRIVER À X) PT NEG Y DEVOIR ARRIVER À X."
+            },
+            {
+              "type": 4,
+              "texte": "Carré : MAL PT PERF DEVOIR ARRIVER = prémédité ; NEG MAL DC PERF DEVOIR ARRIVER = normal, prévu ; NEG MAL PT NEG PERF DEVOIR ARRIVER = heureux hasard."
+            }
+          ],
+          "square_value": null
+        }
+      ],
       "externe": [
         {
           "quasibloc": "Y ÊTRE ACCIDENT (X MOURIR DE Y)",
@@ -17,7 +52,7 @@
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ACHETER",
