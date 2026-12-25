@@ -963,22 +963,21 @@
     "signification": {
       "interne": [
         {
-          "aspect": "FAIRE DC NEG SANCTION",
+          "aspect": "X FAIRE Y DC NEG Z SANCTIONNER X",
           "exemples": [
             {
               "phrase": "Tu as le droit de te garer ici.",
-              "ea": "Tu te gares ici, donc tu n'es pas sanctionné."
+              "ea": "Si tu te gares ici, tu ne seras pas sanctionné."
             }
           ],
           "fondateur1": "FAIRE",
-          "fondateur2": "SANCTION",
+          "fondateur2": "SANCTIONNER",
           "criteres": [],
           "square_value": null
         }
       ],
       "externe": []
     },
-    "nb": "Exemple de l'aspect interne proposé par Claude, à valider.",
     "updated": "2026-12-25"
   },
   {
