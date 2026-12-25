@@ -45,8 +45,12 @@
           "quasibloc": "Y ÊTRE ACCIDENT (X MOURIR DE Y)",
           "exemples": [
             {
-              "phrase": "Il y a eu un accident, ils sont morts.",
-              "ea": "C'était un accident, donc ils sont morts."
+              "phrase": "",
+              "ea": "C'était un accident, donc il en est mort."
+            },
+            {
+              "phrase": "",
+              "ea": "C'était un accident, pourtant il n'en est pas mort."
             }
           ]
         }
@@ -90,8 +94,12 @@
           "quasibloc": "(X VOIR Y) X AIMER Y",
           "exemples": [
             {
-              "phrase": "Viens voir ce coucher de soleil !",
-              "ea": "Si tu vois, tu vas aimer."
+              "phrase": "",
+              "ea": "Il l'a vu, donc il l'a aimé."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne l'a pas vu, pourtant il l'a aimé."
             }
           ]
         },
@@ -99,8 +107,12 @@
           "quasibloc": "(X GOÛTER Y) X AIMER Y",
           "exemples": [
             {
-              "phrase": "Tu dois absolument goûter sa tarte.",
-              "ea": "Si tu goûtes, tu vas aimer."
+              "phrase": "",
+              "ea": "Tu as goûté, donc tu as aimé."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu n'as pas goûté, pourtant tu as aimé."
             }
           ]
         },
@@ -108,12 +120,12 @@
           "quasibloc": "X AIMER Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "J'aime le chocolat donc je le mange assez souvent.",
-              "ea": "Je l'aime, donc je le fais."
+              "phrase": "",
+              "ea": "Il aime danser, donc il le fait."
             },
             {
-              "phrase": "J'aime le chocolat pourtant je le mange très souvent.",
-              "ea": "Je l'aime, pourtant je le fais quand même."
+              "phrase": "",
+              "ea": "Il aime danser, pourtant il ne le fait pas."
             }
           ]
         }
@@ -158,8 +170,12 @@
           "quasibloc": "(X TERMINER Y) NEG X POUVOIR AMÉLIORER Y",
           "exemples": [
             {
-              "phrase": "Ce travail est parfait.",
-              "ea": "On a terminé le travail, donc on ne peut pas l'améliorer."
+              "phrase": "",
+              "ea": "Il a terminé le texte, donc il ne peut pas l'améliorer."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas terminé le texte, pourtant il ne peut pas l'améliorer."
             }
           ]
         }
@@ -283,12 +299,12 @@
           "quasibloc": "(NEG X SAVOIR Y) X ÊTRE ANXIEUX",
           "exemples": [
             {
-              "phrase": "Sans nouvelles de l'hôpital, elle tourne en rond.",
-              "ea": "Elle ne sait pas comment ça va finir, donc elle est anxieuse."
+              "phrase": "",
+              "ea": "Il ne sait pas comment ça finit, donc il est anxieux."
             },
             {
-              "phrase": "Il sait très bien comment ça va finir, et pourtant il est anxieux.",
-              "ea": "Il sait comment ça va finir, pourtant il est anxieux."
+              "phrase": "",
+              "ea": "Il sait comment ça finit, pourtant il est anxieux."
             }
           ]
         },
@@ -296,11 +312,11 @@
           "quasibloc": "(NEG X CONTRÔLER Y) X ÊTRE ANXIEUX",
           "exemples": [
             {
-              "phrase": "En avion, il serre les accoudoirs pendant tout le vol.",
+              "phrase": "",
               "ea": "Il ne contrôle pas la situation, donc il est anxieux."
             },
             {
-              "phrase": "Il tient lui-même le volant, et pourtant il est anxieux.",
+              "phrase": "",
               "ea": "Il contrôle la situation, pourtant il est anxieux."
             }
           ]
@@ -309,12 +325,12 @@
           "quasibloc": "X ÊTRE ANXIEUX (NEG X DORMIR)",
           "exemples": [
             {
-              "phrase": "La veille de l'oral, il n'a pas fermé l'œil.",
+              "phrase": "",
               "ea": "Il est anxieux, donc il ne dort pas."
             },
             {
-              "phrase": "Elle était anxieuse, et pourtant elle a dormi toute la nuit.",
-              "ea": "Elle est anxieuse, pourtant elle dort."
+              "phrase": "",
+              "ea": "Il est anxieux, pourtant il dort."
             }
           ]
         },
@@ -322,11 +338,11 @@
           "quasibloc": "X ÊTRE ANXIEUX (Z RASSURER X)",
           "exemples": [
             {
-              "phrase": "Le médecin prend le temps de lui expliquer chaque étape.",
+              "phrase": "",
               "ea": "Il est anxieux, donc on le rassure."
             },
             {
-              "phrase": "Personne ne lui a dit un mot avant l'opération.",
+              "phrase": "",
               "ea": "Il est anxieux, pourtant on ne le rassure pas."
             }
           ]
@@ -335,12 +351,12 @@
           "quasibloc": "X ÊTRE ANXIEUX (X VÉRIFIER Y)",
           "exemples": [
             {
-              "phrase": "Elle est revenue deux fois voir si le gaz était coupé.",
-              "ea": "Elle est anxieuse, donc elle vérifie."
+              "phrase": "",
+              "ea": "Elle est anxieuse, donc elle vérifie le gaz."
             },
             {
-              "phrase": "Il avait peur d'oublier son passeport, et il est parti sans regarder.",
-              "ea": "Il est anxieux, pourtant il ne vérifie pas."
+              "phrase": "",
+              "ea": "Elle est anxieuse, pourtant elle ne vérifie pas le gaz."
             }
           ]
         },
@@ -348,12 +364,12 @@
           "quasibloc": "X ÊTRE ANXIEUX (NEG X SE CONCENTRER)",
           "exemples": [
             {
-              "phrase": "Ses résultats tardent, il n'arrive pas à lire une page.",
+              "phrase": "",
               "ea": "Il est anxieux, donc il ne se concentre pas."
             },
             {
-              "phrase": "Anxieuse, elle a pourtant rendu un devoir impeccable.",
-              "ea": "Elle est anxieuse, pourtant elle se concentre."
+              "phrase": "",
+              "ea": "Il est anxieux, pourtant il se concentre."
             }
           ]
         }
@@ -415,8 +431,12 @@
           "quasibloc": "X APPRENDRE Y (PERF (X ATTENDRE Y))",
           "exemples": [
             {
-              "phrase": "Son comportement m'étonne.",
-              "ea": "J'ai appris comment il se comporte, pourtant je ne m'attendais pas à cela."
+              "phrase": "",
+              "ea": "Il a appris la nouvelle, donc il l'avait attendue."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a appris la nouvelle, pourtant il ne l'avait pas attendue."
             }
           ]
         }
@@ -424,7 +444,7 @@
     },
     "nb": "Négation métalinguistique : « Tu ne m'as rien appris, je le savais déjà. »",
     "template_syntaxique": "X APPRENDRE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "APPUYER",
@@ -437,14 +457,18 @@
           "quasibloc": "X APPUYER Y (X FONCTIONNER W)",
           "exemples": [
             {
-              "phrase": "C'est un bouton.",
-              "ea": "Si tu appuies sur ça, tu vas allumer la lampe."
+              "phrase": "",
+              "ea": "On appuie sur le bouton, donc ça fonctionne."
+            },
+            {
+              "phrase": "",
+              "ea": "On appuie sur le bouton, pourtant ça ne fonctionne pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ARGENT",
@@ -471,8 +495,12 @@
           "quasibloc": "Y ÊTRE ARGENT (X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Pierre paye le boulanger.",
-              "ea": "C'est de l'argent, donc Pierre le donne au boulanger."
+              "phrase": "",
+              "ea": "C'est de l'argent, donc il le lui donne."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est de l'argent, pourtant il ne le lui donne pas."
             }
           ]
         },
@@ -480,14 +508,18 @@
           "quasibloc": "X AVOIR ARGENT (X ACHETER Y)",
           "exemples": [
             {
-              "phrase": "Pierre dépense beaucoup.",
-              "ea": "Pierre a de l'argent, donc il achète."
+              "phrase": "",
+              "ea": "Il a de l'argent, donc il achète la maison."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a de l'argent, pourtant il n'achète pas la maison."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ARRIVER",
@@ -500,12 +532,12 @@
           "quasibloc": "(X VOIR Y) Y DEVOIR ARRIVER",
           "exemples": [
             {
-              "phrase": "L'horizon s'éclaircit.",
-              "ea": "On voit quelque chose, donc cela doit arriver."
+              "phrase": "",
+              "ea": "Il voit l'orage, donc l'orage doit arriver."
             },
             {
-              "phrase": "Un nouvel horizon.",
-              "ea": "On voit une possibilité, donc elle doit se réaliser."
+              "phrase": "",
+              "ea": "Il ne voit pas l'orage, pourtant l'orage doit arriver."
             }
           ]
         }
@@ -596,12 +628,12 @@
           "quasibloc": "(X FAIRE UN EFFORT) X ATTEINDRE Y",
           "exemples": [
             {
-              "phrase": "C6 est un haut niveau de la connaissance d'une langue.",
-              "ea": "Pour atteindre le niveau C6, il faut faire beaucoup d'effort."
+              "phrase": "",
+              "ea": "Elle fait un effort, donc elle atteint le sommet."
             },
             {
-              "phrase": "Vous pouvez atteindre le niveau A2 sans faire trop d'effort.",
-              "ea": "Pas besoin de faire un effort, donc on atteint."
+              "phrase": "",
+              "ea": "Elle ne fait pas d'effort, pourtant elle atteint le sommet."
             }
           ]
         },
@@ -609,16 +641,12 @@
           "quasibloc": "(X VISER Y) X ATTEINDRE Y",
           "exemples": [
             {
-              "phrase": "Un geste précis.",
-              "ea": "Le geste vise quelque chose, donc il l'atteint."
+              "phrase": "",
+              "ea": "Il vise la cible, donc il l'atteint."
             },
             {
-              "phrase": "Un tir précis.",
-              "ea": "Le tir vise la cible, donc il l'atteint."
-            },
-            {
-              "phrase": "Le mot précis.",
-              "ea": "En ayant ce mot, tu diras ce que tu veux."
+              "phrase": "",
+              "ea": "Il ne vise pas la cible, pourtant il l'atteint."
             }
           ]
         }
@@ -655,15 +683,19 @@
           "quasibloc": "NEG X ATTENDRE Y (NEG Y SE PASSER)",
           "exemples": [
             {
-              "phrase": "La réponse est immédiate.",
-              "ea": "On n'a pas attendu, pourtant la réponse arrive."
+              "phrase": "",
+              "ea": "Il n'attend pas la réunion, donc elle ne se passe pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'attend pas la réunion, pourtant elle se passe."
             }
           ]
         }
       ]
     },
     "template_syntaxique": "X ATTENDRE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ATTENTIF",
@@ -708,8 +740,12 @@
           "quasibloc": "(Y ÊTRE DANGEREUX) X ÊTRE ATTENTIF À Y",
           "exemples": [
             {
-              "phrase": "Il était attentif à la route.",
-              "ea": "La route était dangereuse, donc il y était attentif."
+              "phrase": "",
+              "ea": "La route est dangereuse, donc il y est attentif."
+            },
+            {
+              "phrase": "",
+              "ea": "La route n'est pas dangereuse, pourtant il y est attentif."
             }
           ]
         }
@@ -788,8 +824,12 @@
           "quasibloc": "(X PAYER À Z) X AVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre achète les pommes à Marie.",
-              "ea": "Pierre paye à Marie, donc Pierre a des pommes."
+              "phrase": "",
+              "ea": "Il a payé le vendeur, donc il a le vélo."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas payé le vendeur, pourtant il a le vélo."
             }
           ]
         },
@@ -797,8 +837,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X DEVOIR PAYER W)",
           "exemples": [
             {
-              "phrase": "Ce manteau coûte 200 euros.",
-              "ea": "Tu veux avoir ce manteau, donc tu dois payer 200 euros."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il doit payer le prix."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, pourtant il ne doit pas payer le prix."
             }
           ]
         },
@@ -806,8 +850,12 @@
           "quasibloc": "X AVOIR Y (X POUVOIR MORDRE)",
           "exemples": [
             {
-              "phrase": "Cette fille a des dents.",
-              "ea": "Si elle a des dents, elle peut mordre."
+              "phrase": "",
+              "ea": "Le chien a des dents, donc il peut mordre."
+            },
+            {
+              "phrase": "",
+              "ea": "Le chien a des dents, pourtant il ne peut pas mordre."
             }
           ]
         },
@@ -815,8 +863,12 @@
           "quasibloc": "PERF (X AVOIR Y) (Z AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre donne l'objet à Paul.",
-              "ea": "Pierre a eu l'objet, de ce fait c'est Paul qui a l'objet maintenant."
+              "phrase": "",
+              "ea": "Son père avait la maison, donc elle a la maison."
+            },
+            {
+              "phrase": "",
+              "ea": "Son père avait la maison, pourtant elle n'a pas la maison."
             }
           ]
         },
@@ -824,20 +876,12 @@
           "quasibloc": "(X FAIRE) X AVOIR Y",
           "exemples": [
             {
-              "phrase": "C'est facile à comprendre.",
-              "ea": "On fait l'effort, donc on comprend."
+              "phrase": "",
+              "ea": "Il a fait le nécessaire, donc il a eu le poste."
             },
             {
-              "phrase": "Un exercice facile.",
-              "ea": "On le fait, donc on réussit."
-            },
-            {
-              "phrase": "Il a eu la chance de le rencontrer.",
-              "ea": "Il n'a pas fait d'effort, pourtant il l'a rencontré."
-            },
-            {
-              "phrase": "Quelle chance !",
-              "ea": "Tu n'as rien fait, pourtant tu as obtenu."
+              "phrase": "",
+              "ea": "Il n'a rien fait, pourtant il a eu le poste."
             }
           ]
         },
@@ -845,8 +889,12 @@
           "quasibloc": "X AVOIR Y (X FAIRE W)",
           "exemples": [
             {
-              "phrase": "Le marteau est un instrument.",
-              "ea": "Si tu as un marteau, tu peux enfoncer le clou."
+              "phrase": "",
+              "ea": "Il a du temps, donc il fait du sport."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a du temps, pourtant il ne fait pas de sport."
             }
           ]
         },
@@ -854,12 +902,12 @@
           "quasibloc": "X AVOIR Y (X POUVOIR FAIRE)",
           "exemples": [
             {
-              "phrase": "Quand Marie est malade, Pierre est une main : il fait toutes les tâches ménagères.",
-              "ea": "Pierre a ses mains, donc il peut faire les tâches."
+              "phrase": "",
+              "ea": "Il a des outils, donc il peut le faire."
             },
             {
-              "phrase": "J'ai besoin de ma main pour répondre à l'appel.",
-              "ea": "J'ai ma main, donc je peux répondre."
+              "phrase": "",
+              "ea": "Il a des outils, pourtant il ne peut pas le faire."
             }
           ]
         },
@@ -867,16 +915,12 @@
           "quasibloc": "X AVOIR Y (X DIRE Y)",
           "exemples": [
             {
-              "phrase": "Les mots me manquent.",
-              "ea": "Je voudrais dire, pourtant je n'ai pas de mots."
+              "phrase": "",
+              "ea": "Il a les mots, donc il les dit."
             },
             {
-              "phrase": "Il cherche ses mots.",
-              "ea": "Il veut dire quelque chose, donc il cherche des mots."
-            },
-            {
-              "phrase": "Le mot juste.",
-              "ea": "On a un seul mot, pourtant on dit pleinement."
+              "phrase": "",
+              "ea": "Il a les mots, pourtant il ne les dit pas."
             }
           ]
         },
@@ -884,12 +928,12 @@
           "quasibloc": "X AVOIR BESOIN Y (X DEVOIR AVOIR Z)",
           "exemples": [
             {
-              "phrase": "Tu as le temps nécessaire pour finir la tâche.",
-              "ea": "Tu as besoin de finir la tâche, donc tu dois avoir le temps."
+              "phrase": "",
+              "ea": "Il a besoin de cette voiture, donc il doit avoir de l'argent."
             },
             {
-              "phrase": "L'argent nécessaire pour le voyage.",
-              "ea": "Tu as besoin de faire le voyage, donc tu dois avoir l'argent."
+              "phrase": "",
+              "ea": "Il a besoin de cette voiture, pourtant il ne doit pas avoir d'argent."
             }
           ]
         },
@@ -897,8 +941,12 @@
           "quasibloc": "(X FAIRE Y) X AVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre obtient une bonne note.",
-              "ea": "Pierre a étudié, donc il a eu une bonne note."
+              "phrase": "",
+              "ea": "Il a fait le gâteau, donc il a le gâteau."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas fait le gâteau, pourtant il a le gâteau."
             }
           ]
         },
@@ -906,8 +954,12 @@
           "quasibloc": "X AVOIR Y (X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Pierre partage son gâteau avec Marie.",
-              "ea": "Pierre a le gâteau, donc il en donne à Marie."
+              "phrase": "",
+              "ea": "Il a du pain, donc il en donne à son voisin."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a du pain, pourtant il n'en donne pas à son voisin."
             }
           ]
         },
@@ -915,8 +967,12 @@
           "quasibloc": "X AVOIR Y (X POUVOIR FAIRE W)",
           "exemples": [
             {
-              "phrase": "Pierre a le temps pour préparer le dîner.",
-              "ea": "Pierre a ceci, donc il peut préparer le dîner."
+              "phrase": "",
+              "ea": "Il a une voiture, donc il peut faire le trajet."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a une voiture, pourtant il ne peut pas faire le trajet."
             }
           ]
         },
@@ -924,8 +980,12 @@
           "quasibloc": "X AVOIR Y (Y DEVOIR FAIRE)",
           "exemples": [
             {
-              "phrase": "C'est le bon moment pour agir.",
-              "ea": "On a ce moment, donc on doit agir."
+              "phrase": "",
+              "ea": "Il a un employé, donc l'employé doit faire le travail."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a un employé, pourtant l'employé ne doit pas faire le travail."
             }
           ]
         },
@@ -933,8 +993,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X ESSAYER Y)",
           "exemples": [
             {
-              "phrase": "Pierre tente sa chance.",
-              "ea": "Il est possible que Pierre gagne, donc Pierre l'essaye."
+              "phrase": "",
+              "ea": "Il veut avoir ce manteau, donc il l'essaie."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce manteau, pourtant il ne l'essaie pas."
             }
           ]
         },
@@ -942,8 +1006,12 @@
           "quasibloc": "(NEG X FAIRE Y) NEG X AVOIR Z",
           "exemples": [
             {
-              "phrase": "J'ai échoué à l'examen.",
-              "ea": "J'ai fait quelque chose, pourtant je n'ai pas eu mon examen."
+              "phrase": "",
+              "ea": "Il n'a pas fait le travail, donc il n'a pas eu son diplôme."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a fait le travail, pourtant il n'a pas eu son diplôme."
             }
           ]
         },
@@ -951,8 +1019,12 @@
           "quasibloc": "(NEG Y ÊTRE NÉCESSAIRE) NEG X AVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre est pauvre.",
-              "ea": "La voiture lui est nécessaire pour se rendre au travail, pourtant il ne peut pas l'acheter."
+              "phrase": "",
+              "ea": "La voiture n'est pas nécessaire, donc il n'a pas de voiture."
+            },
+            {
+              "phrase": "",
+              "ea": "La voiture est nécessaire, pourtant il n'a pas de voiture."
             }
           ]
         },
@@ -960,12 +1032,12 @@
           "quasibloc": "(NEG Y ÊTRE CHER) X AVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre est riche.",
-              "ea": "La voiture est chère, pourtant Pierre l'a."
+              "phrase": "",
+              "ea": "La voiture n'est pas chère, donc Pierre l'a."
             },
             {
-              "phrase": "Un pays riche.",
-              "ea": "Ces ressources coûtent cher, pourtant le pays les a."
+              "phrase": "",
+              "ea": "La voiture est chère, pourtant Pierre l'a."
             }
           ]
         },
@@ -973,20 +1045,12 @@
           "quasibloc": "(X FAIRE) X VOULOIR AVOIR Y",
           "exemples": [
             {
-              "phrase": "Il travaille.",
-              "ea": "Il fait quelque chose, donc c'est qu'il veut l'avoir."
+              "phrase": "",
+              "ea": "Il a fait le travail, donc il veut avoir la récompense."
             },
             {
-              "phrase": "Personne ne travaille pour rien.",
-              "ea": "On fait, donc on veut avoir."
-            },
-            {
-              "phrase": "Elle a travaillé son concours toute l'année.",
-              "ea": "Elle a fait, donc elle voulait l'avoir."
-            },
-            {
-              "phrase": "Arrête de jouer et travaille.",
-              "ea": "Fais, puisque tu veux l'avoir."
+              "phrase": "",
+              "ea": "Il n'a pas fait le travail, pourtant il veut avoir la récompense."
             }
           ]
         },
@@ -994,16 +1058,12 @@
           "quasibloc": "(X SE SERVIR DE Y) X AVOIR W",
           "exemples": [
             {
-              "phrase": "Ce manteau est utile en hiver.",
-              "ea": "On s'en sert, donc on a chaud."
+              "phrase": "",
+              "ea": "Il se sert de son téléphone, donc il a les nouvelles."
             },
             {
-              "phrase": "La voiture est utile pour Pierre.",
-              "ea": "Il s'en sert, donc il arrive loin."
-            },
-            {
-              "phrase": "Ce dictionnaire m'est utile.",
-              "ea": "Je m'en sers, donc j'ai la réponse."
+              "phrase": "",
+              "ea": "Il ne se sert pas de son téléphone, pourtant il a les nouvelles."
             }
           ]
         },
@@ -1011,16 +1071,12 @@
           "quasibloc": "NEG X AVOIR Y (X VOULOIR AVOIR Y)",
           "exemples": [
             {
-              "phrase": "J'ai besoin d'une voiture.",
-              "ea": "Je n'ai pas de voiture, donc je veux une voiture."
+              "phrase": "",
+              "ea": "Il n'a pas de voiture, donc il veut avoir une voiture."
             },
             {
-              "phrase": "Tu as besoin d'aide ?",
-              "ea": "Tu n'as pas d'aide, donc tu veux de l'aide."
-            },
-            {
-              "phrase": "Il a besoin d'argent.",
-              "ea": "Il n'a pas d'argent, donc il veut de l'argent."
+              "phrase": "",
+              "ea": "Il n'a pas de voiture, pourtant il ne veut pas avoir de voiture."
             }
           ]
         },
@@ -1028,8 +1084,12 @@
           "quasibloc": "X AVOIR Y (NEG X VOULOIR AVOIR Y′)",
           "exemples": [
             {
-              "phrase": "Il a un croissant, mais il en veut un autre.",
-              "ea": "Il a un croissant, donc il n'en veut pas un autre."
+              "phrase": "",
+              "ea": "Il a une voiture, donc il ne veut pas avoir d'autre voiture."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a une voiture, pourtant il veut avoir une autre voiture."
             }
           ]
         },
@@ -1037,8 +1097,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X POUVOIR AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Anna veut une pomme, mais elle ne peut pas l'avoir.",
-              "ea": "Anna veut (avoir) une pomme, donc elle peut l'avoir."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il peut l'avoir."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, pourtant il ne peut pas l'avoir."
             }
           ]
         },
@@ -1046,8 +1110,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Anna veut une pomme, mais elle n'en a pas.",
-              "ea": "Anna veut (avoir) une pomme, donc elle en a une."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il l'a."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, pourtant il ne l'a pas."
             }
           ]
         },
@@ -1055,8 +1123,12 @@
           "quasibloc": "(X REGARDER) X VOULOIR AVOIR Y",
           "exemples": [
             {
-              "phrase": "Il cherche ses clés.",
-              "ea": "Il regarde, donc il veut avoir ses clés."
+              "phrase": "",
+              "ea": "Elle regarde la vitrine, donc elle veut avoir la robe."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne regarde pas la vitrine, pourtant elle veut avoir la robe."
             }
           ]
         },
@@ -1064,8 +1136,12 @@
           "quasibloc": "(X CHERCHER Y) X AVOIR Y",
           "exemples": [
             {
-              "phrase": "J'ai trouvé mes clés.",
-              "ea": "J'ai cherché mes clés, donc je les ai."
+              "phrase": "",
+              "ea": "Il a cherché ses clés, donc il les a."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas cherché ses clés, pourtant il les a."
             }
           ]
         }
@@ -1109,12 +1185,12 @@
           "quasibloc": "(DANGER) AVOIR PEUR",
           "exemples": [
             {
-              "phrase": "Il n'y a pas de danger, pourtant il a peur.",
-              "ea": "Il n'y a pas de danger, pourtant il a peur."
+              "phrase": "",
+              "ea": "Il y a un danger, donc il a peur."
             },
             {
-              "phrase": "Personne ne le menace, pourtant il a peur.",
-              "ea": "Personne ne le menace, pourtant il a peur."
+              "phrase": "",
+              "ea": "Il n'y a pas de danger, pourtant il a peur."
             }
           ]
         }
@@ -1194,8 +1270,12 @@
           "quasibloc": "(X FAIRE W) Y ÊTRE BEAU",
           "exemples": [
             {
-              "phrase": "Il a embelli sa pièce.",
-              "ea": "Il a fait quelque chose, donc sa pièce est belle."
+              "phrase": "",
+              "ea": "Il a fait le ménage, donc la maison est belle."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas fait le ménage, pourtant la maison est belle."
             }
           ]
         }
@@ -1215,8 +1295,12 @@
           "quasibloc": "(Y COÛTER W) W ÊTRE BEAUCOUP",
           "exemples": [
             {
-              "phrase": "Ce manteau est cher.",
-              "ea": "Ce manteau coûte un certain prix, donc c'est beaucoup."
+              "phrase": "",
+              "ea": "Ça coûte cent euros, donc c'est beaucoup."
+            },
+            {
+              "phrase": "",
+              "ea": "Ça ne coûte pas cent euros, pourtant c'est beaucoup."
             }
           ]
         }
@@ -1262,8 +1346,12 @@
           "quasibloc": "NEG X AVOIR BESOIN DE Y (NEG X DÉPENSER Y)",
           "exemples": [
             {
-              "phrase": "Tu n'as pas besoin d'une nouvelle voiture.",
-              "ea": "Tu n'en as pas besoin, donc tu ne vas pas dépenser pour ça."
+              "phrase": "",
+              "ea": "Il n'a pas besoin de cet argent, donc il ne le dépense pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas besoin de cet argent, pourtant il le dépense."
             }
           ]
         },
@@ -1271,8 +1359,12 @@
           "quasibloc": "X AVOIR BESOIN Y (X DEVOIR AVOIR Z)",
           "exemples": [
             {
-              "phrase": "Tu as besoin de finir ce projet avant lundi.",
-              "ea": "Tu en as besoin, donc tu dois avoir le temps."
+              "phrase": "",
+              "ea": "Il a besoin de cette voiture, donc il doit avoir de l'argent."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a besoin de cette voiture, pourtant il ne doit pas avoir d'argent."
             }
           ]
         },
@@ -1280,8 +1372,12 @@
           "quasibloc": "Z AVOIR BESOIN DE Y (X FAIRE Y POUR Z)",
           "exemples": [
             {
-              "phrase": "Les clients ont besoin d'aide.",
-              "ea": "Ils ont besoin, donc quelqu'un fait ça pour eux."
+              "phrase": "",
+              "ea": "Elle a besoin des courses, donc il fait les courses pour elle."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle a besoin des courses, pourtant il ne fait pas les courses pour elle."
             }
           ]
         },
@@ -1289,8 +1385,12 @@
           "quasibloc": "X AVOIR BESOIN Y (X UTILISER Y)",
           "exemples": [
             {
-              "phrase": "J'ai besoin de me déplacer loin.",
-              "ea": "J'en ai besoin, donc j'utilise la voiture."
+              "phrase": "",
+              "ea": "Il a besoin de la voiture, donc il l'utilise."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a besoin de la voiture, pourtant il ne l'utilise pas."
             }
           ]
         },
@@ -1298,14 +1398,18 @@
           "quasibloc": "Z AVOIR BESOIN DE Y (NEG Z DONNER Y À X)",
           "exemples": [
             {
-              "phrase": "Elle a besoin de cette écharpe.",
-              "ea": "Elle en a besoin, donc elle ne va pas la donner."
+              "phrase": "",
+              "ea": "Elle a besoin de son écharpe, donc elle ne te la donne pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle a besoin de son écharpe, pourtant elle te la donne."
             }
           ]
         }
       ]
     },
-    "updated": "2026-09-30"
+    "updated": "2026-12-25"
   },
   {
     "headword": "BLASÉ",
@@ -1539,8 +1643,12 @@
           "quasibloc": "(X PASSER) Y CHANGER",
           "exemples": [
             {
-              "phrase": "Les temps changent.",
+              "phrase": "",
               "ea": "Le temps passe, donc les choses changent."
+            },
+            {
+              "phrase": "",
+              "ea": "Le temps ne passe pas, pourtant les choses changent."
             }
           ]
         }
@@ -1572,12 +1680,12 @@
           "quasibloc": "Y ÊTRE CHER (NEG X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre est riche.",
-              "ea": "La voiture est chère, pourtant Pierre l'a."
+              "phrase": "",
+              "ea": "La voiture est chère, donc il ne l'a pas."
             },
             {
-              "phrase": "Un pays riche.",
-              "ea": "Ces ressources coûtent cher, pourtant le pays les a."
+              "phrase": "",
+              "ea": "La voiture est chère, pourtant il l'a."
             }
           ]
         }
@@ -1585,13 +1693,13 @@
     },
     "nb": "CHER et BON MARCHÉ partagent le même bloc COÛTER — ÊTRE BEAUCOUP. La règle « ce qui coûte ne se donne pas » est portée par COÛTER (quasi-bloc externe), dont CHER hérite par décomposition.",
     "template_syntaxique": "Y ÊTRE CHER",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "CHERCHER",
     "letter": "C",
     "template_syntaxique": "X CHERCHER Y",
-    "updated": "2026-12-05",
+    "updated": "2026-12-25",
     "signification": {
       "interne": [
         {
@@ -1613,12 +1721,12 @@
           "quasibloc": "X CHERCHER Y (X TROUVER Y)",
           "exemples": [
             {
-              "phrase": "J'ai bien cherché, j'ai fini par trouver un appart.",
-              "ea": "J'ai bien cherché, donc j'ai fini par trouver un appart."
+              "phrase": "",
+              "ea": "Il cherche ses clés, donc il les trouve."
             },
             {
-              "phrase": "J'ai cherché mes clés partout.",
-              "ea": "J'ai cherché mes clés partout, pourtant je ne les ai pas trouvées."
+              "phrase": "",
+              "ea": "Il cherche ses clés, pourtant il ne les trouve pas."
             }
           ]
         },
@@ -1626,8 +1734,12 @@
           "quasibloc": "X CHERCHER Y (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "J'ai trouvé mes clés.",
-              "ea": "J'ai cherché mes clés, donc je les ai."
+              "phrase": "",
+              "ea": "Il a cherché ses clés, donc il les a."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a cherché ses clés, pourtant il ne les a pas."
             }
           ]
         }
@@ -1645,25 +1757,18 @@
           "quasibloc": "X CHOISIR Y (NEG X PERDRE W)",
           "exemples": [
             {
-              "phrase": "C'est un dilemme.",
-              "ea": "On choisit, pourtant on y perd."
+              "phrase": "",
+              "ea": "Il choisit ce chemin, donc il ne perd rien."
             },
             {
-              "phrase": "Rester auprès de sa mère ou partir au front.",
-              "ea": "Il choisit, pourtant il perd l'autre."
-            },
-            {
-              "phrase": "Il fallait sauver l'un des deux.",
-              "ea": "On en sauve un, pourtant on perd l'autre."
-            },
-            {
-              "phrase": "Quoi qu'elle décide, elle y laisse quelque chose.",
-              "ea": "Elle décide, pourtant elle perd."
+              "phrase": "",
+              "ea": "Il choisit ce chemin, pourtant il perd quelque chose."
             }
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "CIRCONSTANCE",
@@ -1709,14 +1814,18 @@
           "quasibloc": "X ÊTRE CISGENRE (X AVOIR PRIVILÈGE)",
           "exemples": [
             {
-              "phrase": "Il ne se rend pas compte de son privilège cisgenre.",
-              "ea": "Il est cisgenre, donc il a un privilège."
+              "phrase": "",
+              "ea": "Elle est cisgenre, donc elle a un privilège."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle est cisgenre, pourtant elle n'a pas de privilège."
             }
           ]
         }
       ]
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-25"
   },
   {
     "headword": "CLASSER",
@@ -1795,8 +1904,12 @@
           "quasibloc": "(X PARTAGER Y AVEC Z) X COMPRENDRE Z",
           "exemples": [
             {
-              "phrase": "Cette danse des abeilles est en fait une langue.",
-              "ea": "Les abeilles partagent ceci, donc elles se comprennent."
+              "phrase": "",
+              "ea": "Il partage sa vie avec elle, donc il la comprend."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne partage pas sa vie avec elle, pourtant il la comprend."
             }
           ]
         },
@@ -1804,8 +1917,12 @@
           "quasibloc": "(NEG Y ÊTRE DIFFICILE) X COMPRENDRE Y",
           "exemples": [
             {
-              "phrase": "Pierre est intelligent.",
-              "ea": "Même si c'est difficile, Pierre comprend."
+              "phrase": "",
+              "ea": "Ce n'est pas difficile, donc il comprend."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est difficile, pourtant il comprend."
             }
           ]
         }
@@ -1869,16 +1986,12 @@
           "quasibloc": "(NEG X FAIRE Y) NEG X POUVOIR CONTINUER Y",
           "exemples": [
             {
-              "phrase": "Il y a un problème.",
-              "ea": "On avait commencé quelque chose, pourtant on ne peut pas le poursuivre."
+              "phrase": "",
+              "ea": "Il ne fait pas le travail, donc il ne peut pas le continuer."
             },
             {
-              "phrase": "On verse l'eau, et elle coule à côté : le verre est fêlé.",
-              "ea": "On a commencé à verser, pourtant on ne peut pas continuer."
-            },
-            {
-              "phrase": "Un bras reste coincé dans la manche.",
-              "ea": "On a commencé à s'habiller, pourtant on ne peut pas continuer."
+              "phrase": "",
+              "ea": "Il fait le travail, pourtant il ne peut pas le continuer."
             }
           ]
         }
@@ -1987,16 +2100,12 @@
           "quasibloc": "(NEG X GENRER Z DE Y) NEG Y CORRESPONDRE À Z",
           "exemples": [
             {
-              "phrase": "Sa mère continue de le mégenrer.",
-              "ea": "Sa mère le genre au féminin, pourtant le féminin ne correspond pas à son identité."
+              "phrase": "",
+              "ea": "Sa mère ne le genre pas au masculin, donc le masculin ne lui correspond pas."
             },
             {
-              "phrase": "Je passe mon temps à me demander si je dois reprendre les gens quand ils me mégenrent.",
-              "ea": "Les gens me genrent d'une certaine façon, pourtant elle ne correspond pas à ce que je suis."
-            },
-            {
-              "phrase": "L'employeuse mégenrait systématiquement son employée en la qualifiant de « jeune homme ».",
-              "ea": "Elle la genrait au masculin, pourtant le masculin ne correspondait pas à cette personne."
+              "phrase": "",
+              "ea": "Sa mère le genre au masculin, pourtant le masculin ne lui correspond pas."
             }
           ]
         }
@@ -2080,8 +2189,12 @@
           "quasibloc": "Y COÛTER W (W ÊTRE BEAUCOUP)",
           "exemples": [
             {
-              "phrase": "Ce manteau est cher.",
-              "ea": "Ce manteau coûte un certain prix, donc c'est beaucoup."
+              "phrase": "",
+              "ea": "Ça coûte cent euros, donc c'est beaucoup."
+            },
+            {
+              "phrase": "",
+              "ea": "Ça coûte cent euros, pourtant ce n'est pas beaucoup."
             }
           ]
         },
@@ -2089,12 +2202,12 @@
           "quasibloc": "NEG Y COÛTER (NEG X DEVOIR PAYER)",
           "exemples": [
             {
-              "phrase": "L'entrée au musée est gratuite aujourd'hui.",
-              "ea": "L'entrée ne coûte rien, donc tu n'as pas à payer."
+              "phrase": "",
+              "ea": "Ça ne coûte rien, donc tu ne dois pas payer."
             },
             {
-              "phrase": "Ce livre est gratuit.",
-              "ea": "Le livre ne coûte rien, donc tu n'as pas à payer."
+              "phrase": "",
+              "ea": "Ça ne coûte rien, pourtant tu dois payer."
             }
           ]
         },
@@ -2102,16 +2215,12 @@
           "quasibloc": "NEG Y COÛTER (X VOULOIR DÉPENSER Y)",
           "exemples": [
             {
-              "phrase": "Pierre est radin : il n'a jamais offert un café à personne sur son lieu de travail.",
-              "ea": "Le café ne coûte pas cher, pourtant Pierre ne veut pas dépenser pour l'offrir."
+              "phrase": "",
+              "ea": "Ces trois euros ne coûtent rien, donc il veut les dépenser."
             },
             {
-              "phrase": "Pierre est radin : il refuse de dépanner des amis de quelques dizaines de centimes.",
-              "ea": "Quelques centimes ne coûtent rien, pourtant il ne veut pas les dépenser."
-            },
-            {
-              "phrase": "Je ne te conseille pas d'être radin de trois euros quand tu choisis un hôtel dans ce pays.",
-              "ea": "Trois euros ne coûtent rien, pourtant tu ne veux pas les dépenser."
+              "phrase": "",
+              "ea": "Ces trois euros ne coûtent rien, pourtant il ne veut pas les dépenser."
             }
           ]
         }
@@ -2119,7 +2228,7 @@
     },
     "nb": "Le quasi-bloc externe code le corollaire pragmatique : ce qui coûte n'est pas à donner gratuitement. Base de la nuance GÉNÉREUX (donne malgré le coût). CHER et BON MARCHÉ héritent de cette règle via la décomposition du bloc COÛTER — ÊTRE BEAUCOUP.",
     "template_syntaxique": "Y COÛTER W à X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "CUIRE",
@@ -2165,12 +2274,12 @@
           "quasibloc": "Y ÊTRE DANGEREUX (X ÊTRE ATTENTIF À Y)",
           "exemples": [
             {
-              "phrase": "J’étais prudent.",
-              "ea": "Il y avait un danger, donc j’étais attentif."
+              "phrase": "",
+              "ea": "La route est dangereuse, donc il y est attentif."
             },
             {
-              "phrase": "Il est prudent sur la route.",
-              "ea": "La route est dangereuse, donc il y est attentif."
+              "phrase": "",
+              "ea": "La route est dangereuse, pourtant il n'y est pas attentif."
             }
           ]
         },
@@ -2178,18 +2287,18 @@
           "quasibloc": "NEG DANGER (NEG AVOIR PEUR)",
           "exemples": [
             {
-              "phrase": "Il n'y a pas de danger, pourtant il a peur.",
-              "ea": "Il n'y a pas de danger, pourtant il a peur."
+              "phrase": "",
+              "ea": "Il n'y a pas de danger, donc il n'a pas peur."
             },
             {
-              "phrase": "Personne ne le menace, pourtant il a peur.",
-              "ea": "Personne ne le menace, pourtant il a peur."
+              "phrase": "",
+              "ea": "Il n'y a pas de danger, pourtant il a peur."
             }
           ]
         }
       ]
     },
-    "updated": "2026-11-07"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DENTS",
@@ -2250,8 +2359,12 @@
           "quasibloc": "X DEVOIR À Z (X PAYER)",
           "exemples": [
             {
-              "phrase": "Pierre rembourse Marie.",
-              "ea": "Pierre doit à Marie, donc Pierre paye."
+              "phrase": "",
+              "ea": "Il doit de l'argent à Marie, donc il paie."
+            },
+            {
+              "phrase": "",
+              "ea": "Il doit de l'argent à Marie, pourtant il ne paie pas."
             }
           ]
         },
@@ -2259,8 +2372,12 @@
           "quasibloc": "(X POUVOIR) X DEVOIR",
           "exemples": [
             {
-              "phrase": "Tu peux le faire, donc tu dois le faire.",
-              "ea": "Si tu peux, tu dois."
+              "phrase": "",
+              "ea": "Tu peux le faire, donc tu dois le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu ne peux pas le faire, pourtant tu dois le faire."
             }
           ]
         }
@@ -2330,15 +2447,19 @@
           "quasibloc": "Y ÊTRE DIFFICILE (NEG X COMPRENDRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre est intelligent.",
-              "ea": "Même si c'est difficile, Pierre comprend."
+              "phrase": "",
+              "ea": "C'est difficile, donc il ne comprend pas."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est difficile, pourtant il comprend."
             }
           ]
         }
       ]
     },
     "template_syntaxique": "Y ÊTRE DIFFICILE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DILEMME",
@@ -2400,12 +2521,12 @@
           "quasibloc": "Z DIRE Y (X SAVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre a compris Marie.",
-              "ea": "Marie a dit quelque chose, donc Pierre le sait maintenant."
+              "phrase": "",
+              "ea": "Elle l'a dit, donc il le sait."
             },
             {
-              "phrase": "Je me suis réveillé et j'ai compris qu'il faisait déjà nuit, parce qu'il faisait noir.",
-              "ea": "La noirceur à l'extérieur dit qu'il est déjà nuit, donc je le sais."
+              "phrase": "",
+              "ea": "Elle l'a dit, pourtant il ne le sait pas."
             }
           ]
         },
@@ -2413,8 +2534,12 @@
           "quasibloc": "Z DIRE Y À X (X PENSER Y)",
           "exemples": [
             {
-              "phrase": "Marie a convaincu Pierre de devenir un militant pour l'écologie.",
-              "ea": "Marie dit des choses à Pierre, du fait de quoi il pense maintenant qu'il faut militer pour l'écologie."
+              "phrase": "",
+              "ea": "Elle lui dit que c'est vrai, donc il pense que c'est vrai."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle lui dit que c'est vrai, pourtant il ne pense pas que c'est vrai."
             }
           ]
         },
@@ -2422,20 +2547,12 @@
           "quasibloc": "(X IDENTIFIER Z COMME Y) X DIRE Y",
           "exemples": [
             {
-              "phrase": "Tout le monde a fait l'effort de me genrer correctement.",
-              "ea": "Ils m'ont identifié comme homme, donc ils ont dit « il »."
+              "phrase": "",
+              "ea": "Il identifie la plante comme une menthe, donc il dit « menthe »."
             },
             {
-              "phrase": "Il préférait qu'on le genre au masculin.",
-              "ea": "Il veut qu'on l'identifie comme homme, donc qu'on dise « il »."
-            },
-            {
-              "phrase": "La personne va se genrer naturellement dans la conversation.",
-              "ea": "Elle s'identifie comme femme, donc elle dit « elle » en parlant d'elle-même."
-            },
-            {
-              "phrase": "Je vais en toute logique genrer au masculin un individu à la barbe fournie.",
-              "ea": "Je l'identifie comme homme, donc je dis « il »."
+              "phrase": "",
+              "ea": "Il n'identifie pas la plante comme une menthe, pourtant il dit « menthe »."
             }
           ]
         },
@@ -2443,8 +2560,12 @@
           "quasibloc": "X DIRE Y À Z (Z DEVOIR FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Fermez la porte.",
-              "ea": "Je vous dis de fermer la porte, donc vous devez fermer la porte."
+              "phrase": "",
+              "ea": "Il lui dit de le faire, donc elle doit le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Il lui dit de le faire, pourtant elle ne doit pas le faire."
             }
           ]
         },
@@ -2452,8 +2573,12 @@
           "quasibloc": "(X AVOIR Y) X DIRE Y",
           "exemples": [
             {
-              "phrase": "Il cherche ses mots.",
-              "ea": "Il veut dire quelque chose, donc il cherche des mots."
+              "phrase": "",
+              "ea": "Il a les mots, donc il les dit."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas les mots, pourtant il les dit."
             }
           ]
         },
@@ -2461,12 +2586,12 @@
           "quasibloc": "X DIRE (Z FAIRE)",
           "exemples": [
             {
-              "phrase": "Il obéit à ses parents.",
-              "ea": "Ses parents disent, donc il fait."
+              "phrase": "",
+              "ea": "Ses parents le disent, donc il le fait."
             },
             {
-              "phrase": "Obéir aux ordres.",
-              "ea": "On reçoit un ordre, donc on fait."
+              "phrase": "",
+              "ea": "Ses parents le disent, pourtant il ne le fait pas."
             }
           ]
         },
@@ -2474,12 +2599,12 @@
           "quasibloc": "NEG Z DIRE Y (NEG X SAVOIR Y)",
           "exemples": [
             {
-              "phrase": "Le journaliste a passé sous silence cette affaire.",
-              "ea": "Le journaliste n'en a pas parlé, donc on ne le sait pas."
+              "phrase": "",
+              "ea": "Elle ne l'a pas dit, donc il ne le sait pas."
             },
             {
-              "phrase": "Il passe sous silence ses échecs.",
-              "ea": "Il n'en parle pas, donc personne ne les connaît."
+              "phrase": "",
+              "ea": "Elle ne l'a pas dit, pourtant il le sait."
             }
           ]
         },
@@ -2487,8 +2612,12 @@
           "quasibloc": "Z DIRE Y À X (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Marie persuade Pierre d'aller avec elle.",
-              "ea": "Marie dit des choses à Pierre, du fait de quoi il va avec elle."
+              "phrase": "",
+              "ea": "Elle lui dit de le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle lui dit de le faire, pourtant il ne le fait pas."
             }
           ]
         },
@@ -2496,8 +2625,12 @@
           "quasibloc": "(Z POSER UNE QUESTION À X) X DIRE Y À Z",
           "exemples": [
             {
-              "phrase": "Pierre répond à Marie.",
-              "ea": "Marie a posé une question, donc Pierre a dit quelque chose."
+              "phrase": "",
+              "ea": "Elle lui pose une question, donc il lui dit la réponse."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne lui pose pas de question, pourtant il lui dit la réponse."
             }
           ]
         },
@@ -2505,8 +2638,12 @@
           "quasibloc": "(X VOULOIR AVOIR Y) X DIRE A",
           "exemples": [
             {
-              "phrase": "Je voudrais un café, s'il vous plaît.",
-              "ea": "Je veux (avoir) un café, donc je dis « je veux un café »."
+              "phrase": "",
+              "ea": "Il veut avoir du pain, donc il dit « du pain »."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas avoir de pain, pourtant il dit « du pain »."
             }
           ]
         },
@@ -2514,8 +2651,12 @@
           "quasibloc": "(X VOULOIR FAIRE Y) X DIRE A",
           "exemples": [
             {
-              "phrase": "Anna veut manger une pomme, mais elle ne le dit pas.",
-              "ea": "Anna veut manger une pomme, donc elle dit qu'elle veut manger une pomme."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il dit « je le fais »."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas le faire, pourtant il dit « je le fais »."
             }
           ]
         }
@@ -2594,14 +2735,27 @@
       "externe": [
         {
           "quasibloc": "X DONNER Y À Z (Z DEVOIR RENDRE Y À X)",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il lui a donné le livre, donc elle doit le lui rendre."
+            },
+            {
+              "phrase": "",
+              "ea": "Il lui a donné le livre, pourtant elle ne doit pas le lui rendre."
+            }
+          ]
         },
         {
           "quasibloc": "(X AVOIR Y) X DONNER Y À Z",
           "exemples": [
             {
-              "phrase": "Pierre partage son gâteau avec Marie.",
-              "ea": "Pierre a le gâteau, donc il en donne à Marie."
+              "phrase": "",
+              "ea": "Il a du pain, donc il en donne à son voisin."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas de pain, pourtant il en donne à son voisin."
             }
           ]
         },
@@ -2609,8 +2763,12 @@
           "quasibloc": "(Y ÊTRE ARGENT) X DONNER Y À Z",
           "exemples": [
             {
-              "phrase": "Pierre paye le boulanger.",
-              "ea": "C'est de l'argent, donc Pierre le donne au boulanger."
+              "phrase": "",
+              "ea": "C'est de l'argent, donc il le lui donne."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas de l'argent, pourtant il le lui donne."
             }
           ]
         },
@@ -2618,8 +2776,12 @@
           "quasibloc": "PERF(Z DONNER Y À X) (X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Pierre rend le vélo à Marie.",
-              "ea": "Marie avait donné le vélo à Pierre, donc Pierre donne le vélo à Marie."
+              "phrase": "",
+              "ea": "Elle lui a donné un cadeau, donc il lui donne un cadeau."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle lui a donné un cadeau, pourtant il ne lui donne pas de cadeau."
             }
           ]
         },
@@ -2627,8 +2789,12 @@
           "quasibloc": "(X PASSER) X DONNER À Z",
           "exemples": [
             {
-              "phrase": "Laisse passer du temps, tu verras, cela ira mieux.",
-              "ea": "Le temps passe, donc il te donne quelque chose."
+              "phrase": "",
+              "ea": "Il passe, donc il donne au mendiant."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne passe pas, pourtant il donne au mendiant."
             }
           ]
         },
@@ -2636,8 +2802,12 @@
           "quasibloc": "(Z PAYER À X) X DONNER Y À Z",
           "exemples": [
             {
-              "phrase": "Marie vend des pommes à Pierre.",
-              "ea": "Pierre paye à Marie, donc Marie donne les pommes à Pierre."
+              "phrase": "",
+              "ea": "Elle a payé le vendeur, donc il lui donne le pain."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle n'a pas payé le vendeur, pourtant il lui donne le pain."
             }
           ]
         },
@@ -2645,20 +2815,12 @@
           "quasibloc": "X DEVOIR DONNER Y À Z (X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Mon mari est avare avec moi depuis notre mariage.",
-              "ea": "Il devrait me donner de l'argent, pourtant il ne m'en donne pas."
+              "phrase": "",
+              "ea": "Il doit lui donner le livre, donc il le lui donne."
             },
             {
-              "phrase": "Il est très riche, mais il est avare !",
-              "ea": "Il devrait donner (car il est riche), pourtant il ne donne pas."
-            },
-            {
-              "phrase": "Notre chef est avare de compliments.",
-              "ea": "Le chef devrait nous donner des compliments, pourtant il ne nous en donne pas."
-            },
-            {
-              "phrase": "La nature est avare des joies qu'elle nous donne.",
-              "ea": "La nature devrait nous donner de la joie, pourtant elle ne nous en donne pas."
+              "phrase": "",
+              "ea": "Il doit lui donner le livre, pourtant il ne le lui donne pas."
             }
           ]
         },
@@ -2666,8 +2828,12 @@
           "quasibloc": "NEG X DEVOIR DONNER Y À Z (NEG X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Il est généreux avec ses amis.",
-              "ea": "Il n'est pas obligé de leur donner, pourtant il leur donne."
+              "phrase": "",
+              "ea": "Il ne doit pas lui donner le livre, donc il ne le lui donne pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne doit pas lui donner le livre, pourtant il le lui donne."
             }
           ]
         },
@@ -2675,8 +2841,12 @@
           "quasibloc": "(NEG Z AVOIR BESOIN DE Y) Z DONNER Y À X",
           "exemples": [
             {
-              "phrase": "Elle a sacrifié son écharpe pour toi.",
-              "ea": "Elle avait besoin de l'écharpe elle-même, pourtant elle te l'a donnée."
+              "phrase": "",
+              "ea": "Elle n'a pas besoin de son écharpe, donc elle te la donne."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle a besoin de son écharpe, pourtant elle te la donne."
             }
           ]
         }
@@ -2697,18 +2867,18 @@
           "quasibloc": "Y ÊTRE DOULOUREUX (X JOUIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre est un vrai masochiste.",
+              "phrase": "",
               "ea": "C'est douloureux, donc il en jouit."
             },
             {
-              "phrase": "Elle est masochiste dans ses relations.",
-              "ea": "Ses relations sont douloureuses, donc elle en jouit."
+              "phrase": "",
+              "ea": "C'est douloureux, pourtant il n'en jouit pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DOUTER",
@@ -2783,16 +2953,12 @@
           "quasibloc": "(X SAVOIR Y) X DÉCIDER",
           "exemples": [
             {
-              "phrase": "Maintenant je sais, je peux trancher.",
-              "ea": "Je sais, donc je peux décider."
+              "phrase": "",
+              "ea": "Il sait la vérité, donc il décide."
             },
             {
-              "phrase": "Attends de savoir avant de choisir.",
-              "ea": "Tu sauras, donc tu pourras décider."
-            },
-            {
-              "phrase": "On saura demain, on verra à ce moment-là.",
-              "ea": "On saura, donc on décidera."
+              "phrase": "",
+              "ea": "Il ne sait pas la vérité, pourtant il décide."
             }
           ]
         }
@@ -2873,8 +3039,12 @@
           "quasibloc": "(NEG X AVOIR BESOIN DE Y) NEG X DÉPENSER Y",
           "exemples": [
             {
-              "phrase": "Pierre est économe.",
-              "ea": "Il n'a pas besoin de telle chose, donc il ne dépense pas pour elle."
+              "phrase": "",
+              "ea": "Il n'a pas besoin de cet argent, donc il ne le dépense pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a besoin de cet argent, pourtant il ne le dépense pas."
             }
           ]
         },
@@ -2882,8 +3052,12 @@
           "quasibloc": "NEG X DÉPENSER (X AVOIR ARGENT)",
           "exemples": [
             {
-              "phrase": "Pierre économise pour les vacances.",
-              "ea": "Pierre ne dépense pas, donc il a de l'argent."
+              "phrase": "",
+              "ea": "Il ne dépense pas, donc il a de l'argent."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne dépense pas, pourtant il n'a pas d'argent."
             }
           ]
         },
@@ -2891,16 +3065,12 @@
           "quasibloc": "(Y COÛTER) NEG X VOULOIR DÉPENSER Y",
           "exemples": [
             {
-              "phrase": "Pierre est radin : il n'a jamais offert un café à personne sur son lieu de travail.",
-              "ea": "Le café ne coûte pas cher, pourtant Pierre ne veut pas dépenser pour l'offrir."
+              "phrase": "",
+              "ea": "Ces trois euros coûtent, donc il ne veut pas les dépenser."
             },
             {
-              "phrase": "Pierre est radin : il refuse de dépanner des amis de quelques dizaines de centimes.",
-              "ea": "Quelques centimes ne coûtent rien, pourtant il ne veut pas les dépenser."
-            },
-            {
-              "phrase": "Je ne te conseille pas d'être radin de trois euros quand tu choisis un hôtel dans ce pays.",
-              "ea": "Trois euros ne coûtent rien, pourtant tu ne veux pas les dépenser."
+              "phrase": "",
+              "ea": "Ces trois euros ne coûtent rien, pourtant il ne veut pas les dépenser."
             }
           ]
         }
@@ -2921,8 +3091,12 @@
           "quasibloc": "(Y SE RÉPÉTER) Y DÉRANGER X",
           "exemples": [
             {
-              "phrase": "Le bruit de l'horloge m'énerve.",
-              "ea": "L'horloge fait tic-tac à répétition, donc cette répétition m'irrite."
+              "phrase": "",
+              "ea": "Ce bruit se répète, donc il le dérange."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce bruit ne se répète pas, pourtant il le dérange."
             }
           ]
         }
@@ -2941,14 +3115,18 @@
           "quasibloc": "Y ÊTRE DÉTAIL (NEG X FAIRE ATTENTION À Y)",
           "exemples": [
             {
-              "phrase": "Pierre est méticuleux.",
-              "ea": "Même si c'est un détail, Pierre y fera attention."
+              "phrase": "",
+              "ea": "C'est un détail, donc il n'y fait pas attention."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est un détail, pourtant il y fait attention."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "DÉTRUIRE",
@@ -2961,20 +3139,12 @@
           "quasibloc": "(NEG Y ÊTRE PRÉCIEUX) X DÉTRUIRE Y",
           "exemples": [
             {
-              "phrase": "C'est la guerre.",
-              "ea": "Ce qui a du prix, pourtant on le détruit."
+              "phrase": "",
+              "ea": "Ce vase n'est pas précieux, donc il le détruit."
             },
             {
-              "phrase": "Des siècles de cathédrale, trois jours de bombardement.",
-              "ea": "C'était précieux, pourtant on l'a détruit."
-            },
-            {
-              "phrase": "Ils ont brûlé la bibliothèque.",
-              "ea": "C'était précieux, pourtant ils l'ont détruit."
-            },
-            {
-              "phrase": "On envoie mourir des garçons de vingt ans.",
-              "ea": "Une vie a du prix, pourtant on la détruit."
+              "phrase": "",
+              "ea": "Ce vase est précieux, pourtant il le détruit."
             }
           ]
         }
@@ -3165,14 +3335,18 @@
           "quasibloc": "X POUVOIR ESPÉRER (X ESPÉRER)",
           "exemples": [
             {
-              "phrase": "Il faut être optimiste.",
-              "ea": "L'on peut avoir de l'espoir, donc l'on a l'espoir."
+              "phrase": "",
+              "ea": "Il peut espérer, donc il espère."
+            },
+            {
+              "phrase": "",
+              "ea": "Il peut espérer, pourtant il n'espère pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "ESSAYER",
@@ -3185,8 +3359,12 @@
           "quasibloc": "(X VOULOIR AVOIR Y) X ESSAYER Y",
           "exemples": [
             {
-              "phrase": "Pierre tente sa chance.",
-              "ea": "Il est possible que Pierre gagne, donc Pierre l'essaye."
+              "phrase": "",
+              "ea": "Il veut avoir ce manteau, donc il l'essaie."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas avoir ce manteau, pourtant il l'essaie."
             }
           ]
         }
@@ -3343,12 +3521,12 @@
           "quasibloc": "X FAIRE (Y ÊTRE MIEUX)",
           "exemples": [
             {
-              "phrase": "Il a amélioré son français.",
-              "ea": "Il a fait des efforts, donc son français est mieux."
+              "phrase": "",
+              "ea": "Il fait le ménage, donc la maison est mieux."
             },
             {
-              "phrase": "Améliorer les conditions de travail.",
-              "ea": "On fait quelque chose, donc les conditions sont mieux."
+              "phrase": "",
+              "ea": "Il fait le ménage, pourtant la maison n'est pas mieux."
             }
           ]
         },
@@ -3356,8 +3534,12 @@
           "quasibloc": "X FAIRE Y (Y SE PASSER)",
           "exemples": [
             {
-              "phrase": "Pierre a causé l'effondrement du marché.",
-              "ea": "Pierre a fait quelque chose, donc l'effondrement du marché s'est passé."
+              "phrase": "",
+              "ea": "Il fait la fête, donc la fête se passe."
+            },
+            {
+              "phrase": "",
+              "ea": "Il fait la fête, pourtant la fête ne se passe pas."
             }
           ]
         },
@@ -3365,12 +3547,12 @@
           "quasibloc": "PERF (X FAIRE Y) (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre continue de fumer.",
-              "ea": "Pierre a fumé, donc Pierre fume encore."
+              "phrase": "",
+              "ea": "Il l'a fait, donc il le fait."
             },
             {
-              "phrase": "Il continue ses études.",
-              "ea": "Il a fait ses études, donc il les fait encore."
+              "phrase": "",
+              "ea": "Il l'a fait, pourtant il ne le fait pas."
             }
           ]
         },
@@ -3378,12 +3560,12 @@
           "quasibloc": "X FAIRE Y (W SE PASSER)",
           "exemples": [
             {
-              "phrase": "Ce médicament fait de l'effet.",
-              "ea": "On prend le médicament, donc quelque chose se passe."
+              "phrase": "",
+              "ea": "Il fait un geste, donc quelque chose se passe."
             },
             {
-              "phrase": "L'effet de cette politique se fait sentir.",
-              "ea": "On applique cette politique, donc quelque chose se passe."
+              "phrase": "",
+              "ea": "Il fait un geste, pourtant rien ne se passe."
             }
           ]
         },
@@ -3391,8 +3573,12 @@
           "quasibloc": "X FAIRE W (Y ÊTRE BEAU)",
           "exemples": [
             {
-              "phrase": "Il a embelli sa pièce.",
-              "ea": "Il a fait quelque chose, donc sa pièce est belle."
+              "phrase": "",
+              "ea": "Il fait le ménage, donc la maison est belle."
+            },
+            {
+              "phrase": "",
+              "ea": "Il fait le ménage, pourtant la maison n'est pas belle."
             }
           ]
         },
@@ -3400,12 +3586,12 @@
           "quasibloc": "X FAIRE (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "C'est facile à comprendre.",
-              "ea": "On fait l'effort, donc on comprend."
+              "phrase": "",
+              "ea": "Il a fait le nécessaire, donc il a eu le poste."
             },
             {
-              "phrase": "Un exercice facile.",
-              "ea": "On le fait, donc on réussit."
+              "phrase": "",
+              "ea": "Il a fait le nécessaire, pourtant il n'a pas eu le poste."
             }
           ]
         },
@@ -3413,8 +3599,12 @@
           "quasibloc": "X FAIRE Y (Y ÊTRE NORMAL)",
           "exemples": [
             {
-              "phrase": "C'est habituel pour Pierre.",
-              "ea": "Pierre le fait, donc c'est normal qu'il le fasse."
+              "phrase": "",
+              "ea": "Il fait ce geste, donc ce geste est normal."
+            },
+            {
+              "phrase": "",
+              "ea": "Il fait ce geste, pourtant ce geste n'est pas normal."
             }
           ]
         },
@@ -3422,8 +3612,12 @@
           "quasibloc": "(X DIRE Y À Z) Z DEVOIR FAIRE Y",
           "exemples": [
             {
-              "phrase": "Fermez la porte.",
-              "ea": "Je vous dis de fermer la porte, donc vous devez fermer la porte."
+              "phrase": "",
+              "ea": "Il lui dit de le faire, donc elle doit le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne lui dit pas de le faire, pourtant elle doit le faire."
             }
           ]
         },
@@ -3431,8 +3625,12 @@
           "quasibloc": "(X AVOIR Y) X FAIRE W",
           "exemples": [
             {
-              "phrase": "Le marteau est un instrument.",
-              "ea": "Si tu as un marteau, tu peux enfoncer le clou."
+              "phrase": "",
+              "ea": "Il a du temps, donc il fait du sport."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas de temps, pourtant il fait du sport."
             }
           ]
         },
@@ -3440,8 +3638,12 @@
           "quasibloc": "X VOULOIR FAIRE Y (X POUVOIR FAIRE Y)",
           "exemples": [
             {
-              "phrase": "La chaise est libre.",
-              "ea": "Si tu veux t'asseoir sur cette chaise, tu peux le faire."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il peut le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut le faire, pourtant il ne peut pas le faire."
             }
           ]
         },
@@ -3449,8 +3651,12 @@
           "quasibloc": "X VOULOIR FAIRE Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre voulait partir, il est parti.",
-              "ea": "Pierre veut partir, donc il part."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut le faire, pourtant il ne le fait pas."
             }
           ]
         },
@@ -3458,12 +3664,12 @@
           "quasibloc": "(X AVOIR Y) X POUVOIR FAIRE",
           "exemples": [
             {
-              "phrase": "Quand Marie est malade, Pierre est une main : il fait toutes les tâches ménagères.",
-              "ea": "Pierre a ses mains, donc il peut faire les tâches."
+              "phrase": "",
+              "ea": "Il a des outils, donc il peut le faire."
             },
             {
-              "phrase": "J'ai besoin de ma main pour répondre à l'appel.",
-              "ea": "J'ai ma main, donc je peux répondre."
+              "phrase": "",
+              "ea": "Il n'a pas d'outils, pourtant il peut le faire."
             }
           ]
         },
@@ -3471,8 +3677,12 @@
           "quasibloc": "X FAIRE Y (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre obtient une bonne note.",
-              "ea": "Pierre a étudié, donc il a eu une bonne note."
+              "phrase": "",
+              "ea": "Il a fait le gâteau, donc il a le gâteau."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a fait le gâteau, pourtant il n'a pas le gâteau."
             }
           ]
         },
@@ -3480,12 +3690,12 @@
           "quasibloc": "(X DIRE) Z FAIRE",
           "exemples": [
             {
-              "phrase": "Il obéit à ses parents.",
-              "ea": "Ses parents disent, donc il fait."
+              "phrase": "",
+              "ea": "Ses parents l'ont dit, donc il l'a fait."
             },
             {
-              "phrase": "Obéir aux ordres.",
-              "ea": "On reçoit un ordre, donc on fait."
+              "phrase": "",
+              "ea": "Ses parents ne l'ont pas dit, pourtant il l'a fait."
             }
           ]
         },
@@ -3493,8 +3703,12 @@
           "quasibloc": "(Z DIRE Y À X) X FAIRE Y",
           "exemples": [
             {
-              "phrase": "Marie persuade Pierre d'aller avec elle.",
-              "ea": "Marie dit des choses à Pierre, du fait de quoi il va avec elle."
+              "phrase": "",
+              "ea": "Elle lui dit de le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne lui dit pas de le faire, pourtant il le fait."
             }
           ]
         },
@@ -3502,12 +3716,12 @@
           "quasibloc": "(DANGER) NEG FAIRE",
           "exemples": [
             {
-              "phrase": "Sois prudent !",
-              "ea": "Il y a du danger, donc ne fais pas."
+              "phrase": "",
+              "ea": "Il y a un danger, donc il ne le fait pas."
             },
             {
-              "phrase": "Une conduite prudente.",
-              "ea": "Il y a du danger, donc on ne fait pas certaines choses."
+              "phrase": "",
+              "ea": "Il n'y a pas de danger, pourtant il ne le fait pas."
             }
           ]
         },
@@ -3515,12 +3729,12 @@
           "quasibloc": "X DEVOIR FAIRE Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre est une personne responsable.",
-              "ea": "Si quelque chose doit être fait, Pierre le fera."
+              "phrase": "",
+              "ea": "Il doit le faire, donc il le fait."
             },
             {
-              "phrase": "Adeline est responsable des financements.",
-              "ea": "Adeline doit gérer les financements, donc elle va gérer les financements."
+              "phrase": "",
+              "ea": "Il doit le faire, pourtant il ne le fait pas."
             }
           ]
         },
@@ -3528,8 +3742,12 @@
           "quasibloc": "X FAIRE Y (X ÊTRE MORT)",
           "exemples": [
             {
-              "phrase": "Marie s'est suicidée.",
-              "ea": "Marie a fait quelque chose, des suites de quoi elle est morte."
+              "phrase": "",
+              "ea": "Il a fait ce saut, donc il est mort."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a fait ce saut, pourtant il n'est pas mort."
             }
           ]
         },
@@ -3537,8 +3755,12 @@
           "quasibloc": "(Z AVOIR BESOIN DE Y) X FAIRE Y POUR Z",
           "exemples": [
             {
-              "phrase": "Le serveur sert les clients.",
-              "ea": "Les clients ont besoin de quelque chose, donc le serveur le fait pour eux."
+              "phrase": "",
+              "ea": "Elle a besoin des courses, donc il fait les courses pour elle."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle n'a pas besoin des courses, pourtant il fait les courses pour elle."
             }
           ]
         },
@@ -3546,8 +3768,12 @@
           "quasibloc": "(X AVOIR Y) X POUVOIR FAIRE W",
           "exemples": [
             {
-              "phrase": "Pierre a le temps pour préparer le dîner.",
-              "ea": "Pierre a ceci, donc il peut préparer le dîner."
+              "phrase": "",
+              "ea": "Il a une voiture, donc il peut faire le trajet."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas de voiture, pourtant il peut faire le trajet."
             }
           ]
         },
@@ -3555,8 +3781,12 @@
           "quasibloc": "(X AVOIR Y) Y DEVOIR FAIRE",
           "exemples": [
             {
-              "phrase": "C'est le bon moment pour agir.",
-              "ea": "On a ce moment, donc on doit agir."
+              "phrase": "",
+              "ea": "Il a un employé, donc l'employé doit faire le travail."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas cet employé, pourtant l'employé doit faire le travail."
             }
           ]
         },
@@ -3564,8 +3794,12 @@
           "quasibloc": "X FAIRE Y (Z MOURIR)",
           "exemples": [
             {
-              "phrase": "Marie a tué l'espoir.",
-              "ea": "Marie a fait quelque chose, des suites de quoi l'espoir est mort."
+              "phrase": "",
+              "ea": "Il a fait la guerre, donc des hommes sont morts."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a fait la guerre, pourtant aucun homme n'est mort."
             }
           ]
         },
@@ -3573,12 +3807,12 @@
           "quasibloc": "NEG X FAIRE (NEG X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Il a eu la chance de le rencontrer.",
-              "ea": "Il n'a pas fait d'effort, pourtant il l'a rencontré."
+              "phrase": "",
+              "ea": "Il n'a rien fait, donc il n'a pas eu le poste."
             },
             {
-              "phrase": "Quelle chance !",
-              "ea": "Tu n'as rien fait, pourtant tu as obtenu."
+              "phrase": "",
+              "ea": "Il n'a rien fait, pourtant il a eu le poste."
             }
           ]
         },
@@ -3586,12 +3820,12 @@
           "quasibloc": "PERF (NEG X FAIRE Y) (NEG X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre a commencé à fumer.",
-              "ea": "Pierre ne fumait pas, pourtant il fume maintenant."
+              "phrase": "",
+              "ea": "Il ne l'a pas fait, donc il ne le fait pas."
             },
             {
-              "phrase": "Il commence ses études.",
-              "ea": "Il ne faisait pas d'études, pourtant il en fait maintenant."
+              "phrase": "",
+              "ea": "Il ne l'a pas fait, pourtant il le fait."
             }
           ]
         },
@@ -3599,8 +3833,12 @@
           "quasibloc": "NEG X VOULOIR FAIRE Y (X POUVOIR S'EMPÊCHER Y)",
           "exemples": [
             {
-              "phrase": "Pierre achète compulsivement.",
-              "ea": "Pierre ne veut pas acheter, pourtant il ne peut pas s'empêcher d'acheter."
+              "phrase": "",
+              "ea": "Il ne veut pas le faire, donc il peut s'en empêcher."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas le faire, pourtant il ne peut pas s'en empêcher."
             }
           ]
         },
@@ -3608,12 +3846,12 @@
           "quasibloc": "Y FAIRE PEUR (NEG X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre est courageux.",
-              "ea": "La situation fait peur, pourtant Pierre agit."
+              "phrase": "",
+              "ea": "Le saut lui fait peur, donc il ne le fait pas."
             },
             {
-              "phrase": "Une décision courageuse.",
-              "ea": "Cette décision fait peur, pourtant on la prend."
+              "phrase": "",
+              "ea": "Le saut lui fait peur, pourtant il le fait."
             }
           ]
         },
@@ -3621,8 +3859,12 @@
           "quasibloc": "X FAIRE Y (X AVOIR Z)",
           "exemples": [
             {
-              "phrase": "J'ai échoué à l'examen.",
-              "ea": "J'ai fait quelque chose, pourtant je n'ai pas eu mon examen."
+              "phrase": "",
+              "ea": "Il a fait le travail, donc il a eu son diplôme."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a fait le travail, pourtant il n'a pas eu son diplôme."
             }
           ]
         },
@@ -3630,12 +3872,12 @@
           "quasibloc": "NEG X DEVOIR FAIRE (NEG X FAIRE)",
           "exemples": [
             {
-              "phrase": "Pierre est volontaire pour cette mission.",
-              "ea": "Pierre n'est pas obligé de faire cette mission, pourtant il la fait."
+              "phrase": "",
+              "ea": "Il ne doit pas le faire, donc il ne le fait pas."
             },
             {
-              "phrase": "Un engagement volontaire.",
-              "ea": "Personne ne le force, pourtant il s'engage."
+              "phrase": "",
+              "ea": "Il ne doit pas le faire, pourtant il le fait."
             }
           ]
         },
@@ -3643,16 +3885,12 @@
           "quasibloc": "X FAIRE Y (X POUVOIR CONTINUER Y)",
           "exemples": [
             {
-              "phrase": "Il y a un problème.",
-              "ea": "On avait commencé quelque chose, pourtant on ne peut pas le poursuivre."
+              "phrase": "",
+              "ea": "Il fait le travail, donc il peut le continuer."
             },
             {
-              "phrase": "On verse l'eau, et elle coule à côté : le verre est fêlé.",
-              "ea": "On a commencé à verser, pourtant on ne peut pas continuer."
-            },
-            {
-              "phrase": "Un bras reste coincé dans la manche.",
-              "ea": "On a commencé à s'habiller, pourtant on ne peut pas continuer."
+              "phrase": "",
+              "ea": "Il fait le travail, pourtant il ne peut pas le continuer."
             }
           ]
         },
@@ -3660,20 +3898,12 @@
           "quasibloc": "X FAIRE (X VOULOIR AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Il travaille.",
-              "ea": "Il fait quelque chose, donc c'est qu'il veut l'avoir."
+              "phrase": "",
+              "ea": "Il a fait le travail, donc il veut avoir la récompense."
             },
             {
-              "phrase": "Personne ne travaille pour rien.",
-              "ea": "On fait, donc on veut avoir."
-            },
-            {
-              "phrase": "Elle a travaillé son concours toute l'année.",
-              "ea": "Elle a fait, donc elle voulait l'avoir."
-            },
-            {
-              "phrase": "Arrête de jouer et travaille.",
-              "ea": "Fais, puisque tu veux l'avoir."
+              "phrase": "",
+              "ea": "Il a fait le travail, pourtant il ne veut pas avoir la récompense."
             }
           ]
         },
@@ -3681,20 +3911,12 @@
           "quasibloc": "X FAIRE Y (X SAVOIR W DE Z)",
           "exemples": [
             {
-              "phrase": "C'est un test.",
-              "ea": "On le fait, donc on saura ce qu'il en est."
+              "phrase": "",
+              "ea": "Il a fait cette enquête, donc il sait la vérité sur elle."
             },
             {
-              "phrase": "Un test de grossesse.",
-              "ea": "On fait le test, donc on sait son état."
-            },
-            {
-              "phrase": "Ils ont passé la voiture au crash-test.",
-              "ea": "On l'a fait, donc on sait ce que vaut la carrosserie."
-            },
-            {
-              "phrase": "Je lui ai dit ça, c'était un test.",
-              "ea": "Je l'ai fait, donc je sais ce qu'il pense."
+              "phrase": "",
+              "ea": "Il a fait cette enquête, pourtant il ne sait pas la vérité sur elle."
             }
           ]
         },
@@ -3702,20 +3924,12 @@
           "quasibloc": "Z DEVOIR FAIRE Y (X SE FIER À Z)",
           "exemples": [
             {
-              "phrase": "C'est une voiture fiable.",
-              "ea": "Elle doit rouler, donc on compte dessus."
+              "phrase": "",
+              "ea": "Le guide doit le faire, donc elle se fie au guide."
             },
             {
-              "phrase": "Un témoin fiable.",
-              "ea": "Il doit dire ce qu'il a vu, donc on le croit."
-            },
-            {
-              "phrase": "Confie-lui les clés, il est fiable.",
-              "ea": "Il doit t'ouvrir, donc tu peux t'en remettre à lui."
-            },
-            {
-              "phrase": "Ce n'est pas une source fiable.",
-              "ea": "Elle devrait informer, pourtant on ne s'y fie pas."
+              "phrase": "",
+              "ea": "Le guide doit le faire, pourtant elle ne se fie pas au guide."
             }
           ]
         },
@@ -3723,8 +3937,12 @@
           "quasibloc": "NEG X POUVOIR FAIRE Y (NEG X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Je ne peux pas venir ce soir.",
-              "ea": "Je ne peux pas venir, donc je ne viens pas."
+              "phrase": "",
+              "ea": "Il ne peut pas le faire, donc il ne le fait pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne peut pas le faire, pourtant il le fait."
             }
           ]
         },
@@ -3732,8 +3950,12 @@
           "quasibloc": "X POUVOIR FAIRE Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Anna a une pomme : elle peut la manger.",
-              "ea": "Elle peut manger la pomme, donc elle la mange."
+              "phrase": "",
+              "ea": "Il peut le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Il peut le faire, pourtant il ne le fait pas."
             }
           ]
         }
@@ -3752,8 +3974,12 @@
           "quasibloc": "(NEG Y ÊTRE DÉTAIL) X FAIRE ATTENTION À Y",
           "exemples": [
             {
-              "phrase": "Pierre est méticuleux.",
-              "ea": "Même si c'est un détail, Pierre y fera attention."
+              "phrase": "",
+              "ea": "Ce n'est pas un détail, donc il y fait attention."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est un détail, pourtant il y fait attention."
             }
           ]
         },
@@ -3761,12 +3987,12 @@
           "quasibloc": "(NEG Y ÊTRE IMPORTANT) NEG X FAIRE ATTENTION À Y",
           "exemples": [
             {
-              "phrase": "Pierre néglige sa santé.",
-              "ea": "Sa santé est importante, pourtant Pierre n'y fait pas attention."
+              "phrase": "",
+              "ea": "Ce n'est pas important, donc il n'y fait pas attention."
             },
             {
-              "phrase": "Il a négligé ce détail.",
-              "ea": "Ce détail était important, pourtant il n'y a pas fait attention."
+              "phrase": "",
+              "ea": "C'est important, pourtant il n'y fait pas attention."
             }
           ]
         }
@@ -3785,8 +4011,12 @@
           "quasibloc": "(NEG Z PENSER Y) X FAIRE PENSER Z À W",
           "exemples": [
             {
-              "phrase": "Tu me distrais.",
-              "ea": "Je pensais à quelque chose, pourtant tu m'as fait penser à autre chose."
+              "phrase": "",
+              "ea": "Elle ne pense pas à son devoir, donc il la fait penser au jeu."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle pense à son devoir, pourtant il la fait penser au jeu."
             }
           ]
         }
@@ -3805,18 +4035,18 @@
           "quasibloc": "Y FAIRE PEUR (NEG X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre est courageux.",
-              "ea": "La situation fait peur, pourtant Pierre agit."
+              "phrase": "",
+              "ea": "Le saut lui fait peur, donc il ne le fait pas."
             },
             {
-              "phrase": "Une décision courageuse.",
-              "ea": "Cette décision fait peur, pourtant on la prend."
+              "phrase": "",
+              "ea": "Le saut lui fait peur, pourtant il le fait."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAIRE UN EFFORT",
@@ -3829,12 +4059,12 @@
           "quasibloc": "X FAIRE UN EFFORT (X ATTEINDRE Y)",
           "exemples": [
             {
-              "phrase": "C6 est un haut niveau de la connaissance d'une langue.",
-              "ea": "Pour atteindre le niveau C6, il faut faire beaucoup d'effort."
+              "phrase": "",
+              "ea": "Elle fait un effort, donc elle atteint le sommet."
             },
             {
-              "phrase": "Le haut temps de la philosophie.",
-              "ea": "La philosophie évoluait, donc elle a atteint son sommet durant ce temps."
+              "phrase": "",
+              "ea": "Elle fait un effort, pourtant elle n'atteint pas le sommet."
             }
           ]
         },
@@ -3842,8 +4072,12 @@
           "quasibloc": "(X POUVOIR ATTEINDRE Y) X DEVOIR FAIRE UN EFFORT",
           "exemples": [
             {
-              "phrase": "A2 est un bas niveau de la connaissance d'une langue.",
-              "ea": "Vous pouvez atteindre le niveau A2 sans faire trop d'effort."
+              "phrase": "",
+              "ea": "Elle peut atteindre le sommet, donc elle doit faire un effort."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne peut pas atteindre le sommet, pourtant elle doit faire un effort."
             }
           ]
         }
@@ -3862,14 +4096,18 @@
           "quasibloc": "X FAIRE Y À Z (Z MOURIR)",
           "exemples": [
             {
-              "phrase": "Qu'as-tu fait à lui ?",
-              "ea": "Tu lui as fait quelque chose, donc il en subit les conséquences."
+              "phrase": "",
+              "ea": "Il lui a fait du mal, donc elle est morte."
+            },
+            {
+              "phrase": "",
+              "ea": "Il lui a fait du mal, pourtant elle n'est pas morte."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FAUTE",
@@ -3882,22 +4120,18 @@
           "quasibloc": "Y ÊTRE FAUTE (X DEVOIR RÉPONDRE DE Y)",
           "exemples": [
             {
-              "phrase": "Tu es responsable de tes propres malheurs.",
-              "ea": "Tu es la cause de tes malheurs, donc tu dois en répondre."
+              "phrase": "",
+              "ea": "C'est sa faute, donc il doit en répondre."
             },
             {
-              "phrase": "Pierre est responsable de ce crime.",
-              "ea": "Le crime est une faute, donc Pierre doit en répondre."
-            },
-            {
-              "phrase": "Le tabac est responsable de nombreux cancers du poumon.",
-              "ea": "Le cancer du poumon se produit, donc le tabac doit en répondre."
+              "phrase": "",
+              "ea": "C'est sa faute, pourtant il ne doit pas en répondre."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "FIABLE",
@@ -3959,8 +4193,12 @@
           "quasibloc": "(X APPUYER Y) X FONCTIONNER W",
           "exemples": [
             {
-              "phrase": "C'est un bouton.",
-              "ea": "Si tu appuies sur ça, tu vas allumer la lampe."
+              "phrase": "",
+              "ea": "On appuie sur le bouton, donc ça fonctionne."
+            },
+            {
+              "phrase": "",
+              "ea": "On n'appuie pas sur le bouton, pourtant ça fonctionne."
             }
           ]
         }
@@ -4005,23 +4243,19 @@
           "quasibloc": "X GENRER Z DE Y (Y CORRESPONDRE À Z)",
           "exemples": [
             {
-              "phrase": "Sa mère continue de le mégenrer.",
-              "ea": "Sa mère le genre au féminin, pourtant le féminin ne correspond pas à son identité."
+              "phrase": "",
+              "ea": "Sa mère le genre au masculin, donc le masculin lui correspond."
             },
             {
-              "phrase": "Je passe mon temps à me demander si je dois reprendre les gens quand ils me mégenrent.",
-              "ea": "Les gens me genrent d'une certaine façon, pourtant elle ne correspond pas à ce que je suis."
-            },
-            {
-              "phrase": "L'employeuse mégenrait systématiquement son employée en la qualifiant de « jeune homme ».",
-              "ea": "Elle la genrait au masculin, pourtant le masculin ne correspondait pas à cette personne."
+              "phrase": "",
+              "ea": "Sa mère le genre au masculin, pourtant le masculin ne lui correspond pas."
             }
           ]
         }
       ]
     },
     "template_syntaxique": "X GENRER Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "GOÛTER",
@@ -4034,14 +4268,18 @@
           "quasibloc": "X GOÛTER Y (X AIMER Y)",
           "exemples": [
             {
-              "phrase": "Ce repas est délicieux.",
-              "ea": "J'ai goûté le repas, donc je l'ai aimé."
+              "phrase": "",
+              "ea": "Tu as goûté, donc tu as aimé."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu as goûté, pourtant tu n'as pas aimé."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "GRATUIT",
@@ -4108,11 +4346,29 @@
       "externe": [
         {
           "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas grave, donc il ne s'en inquiète pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas grave, pourtant il s'en inquiète."
+            }
+          ]
         },
         {
           "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "C'est grave, donc il s'en inquiète."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est grave, pourtant il ne s'en inquiète pas."
+            }
+          ]
         }
       ]
     },
@@ -4404,26 +4660,18 @@
           "quasibloc": "X IDENTIFIER Z COMME Y (X DIRE Y)",
           "exemples": [
             {
-              "phrase": "Tout le monde a fait l'effort de me genrer correctement.",
-              "ea": "Ils m'ont identifié comme homme, donc ils ont dit « il »."
+              "phrase": "",
+              "ea": "Il identifie la plante comme une menthe, donc il dit « menthe »."
             },
             {
-              "phrase": "Il préférait qu'on le genre au masculin.",
-              "ea": "Il veut qu'on l'identifie comme homme, donc qu'on dise « il »."
-            },
-            {
-              "phrase": "La personne va se genrer naturellement dans la conversation.",
-              "ea": "Elle s'identifie comme femme, donc elle dit « elle » en parlant d'elle-même."
-            },
-            {
-              "phrase": "Je vais en toute logique genrer au masculin un individu à la barbe fournie.",
-              "ea": "Je l'identifie comme homme, donc je dis « il »."
+              "phrase": "",
+              "ea": "Il identifie la plante comme une menthe, pourtant il ne dit pas « menthe »."
             }
           ]
         }
       ]
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-25"
   },
   {
     "headword": "IMMUABLE",
@@ -4536,11 +4784,29 @@
       "externe": [
         {
           "quasibloc": "NEG Y ÊTRE IMPORTANT (NEG X PENSER À Y)",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas important, donc il n'y pense pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas important, pourtant il y pense."
+            }
+          ]
         },
         {
           "quasibloc": "Y ÊTRE IMPORTANT (X FAIRE ATTENTION À Y)",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "C'est important, donc il y fait attention."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est important, pourtant il n'y fait pas attention."
+            }
+          ]
         }
       ]
     },
@@ -4692,19 +4958,19 @@
           "quasibloc": "X TOUCHER Y (Z ATTEINDRE Y)",
           "exemples": [
             {
-              "phrase": "Le feu a touché la maison, elle est détruite.",
-              "ea": "Le feu touche la maison, donc il l'atteint."
+              "phrase": "",
+              "ea": "On touche la fresque, donc l'usure l'atteint."
             },
             {
-              "phrase": "Le temps ne l'a pas touchée, sa beauté est intacte.",
-              "ea": "Le temps ne touche pas sa beauté, donc il ne l'atteint pas."
+              "phrase": "",
+              "ea": "On touche la fresque, pourtant l'usure ne l'atteint pas."
             }
           ]
         }
       ]
     },
     "template_syntaxique": "Y ÊTRE INTACT",
-    "updated": "2026-06-01",
+    "updated": "2026-12-25",
     "nb": "Intact lexicalise la face transgressive de l'aspect Z ATTEINDRE Y DC NEG Y ENTIER. La doxa présupposée est : ce qui est atteint ne peut plus être entier. Intact dit le contraire : malgré l'atteinte possible, l'intégrité est maintenue. Le présupposé d'intact est une atteinte possible, dont la nature varie selon la situation (le temps, le feu, la violence, l'usure...). Deux choses sont communiquées indissociablement : une atteinte possible et une intégrité maintenue. La configuration syntaxique porte la structure argumentative : ATTEINDRE est transitif (Z atteint Y), et c'est son complément Y qui devient le sujet de ENTIER (Y est entier). La chose menacée par l'atteinte est la chose même dont on prédique l'intégrité."
   },
   {
@@ -4907,8 +5173,12 @@
           "quasibloc": "(X UTILISER Y) X JOUER AVEC Y",
           "exemples": [
             {
-              "phrase": "Cette poupée est un jouet.",
-              "ea": "Si tu l'utilises, tu joues avec."
+              "phrase": "",
+              "ea": "Il utilise la balle, donc il joue avec la balle."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'utilise pas la balle, pourtant il joue avec la balle."
             }
           ]
         }
@@ -4951,12 +5221,12 @@
           "quasibloc": "(Y ÊTRE DOULOUREUX) X JOUIR Y",
           "exemples": [
             {
-              "phrase": "Pierre est un vrai masochiste.",
+              "phrase": "",
               "ea": "C'est douloureux, donc il en jouit."
             },
             {
-              "phrase": "Elle est masochiste dans ses relations.",
-              "ea": "Ses relations sont douloureuses, donc elle en jouit."
+              "phrase": "",
+              "ea": "Ce n'est pas douloureux, pourtant il en jouit."
             }
           ]
         }
@@ -5183,12 +5453,12 @@
           "quasibloc": "NEG X ÊTRE MALADE (NEG Y SE VOIR)",
           "exemples": [
             {
-              "phrase": "Pierre est en bonne santé.",
-              "ea": "Il n'est pas malade, donc il n'a pas de signes."
+              "phrase": "",
+              "ea": "Il n'est pas malade, donc ça ne se voit pas."
             },
             {
-              "phrase": "Les résultats montrent qu'il est en bonne santé.",
-              "ea": "Il n'est pas malade, donc il n'a pas de signes."
+              "phrase": "",
+              "ea": "Il n'est pas malade, pourtant ça se voit."
             }
           ]
         },
@@ -5196,18 +5466,18 @@
           "quasibloc": "X ÊTRE MALADE (Y SE VOIR)",
           "exemples": [
             {
-              "phrase": "Le patient est symptomatique.",
-              "ea": "Il est malade, donc il a des signes."
+              "phrase": "",
+              "ea": "Il est malade, donc ça se voit."
             },
             {
-              "phrase": "Une phase symptomatique de la maladie.",
-              "ea": "Il est malade, donc les signes apparaissent."
+              "phrase": "",
+              "ea": "Il est malade, pourtant ça ne se voit pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-11-09"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MANGER",
@@ -5239,14 +5509,18 @@
           "quasibloc": "X MARCHER (X ARRIVER)",
           "exemples": [
             {
-              "phrase": "Il marche depuis une heure.",
-              "ea": "Il fait des pas, donc il avance — et il va arriver quelque part."
+              "phrase": "",
+              "ea": "Il marche, donc il arrive."
+            },
+            {
+              "phrase": "",
+              "ea": "Il marche, pourtant il n'arrive pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-06-13"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MASOCHISTE",
@@ -5328,18 +5602,18 @@
           "quasibloc": "Y MENACER (Y ARRIVER)",
           "exemples": [
             {
-              "phrase": "L'orage menaçait, et il est arrivé.",
-              "ea": "L'orage menaçait, donc il est arrivé."
+              "phrase": "",
+              "ea": "La crise menace, donc elle arrive."
             },
             {
-              "phrase": "La crise menaçait, pourtant elle n'est pas arrivée.",
-              "ea": "La crise menaçait, pourtant elle n'est pas arrivée."
+              "phrase": "",
+              "ea": "La crise menace, pourtant elle n'arrive pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-10-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MER",
@@ -5409,12 +5683,12 @@
           "quasibloc": "(X FAIRE) Y ÊTRE MIEUX",
           "exemples": [
             {
-              "phrase": "Il a amélioré son français.",
-              "ea": "Il a fait des efforts, donc son français est mieux."
+              "phrase": "",
+              "ea": "Il fait le ménage, donc la maison est mieux."
             },
             {
-              "phrase": "Améliorer les conditions de travail.",
-              "ea": "On fait quelque chose, donc les conditions sont mieux."
+              "phrase": "",
+              "ea": "Il ne fait pas le ménage, pourtant la maison est mieux."
             }
           ]
         }
@@ -5486,14 +5760,18 @@
           "quasibloc": "X MONTRER Y À Z (Z SAVOIR W)",
           "exemples": [
             {
-              "phrase": "Cette rose est la preuve de mes sentiments.",
-              "ea": "Je vous montre la rose, donc vous savez que j'ai des sentiments pour vous."
+              "phrase": "",
+              "ea": "Il lui montre la carte, donc elle sait le chemin."
+            },
+            {
+              "phrase": "",
+              "ea": "Il lui montre la carte, pourtant elle ne sait pas le chemin."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "MORDRE",
@@ -5506,8 +5784,12 @@
           "quasibloc": "(X AVOIR Y) X POUVOIR MORDRE",
           "exemples": [
             {
-              "phrase": "Cette fille a des dents.",
-              "ea": "Si elle a des dents, elle peut mordre."
+              "phrase": "",
+              "ea": "Le chien a des dents, donc il peut mordre."
+            },
+            {
+              "phrase": "",
+              "ea": "Le chien n'a pas de dents, pourtant il peut mordre."
             }
           ]
         }
@@ -5540,8 +5822,12 @@
           "quasibloc": "(X FAIRE Y) X ÊTRE MORT",
           "exemples": [
             {
-              "phrase": "Marie s'est suicidée.",
-              "ea": "Marie a fait quelque chose, des suites de quoi elle est morte."
+              "phrase": "",
+              "ea": "Il a fait ce saut, donc il est mort."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas fait ce saut, pourtant il est mort."
             }
           ]
         }
@@ -5648,16 +5934,12 @@
           "quasibloc": "(Y ÊTRE ACCIDENT) X MOURIR DE Y",
           "exemples": [
             {
-              "phrase": "Les civils ont péri dans un raid.",
-              "ea": "Les raids sont survenus, donc les civils sont morts."
+              "phrase": "",
+              "ea": "C'était un accident, donc il en est mort."
             },
             {
-              "phrase": "Il est mort de mort naturelle.",
+              "phrase": "",
               "ea": "Ce n'était pas un accident, pourtant il en est mort."
-            },
-            {
-              "phrase": "Elle s'est éteinte paisiblement.",
-              "ea": "Rien ne lui est survenu de violent, pourtant elle est morte."
             }
           ]
         },
@@ -5665,8 +5947,12 @@
           "quasibloc": "(X SUBIR Y) X MOURIR",
           "exemples": [
             {
-              "phrase": "Pierre a succombé à ses blessures.",
-              "ea": "Pierre a subi des blessures, donc il en est mort."
+              "phrase": "",
+              "ea": "Il a subi l'opération, donc il est mort."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas subi l'opération, pourtant il est mort."
             }
           ]
         },
@@ -5674,8 +5960,12 @@
           "quasibloc": "(X FAIRE Y) Z MOURIR",
           "exemples": [
             {
-              "phrase": "Marie a tué l'espoir.",
-              "ea": "Marie a fait quelque chose, des suites de quoi l'espoir est mort."
+              "phrase": "",
+              "ea": "Il a fait la guerre, donc des hommes sont morts."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas fait la guerre, pourtant des hommes sont morts."
             }
           ]
         },
@@ -5683,8 +5973,12 @@
           "quasibloc": "PERF (X MOURIR) (NEG X VIVRE)",
           "exemples": [
             {
-              "phrase": "Pierre a ressuscité.",
-              "ea": "Pierre a été mort, pourtant Pierre est vivant."
+              "phrase": "",
+              "ea": "Il est mort, donc il ne vit pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il est mort, pourtant il vit."
             }
           ]
         },
@@ -5692,12 +5986,12 @@
           "quasibloc": "X MOURIR POUR Y (Z AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Ils sont morts pour la liberté de leur pays.",
-              "ea": "Ils sont morts pour la liberté, donc leur pays l'a."
+              "phrase": "",
+              "ea": "Il est mort pour la liberté, donc son peuple a la liberté."
             },
             {
-              "phrase": "Ils sont morts en vain.",
-              "ea": "Ils sont morts pour la liberté, pourtant leur pays ne l'a pas."
+              "phrase": "",
+              "ea": "Il est mort pour la liberté, pourtant son peuple n'a pas la liberté."
             }
           ]
         }
@@ -5819,8 +6113,12 @@
           "quasibloc": "(X FAIRE Y) Y ÊTRE NORMAL",
           "exemples": [
             {
-              "phrase": "C'est habituel pour Pierre.",
-              "ea": "Pierre le fait, donc c'est normal qu'il le fasse."
+              "phrase": "",
+              "ea": "Il fait ce geste, donc ce geste est normal."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne fait pas ce geste, pourtant ce geste est normal."
             }
           ]
         }
@@ -5910,8 +6208,12 @@
           "quasibloc": "Y ÊTRE NÉCESSAIRE (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre est pauvre.",
-              "ea": "La voiture lui est nécessaire pour se rendre au travail, pourtant il ne peut pas l'acheter."
+              "phrase": "",
+              "ea": "La voiture est nécessaire, donc il a une voiture."
+            },
+            {
+              "phrase": "",
+              "ea": "La voiture est nécessaire, pourtant il n'a pas de voiture."
             }
           ]
         }
@@ -5919,7 +6221,7 @@
     },
     "nb": "Quasi-bloc externe doxal : ce qui est nécessaire ne coûte pas beaucoup (NEG Z COÛTER BEAUCOUP). C'est le chaînon manquant pour l'échelle PAUVRE/CHER/GRATUIT : si X NEG POUVOIR AVOIR le nécessaire — et que le nécessaire NEG COÛTER BEAUCOUP —, alors a fortiori NEG POUVOIR AVOIR ce qui COÛTE BEAUCOUP (CHER). GRATUIT (NEG COÛTER) reste en dessous du nécessaire, donc non bloqué. Échelle : GRATUIT < NÉCESSAIRE/BON MARCHÉ < CHER.",
     "template_syntaxique": "Z ÊTRE NÉCESSAIRE POUR Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "NÉGLIGER",
@@ -5997,12 +6299,12 @@
           "quasibloc": "(X VOULOIR Y) X OBTENIR Y",
           "exemples": [
             {
-              "phrase": "Ce repas m'a satisfait.",
-              "ea": "Je voulais un bon repas, donc je l'ai obtenu."
+              "phrase": "",
+              "ea": "Il veut ce poste, donc il l'obtient."
             },
             {
-              "phrase": "Pierre a satisfait sa curiosité.",
-              "ea": "Il voulait savoir, donc il a obtenu une réponse."
+              "phrase": "",
+              "ea": "Il ne veut pas ce poste, pourtant il l'obtient."
             }
           ]
         }
@@ -6069,14 +6371,18 @@
           "quasibloc": "NEG Z OCCUPER Y (X POUVOIR OCCUPER Y)",
           "exemples": [
             {
-              "phrase": "Cet appartement est vacant.",
-              "ea": "Personne n'occupe cet appartement, donc tu peux l'occuper."
+              "phrase": "",
+              "ea": "Personne n'occupe la place, donc il peut l'occuper."
+            },
+            {
+              "phrase": "",
+              "ea": "Personne n'occupe la place, pourtant il ne peut pas l'occuper."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "OPINION",
@@ -6280,15 +6586,19 @@
           "quasibloc": "X PARTAGER Y AVEC Z (X COMPRENDRE Z)",
           "exemples": [
             {
-              "phrase": "Cette danse des abeilles est en fait une langue.",
-              "ea": "Les abeilles partagent ceci, donc elles se comprennent."
+              "phrase": "",
+              "ea": "Il partage sa vie avec elle, donc il la comprend."
+            },
+            {
+              "phrase": "",
+              "ea": "Il partage sa vie avec elle, pourtant il ne la comprend pas."
             }
           ]
         }
       ]
     },
     "template_syntaxique": "X PARTAGER Y AVEC Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PASSER",
@@ -6301,8 +6611,12 @@
           "quasibloc": "X PASSER (X DONNER À Z)",
           "exemples": [
             {
-              "phrase": "Laisse passer du temps, tu verras, cela ira mieux.",
-              "ea": "Le temps passe, donc il te donne quelque chose."
+              "phrase": "",
+              "ea": "Il passe, donc il donne au mendiant."
+            },
+            {
+              "phrase": "",
+              "ea": "Il passe, pourtant il ne donne pas au mendiant."
             }
           ]
         },
@@ -6310,8 +6624,12 @@
           "quasibloc": "*X* PASSER (*X* PRENDRE À Z)",
           "exemples": [
             {
-              "phrase": "Avec le temps, j'ai moins d'énergie.",
-              "ea": "Le temps passe, donc il me prend de l'énergie."
+              "phrase": "",
+              "ea": "Le voleur passe, donc il prend aux passants."
+            },
+            {
+              "phrase": "",
+              "ea": "Le voleur passe, pourtant il ne prend rien aux passants."
             }
           ]
         },
@@ -6319,8 +6637,12 @@
           "quasibloc": "X PASSER (NEG X REVENIR)",
           "exemples": [
             {
-              "phrase": "Le temps perdu ne se rattrape pas.",
+              "phrase": "",
               "ea": "Le temps passe, donc il ne revient pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Le temps passe, pourtant il revient."
             }
           ]
         },
@@ -6328,14 +6650,18 @@
           "quasibloc": "X PASSER (Y CHANGER)",
           "exemples": [
             {
-              "phrase": "Les temps changent.",
+              "phrase": "",
               "ea": "Le temps passe, donc les choses changent."
+            },
+            {
+              "phrase": "",
+              "ea": "Le temps passe, pourtant les choses ne changent pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PASSER SOUS SILENCE",
@@ -6449,8 +6775,12 @@
           "quasibloc": "X PAYER À Z (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre achète les pommes à Marie.",
-              "ea": "Pierre paye à Marie, donc Pierre a des pommes."
+              "phrase": "",
+              "ea": "Il a payé le vendeur, donc il a le vélo."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a payé le vendeur, pourtant il n'a pas le vélo."
             }
           ]
         },
@@ -6458,8 +6788,12 @@
           "quasibloc": "(X VOULOIR AVOIR Y) X DEVOIR PAYER W",
           "exemples": [
             {
-              "phrase": "Ce manteau coûte 200 euros.",
-              "ea": "Tu veux avoir ce manteau, donc tu dois payer 200 euros."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il doit payer le prix."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas avoir ce vélo, pourtant il doit payer le prix."
             }
           ]
         },
@@ -6467,12 +6801,12 @@
           "quasibloc": "(NEG Y COÛTER) NEG X DEVOIR PAYER",
           "exemples": [
             {
-              "phrase": "L'entrée au musée est gratuite aujourd'hui.",
-              "ea": "L'entrée ne coûte rien, donc tu n'as pas à payer."
+              "phrase": "",
+              "ea": "Ça ne coûte rien, donc tu ne dois pas payer."
             },
             {
-              "phrase": "Ce livre est gratuit.",
-              "ea": "Le livre ne coûte rien, donc tu n'as pas à payer."
+              "phrase": "",
+              "ea": "Ça coûte, pourtant tu ne dois pas payer."
             }
           ]
         },
@@ -6480,8 +6814,12 @@
           "quasibloc": "Z PAYER À X (X PRÊTER À Z)",
           "exemples": [
             {
-              "phrase": "Pierre loue un appartement.",
-              "ea": "Pierre paye au propriétaire, donc le propriétaire lui prête l'appartement."
+              "phrase": "",
+              "ea": "Elle lui paie des intérêts, donc il lui prête."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle lui paie des intérêts, pourtant il ne lui prête pas."
             }
           ]
         },
@@ -6489,8 +6827,12 @@
           "quasibloc": "(Z DEVOIR À Z) Z PAYER",
           "exemples": [
             {
-              "phrase": "Pierre rembourse Marie.",
-              "ea": "Pierre a une dette envers Marie, donc Pierre paye."
+              "phrase": "",
+              "ea": "Il doit de l'argent, donc il paie."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne doit pas d'argent, pourtant il paie."
             }
           ]
         },
@@ -6498,8 +6840,12 @@
           "quasibloc": "Z PAYER À X (X DONNER Y À Z)",
           "exemples": [
             {
-              "phrase": "Marie vend des pommes à Pierre.",
-              "ea": "Pierre paye à Marie, donc Marie donne les pommes à Pierre."
+              "phrase": "",
+              "ea": "Elle a payé le vendeur, donc il lui donne le pain."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle a payé le vendeur, pourtant il ne lui donne pas le pain."
             }
           ]
         },
@@ -6507,8 +6853,12 @@
           "quasibloc": "NEG X PAYER À Z (NEG X PRENDRE Y)",
           "exemples": [
             {
-              "phrase": "Il a volé les pommes.",
-              "ea": "Il n'a pas payé, pourtant il a pris les pommes."
+              "phrase": "",
+              "ea": "Il n'a pas payé le vendeur, donc il ne prend pas les pommes."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas payé le vendeur, pourtant il prend les pommes."
             }
           ]
         }
@@ -6528,8 +6878,12 @@
           "quasibloc": "(Z DIRE Y À X) X PENSER Y",
           "exemples": [
             {
-              "phrase": "Marie a convaincu Pierre de devenir un militant pour l'écologie.",
-              "ea": "Marie dit des choses à Pierre, du fait de quoi il pense maintenant qu'il faut militer pour l'écologie."
+              "phrase": "",
+              "ea": "Elle lui dit que c'est vrai, donc il pense que c'est vrai."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne lui dit pas que c'est vrai, pourtant il pense que c'est vrai."
             }
           ]
         },
@@ -6537,8 +6891,12 @@
           "quasibloc": "Z PENSER Y (NEG X FAIRE PENSER Z À W)",
           "exemples": [
             {
-              "phrase": "Tu me distrais.",
-              "ea": "Je pensais à quelque chose, pourtant tu m'as fait penser à autre chose."
+              "phrase": "",
+              "ea": "Elle pense à son devoir, donc il ne la fait pas penser au jeu."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle pense à son devoir, pourtant il la fait penser au jeu."
             }
           ]
         },
@@ -6546,16 +6904,12 @@
           "quasibloc": "(Y ÊTRE IMPORTANT) X PENSER À Y",
           "exemples": [
             {
-              "phrase": "Il est mesquin de marchander.",
-              "ea": "Le marchandage porte sur des choses peu importantes, pourtant on y pense."
+              "phrase": "",
+              "ea": "C'est important, donc il y pense."
             },
             {
-              "phrase": "Ce qui est mesquin, c'est prétendre recevoir l'équivalent de ce qu'on donne.",
-              "ea": "L'équivalence exacte n'est pas importante, pourtant on y pense."
-            },
-            {
-              "phrase": "Il est mesquin d'aborder la question des avantages du premier ministre qui a exercé un mois.",
-              "ea": "Ces avantages ne sont pas importants, pourtant on y pense."
+              "phrase": "",
+              "ea": "Ce n'est pas important, pourtant il y pense."
             }
           ]
         },
@@ -6563,8 +6917,12 @@
           "quasibloc": "(X SAVOIR Y) X PENSER Y",
           "exemples": [
             {
-              "phrase": "Je soupçonne Pierre d'avoir menti.",
-              "ea": "Je ne sais pas si Pierre a menti, pourtant je pense qu'il a menti."
+              "phrase": "",
+              "ea": "Il sait qu'elle a menti, donc il pense qu'elle a menti."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne sait pas qu'elle a menti, pourtant il pense qu'elle a menti."
             }
           ]
         }
@@ -6583,20 +6941,12 @@
           "quasibloc": "(NEG X CHOISIR Y) X PERDRE W",
           "exemples": [
             {
-              "phrase": "C'est un dilemme.",
-              "ea": "On choisit, pourtant on y perd."
+              "phrase": "",
+              "ea": "Il ne choisit pas ce chemin, donc il perd quelque chose."
             },
             {
-              "phrase": "Rester auprès de sa mère ou partir au front.",
-              "ea": "Il choisit, pourtant il perd l'autre."
-            },
-            {
-              "phrase": "Il fallait sauver l'un des deux.",
-              "ea": "On en sauve un, pourtant on perd l'autre."
-            },
-            {
-              "phrase": "Quoi qu'elle décide, elle y laisse quelque chose.",
-              "ea": "Elle décide, pourtant elle perd."
+              "phrase": "",
+              "ea": "Il choisit ce chemin, pourtant il perd quelque chose."
             }
           ]
         }
@@ -6714,14 +7064,18 @@
           "quasibloc": "Z POSER UNE QUESTION À X (X DIRE Y À Z)",
           "exemples": [
             {
-              "phrase": "Pierre répond à Marie.",
-              "ea": "Marie a posé une question, donc Pierre a dit quelque chose."
+              "phrase": "",
+              "ea": "Elle lui pose une question, donc il lui dit la réponse."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle lui pose une question, pourtant il ne lui dit pas la réponse."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "POSSIBLE",
@@ -6752,19 +7106,19 @@
           "quasibloc": "Y ÊTRE POSSIBLE (X SAVOIR Y)",
           "exemples": [
             {
-              "phrase": "Pierre est sûr de l'honnêteté de Paul.",
-              "ea": "L'honnêteté de Paul est possible, donc Pierre le sait."
+              "phrase": "",
+              "ea": "C'est possible, donc il le sait."
             },
             {
-              "phrase": "Je suis sûr qu'il viendra.",
-              "ea": "Sa venue est possible, donc je le sais."
+              "phrase": "",
+              "ea": "C'est possible, pourtant il ne le sait pas."
             }
           ]
         }
       ]
     },
     "nb": "",
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "POUVOIR",
@@ -6777,8 +7131,12 @@
           "quasibloc": "X POUVOIR (X DEVOIR)",
           "exemples": [
             {
-              "phrase": "Tu peux le faire, donc tu dois le faire.",
-              "ea": "Si tu peux, tu dois."
+              "phrase": "",
+              "ea": "Tu peux le faire, donc tu dois le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu peux le faire, pourtant tu ne dois pas le faire."
             }
           ]
         },
@@ -6786,8 +7144,12 @@
           "quasibloc": "(X VOULOIR) X POUVOIR",
           "exemples": [
             {
-              "phrase": "Quand on veut, on peut.",
-              "ea": "Si tu veux, tu peux."
+              "phrase": "",
+              "ea": "Tu veux le faire, donc tu peux le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu ne veux pas le faire, pourtant tu peux le faire."
             }
           ]
         },
@@ -6795,8 +7157,12 @@
           "quasibloc": "NEG X POUVOIR FAIRE Y (NEG X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Je ne peux pas venir ce soir.",
-              "ea": "Je ne peux pas venir, donc je ne viens pas."
+              "phrase": "",
+              "ea": "Il ne peut pas le faire, donc il ne le fait pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne peut pas le faire, pourtant il le fait."
             }
           ]
         },
@@ -6804,8 +7170,12 @@
           "quasibloc": "X POUVOIR FAIRE Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Anna a une pomme : elle peut la manger.",
-              "ea": "Elle peut manger la pomme, donc elle la mange."
+              "phrase": "",
+              "ea": "Il peut le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Il peut le faire, pourtant il ne le fait pas."
             }
           ]
         }
@@ -6838,8 +7208,12 @@
           "quasibloc": "(*X* PASSER) *X* PRENDRE À Z",
           "exemples": [
             {
-              "phrase": "Avec le temps, j'ai moins d'énergie.",
-              "ea": "Le temps passe, donc il me prend de l'énergie."
+              "phrase": "",
+              "ea": "Le voleur passe, donc il prend aux passants."
+            },
+            {
+              "phrase": "",
+              "ea": "Le voleur ne passe pas, pourtant il prend aux passants."
             }
           ]
         },
@@ -6847,8 +7221,12 @@
           "quasibloc": "(X PAYER À Z) X PRENDRE Y",
           "exemples": [
             {
-              "phrase": "Il a volé les pommes.",
-              "ea": "Il n'a pas payé, pourtant il a pris les pommes."
+              "phrase": "",
+              "ea": "Il a payé le vendeur, donc il prend les pommes."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'a pas payé le vendeur, pourtant il prend les pommes."
             }
           ]
         }
@@ -7003,8 +7381,12 @@
           "quasibloc": "Y ÊTRE PROBLÈME (X RÉSOUDRE Y)",
           "exemples": [
             {
-              "phrase": "C'est un problème, on va trouver.",
-              "ea": "C'est un problème, donc on va le résoudre."
+              "phrase": "",
+              "ea": "C'est un problème, donc il le résout."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est un problème, pourtant il ne le résout pas."
             }
           ]
         },
@@ -7012,22 +7394,18 @@
           "quasibloc": "Y ÊTRE PROBLÈME (X POUVOIR RÉSOUDRE Y)",
           "exemples": [
             {
-              "phrase": "Voilà la solution.",
-              "ea": "Il y a un problème, donc on peut le résoudre."
+              "phrase": "",
+              "ea": "C'est un problème, donc il peut le résoudre."
             },
             {
-              "phrase": "La tour s'effondre : on glisse un cube plus large en dessous.",
-              "ea": "La tour ne tient pas, donc on peut y remédier."
-            },
-            {
-              "phrase": "Quatre enfants et trois parts de gâteau : on coupe une part en deux.",
-              "ea": "Il manque une part, donc on peut arranger le partage."
+              "phrase": "",
+              "ea": "C'est un problème, pourtant il ne peut pas le résoudre."
             }
           ]
         }
       ]
     },
-    "updated": "2026-11-02"
+    "updated": "2026-12-25"
   },
   {
     "headword": "PROFITER",
@@ -7168,25 +7546,18 @@
           "quasibloc": "Y ÊTRE PRÉCIEUX (NEG X DÉTRUIRE Y)",
           "exemples": [
             {
-              "phrase": "C'est la guerre.",
-              "ea": "Ce qui a du prix, pourtant on le détruit."
+              "phrase": "",
+              "ea": "Ce vase est précieux, donc il ne le détruit pas."
             },
             {
-              "phrase": "Des siècles de cathédrale, trois jours de bombardement.",
-              "ea": "C'était précieux, pourtant on l'a détruit."
-            },
-            {
-              "phrase": "Ils ont brûlé la bibliothèque.",
-              "ea": "C'était précieux, pourtant ils l'ont détruit."
-            },
-            {
-              "phrase": "On envoie mourir des garçons de vingt ans.",
-              "ea": "Une vie a du prix, pourtant on la détruit."
+              "phrase": "",
+              "ea": "Ce vase est précieux, pourtant il le détruit."
             }
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "PRÉCIS",
@@ -7244,8 +7615,12 @@
           "quasibloc": "(Z PAYER À X) X PRÊTER À Z",
           "exemples": [
             {
-              "phrase": "Pierre loue un appartement.",
-              "ea": "Pierre paye au propriétaire, donc le propriétaire lui prête l'appartement."
+              "phrase": "",
+              "ea": "Elle lui paie des intérêts, donc il lui prête."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle ne lui paie pas d'intérêts, pourtant il lui prête."
             }
           ]
         }
@@ -7586,14 +7961,18 @@
           "quasibloc": "X REGARDER (X VOULOIR AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Il cherche ses clés.",
-              "ea": "Il regarde, donc il veut avoir ses clés."
+              "phrase": "",
+              "ea": "Elle regarde la vitrine, donc elle veut avoir la robe."
+            },
+            {
+              "phrase": "",
+              "ea": "Elle regarde la vitrine, pourtant elle ne veut pas avoir la robe."
             }
           ]
         }
       ]
     },
-    "updated": "2026-05-02"
+    "updated": "2026-12-25"
   },
   {
     "headword": "REMBOURSER",
@@ -7643,7 +8022,16 @@
       "externe": [
         {
           "quasibloc": "(X DONNER Y À Z) Z DEVOIR RENDRE Y À X",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il lui a donné le livre, donc elle doit le lui rendre."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne lui a pas donné le livre, pourtant elle doit le lui rendre."
+            }
+          ]
         }
       ]
     },
@@ -8023,16 +8411,12 @@
           "quasibloc": "(Y DEVOIR SE PASSER) X RESTER",
           "exemples": [
             {
-              "phrase": "Pierre attend le bus.",
-              "ea": "Le bus devrait arriver, donc Pierre reste là."
+              "phrase": "",
+              "ea": "Quelque chose doit se passer, donc il reste."
             },
             {
-              "phrase": "Pierre traîne au café.",
-              "ea": "Rien ne doit se passer, pourtant Pierre reste là."
-            },
-            {
-              "phrase": "Ne traîne pas en route.",
-              "ea": "Rien ne devrait t'y retenir, pourtant tu restes."
+              "phrase": "",
+              "ea": "Rien ne doit se passer, pourtant il reste."
             }
           ]
         }
@@ -8051,8 +8435,12 @@
           "quasibloc": "(X PASSER) NEG X REVENIR",
           "exemples": [
             {
-              "phrase": "Le temps perdu ne se rattrape pas.",
+              "phrase": "",
               "ea": "Le temps passe, donc il ne revient pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Le temps ne passe pas, pourtant il ne revient pas."
             }
           ]
         }
@@ -8134,16 +8522,12 @@
           "quasibloc": "(NEG Y SE PRODUIRE) NEG X RÉAGIR À Y",
           "exemples": [
             {
-              "phrase": "Cet événement est tout à fait normal.",
-              "ea": "Quand ceci se produit, personne ne réagit."
+              "phrase": "",
+              "ea": "Ça ne se produit pas, donc il n'y réagit pas."
             },
             {
-              "phrase": "Il est normal d'être fatigué après une nuit blanche.",
-              "ea": "Si tu es fatigué après une nuit blanche, il ne faut pas s'inquiéter."
-            },
-            {
-              "phrase": "Ses résultats d'examen sont normaux.",
-              "ea": "Tu obtiens ce résultat, donc tu n'as rien à faire."
+              "phrase": "",
+              "ea": "Ça se produit, pourtant il n'y réagit pas."
             }
           ]
         }
@@ -8217,16 +8601,12 @@
           "quasibloc": "(Y ÊTRE FAUTE) X DEVOIR RÉPONDRE DE Y",
           "exemples": [
             {
-              "phrase": "Tu es responsable de tes propres malheurs.",
-              "ea": "Tu es la cause de tes malheurs, donc tu dois en répondre."
+              "phrase": "",
+              "ea": "C'est sa faute, donc il doit en répondre."
             },
             {
-              "phrase": "Pierre est responsable de ce crime.",
-              "ea": "Le crime est une faute, donc Pierre doit en répondre."
-            },
-            {
-              "phrase": "Le tabac est responsable de nombreux cancers du poumon.",
-              "ea": "Le cancer du poumon se produit, donc le tabac doit en répondre."
+              "phrase": "",
+              "ea": "Ce n'est pas sa faute, pourtant il doit en répondre."
             }
           ]
         },
@@ -8234,16 +8614,12 @@
           "quasibloc": "(X SAVOIR Y) X RÉPONDRE",
           "exemples": [
             {
-              "phrase": "Il savait, il a répondu tout de suite.",
-              "ea": "Il savait, donc il a répondu."
+              "phrase": "",
+              "ea": "Il sait la réponse, donc il répond."
             },
             {
-              "phrase": "Demande-lui, il saura te répondre.",
-              "ea": "Il sait, donc il peut répondre."
-            },
-            {
-              "phrase": "Je ne sais pas quoi te répondre.",
-              "ea": "Je ne sais pas, donc je ne réponds pas."
+              "phrase": "",
+              "ea": "Il ne sait pas la réponse, pourtant il répond."
             }
           ]
         }
@@ -8296,16 +8672,12 @@
           "quasibloc": "(Y ÊTRE PROBLÈME) X POUVOIR RÉSOUDRE Y",
           "exemples": [
             {
-              "phrase": "Voilà la solution.",
-              "ea": "Il y a un problème, donc on peut le résoudre."
+              "phrase": "",
+              "ea": "C'est un problème, donc il peut le résoudre."
             },
             {
-              "phrase": "La tour s'effondre : on glisse un cube plus large en dessous.",
-              "ea": "La tour ne tient pas, donc on peut y remédier."
-            },
-            {
-              "phrase": "Quatre enfants et trois parts de gâteau : on coupe une part en deux.",
-              "ea": "Il manque une part, donc on peut arranger le partage."
+              "phrase": "",
+              "ea": "Ce n'est pas un problème, pourtant il peut le résoudre."
             }
           ]
         }
@@ -8377,8 +8749,12 @@
           "quasibloc": "(X VOULOIR FAIRE Y) NEG X POUVOIR S'EMPÊCHER Y",
           "exemples": [
             {
-              "phrase": "Pierre achète compulsivement.",
-              "ea": "Pierre ne veut pas acheter, pourtant il ne peut pas s'empêcher d'acheter."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il ne peut pas s'en empêcher."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne veut pas le faire, pourtant il ne peut pas s'en empêcher."
             }
           ]
         }
@@ -8397,8 +8773,12 @@
           "quasibloc": "(Y ÊTRE UNIFORME) X S'ENNUYER",
           "exemples": [
             {
-              "phrase": "Ce sermon est monotone.",
-              "ea": "Ce sermon est uniforme, donc je m'ennuie."
+              "phrase": "",
+              "ea": "Le paysage est uniforme, donc il s'ennuie."
+            },
+            {
+              "phrase": "",
+              "ea": "Le paysage n'est pas uniforme, pourtant il s'ennuie."
             }
           ]
         }
@@ -8466,11 +8846,29 @@
       "externe": [
         {
           "quasibloc": "(NEG Y ÊTRE GRAVE) NEG X S'INQUIÉTER DE Y",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas grave, donc il ne s'en inquiète pas."
+            },
+            {
+              "phrase": "",
+              "ea": "C'est grave, pourtant il ne s'en inquiète pas."
+            }
+          ]
         },
         {
           "quasibloc": "(Y ÊTRE GRAVE) X S'INQUIÉTER DE Y",
-          "exemples": []
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "C'est grave, donc il s'en inquiète."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce n'est pas grave, pourtant il s'en inquiète."
+            }
+          ]
         }
       ]
     },
@@ -8593,16 +8991,12 @@
           "quasibloc": "X SAVOIR Y (X RÉPONDRE)",
           "exemples": [
             {
-              "phrase": "Il savait, il a répondu tout de suite.",
-              "ea": "Il savait, donc il a répondu."
+              "phrase": "",
+              "ea": "Il sait la réponse, donc il répond."
             },
             {
-              "phrase": "Demande-lui, il saura te répondre.",
-              "ea": "Il sait, donc il peut répondre."
-            },
-            {
-              "phrase": "Je ne sais pas quoi te répondre.",
-              "ea": "Je ne sais pas, donc je ne réponds pas."
+              "phrase": "",
+              "ea": "Il sait la réponse, pourtant il ne répond pas."
             }
           ]
         },
@@ -8610,16 +9004,12 @@
           "quasibloc": "X SAVOIR Y (X DÉCIDER)",
           "exemples": [
             {
-              "phrase": "Maintenant je sais, je peux trancher.",
-              "ea": "Je sais, donc je peux décider."
+              "phrase": "",
+              "ea": "Il sait la vérité, donc il décide."
             },
             {
-              "phrase": "Attends de savoir avant de choisir.",
-              "ea": "Tu sauras, donc tu pourras décider."
-            },
-            {
-              "phrase": "On saura demain, on verra à ce moment-là.",
-              "ea": "On saura, donc on décidera."
+              "phrase": "",
+              "ea": "Il sait la vérité, pourtant il ne décide pas."
             }
           ]
         },
@@ -8627,12 +9017,12 @@
           "quasibloc": "(Z DIRE Y) X SAVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre a compris Marie.",
-              "ea": "Marie a dit quelque chose, donc Pierre le sait maintenant."
+              "phrase": "",
+              "ea": "Elle l'a dit, donc il le sait."
             },
             {
-              "phrase": "Je me suis réveillé et j'ai compris qu'il faisait déjà nuit, parce qu'il faisait noir.",
-              "ea": "La noirceur à l'extérieur dit qu'il est déjà nuit, donc je le sais."
+              "phrase": "",
+              "ea": "Elle ne l'a pas dit, pourtant il le sait."
             }
           ]
         },
@@ -8640,12 +9030,12 @@
           "quasibloc": "(NEG Z DIRE Y) NEG X SAVOIR Y",
           "exemples": [
             {
-              "phrase": "Le journaliste a passé sous silence cette affaire.",
-              "ea": "Le journaliste n'en a pas parlé, donc on ne le sait pas."
+              "phrase": "",
+              "ea": "Elle ne l'a pas dit, donc il ne le sait pas."
             },
             {
-              "phrase": "Il passe sous silence ses échecs.",
-              "ea": "Il n'en parle pas, donc personne ne les connaît."
+              "phrase": "",
+              "ea": "Elle l'a dit, pourtant il ne le sait pas."
             }
           ]
         },
@@ -8653,8 +9043,12 @@
           "quasibloc": "(X MONTRER Y À Z) Z SAVOIR W",
           "exemples": [
             {
-              "phrase": "Cette rose est la preuve de mes sentiments.",
-              "ea": "Je vous montre la rose, donc vous savez que j'ai des sentiments pour vous."
+              "phrase": "",
+              "ea": "Il lui montre la carte, donc elle sait le chemin."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne lui montre pas la carte, pourtant elle sait le chemin."
             }
           ]
         },
@@ -8662,12 +9056,12 @@
           "quasibloc": "(Y ÊTRE POSSIBLE) X SAVOIR Y",
           "exemples": [
             {
-              "phrase": "Pierre est sûr de l'honnêteté de Paul.",
-              "ea": "L'honnêteté de Paul est possible, donc Pierre le sait."
+              "phrase": "",
+              "ea": "C'est possible, donc il le sait."
             },
             {
-              "phrase": "Je suis sûr qu'il viendra.",
-              "ea": "Sa venue est possible, donc je le sais."
+              "phrase": "",
+              "ea": "Ce n'est pas possible, pourtant il le sait."
             }
           ]
         },
@@ -8675,8 +9069,12 @@
           "quasibloc": "PERF (NEG X SAVOIR Y) (NEG X SAVOIR Y)",
           "exemples": [
             {
-              "phrase": "J'ai appris que ton père est Niels Bohr.",
-              "ea": "Je ne savais pas que ton père était Niels Bohr, pourtant je le sais maintenant."
+              "phrase": "",
+              "ea": "Il ne l'a pas su, donc il ne le sait pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne l'a pas su, pourtant il le sait."
             }
           ]
         },
@@ -8684,12 +9082,12 @@
           "quasibloc": "PERF (X SAVOIR Y) (X SAVOIR Y)",
           "exemples": [
             {
-              "phrase": "J'ai oublié son nom.",
-              "ea": "Je savais son nom, pourtant je ne le sais plus."
+              "phrase": "",
+              "ea": "Il l'a su, donc il le sait."
             },
             {
-              "phrase": "Pierre a oublié la réunion.",
-              "ea": "Pierre savait qu'il y avait une réunion, pourtant il ne le sait plus."
+              "phrase": "",
+              "ea": "Il l'a su, pourtant il ne le sait pas."
             }
           ]
         },
@@ -8697,8 +9095,12 @@
           "quasibloc": "NEG X SAVOIR Y (NEG X PENSER Y)",
           "exemples": [
             {
-              "phrase": "Je soupçonne Pierre d'avoir menti.",
-              "ea": "Je ne sais pas si Pierre a menti, pourtant je pense qu'il a menti."
+              "phrase": "",
+              "ea": "Il ne sait pas qu'elle a menti, donc il ne pense pas qu'elle a menti."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne sait pas qu'elle a menti, pourtant il pense qu'elle a menti."
             }
           ]
         },
@@ -8706,20 +9108,12 @@
           "quasibloc": "(X FAIRE Y) X SAVOIR W DE Z",
           "exemples": [
             {
-              "phrase": "C'est un test.",
-              "ea": "On le fait, donc on saura ce qu'il en est."
+              "phrase": "",
+              "ea": "Il a fait cette enquête, donc il sait la vérité sur elle."
             },
             {
-              "phrase": "Un test de grossesse.",
-              "ea": "On fait le test, donc on sait son état."
-            },
-            {
-              "phrase": "Ils ont passé la voiture au crash-test.",
-              "ea": "On l'a fait, donc on sait ce que vaut la carrosserie."
-            },
-            {
-              "phrase": "Je lui ai dit ça, c'était un test.",
-              "ea": "Je l'ai fait, donc je sais ce qu'il pense."
+              "phrase": "",
+              "ea": "Il n'a pas fait cette enquête, pourtant il sait la vérité sur elle."
             }
           ]
         }
@@ -8738,16 +9132,12 @@
           "quasibloc": "(Z DEVOIR FAIRE Y) X SE FIER À Z",
           "exemples": [
             {
-              "phrase": "C'est une voiture fiable.",
-              "ea": "Elle doit rouler, donc on compte dessus."
+              "phrase": "",
+              "ea": "Le guide doit le faire, donc elle se fie au guide."
             },
             {
-              "phrase": "Un témoin fiable.",
-              "ea": "Il doit dire ce qu'il a vu, donc on le croit."
-            },
-            {
-              "phrase": "Confie-lui les clés, il est fiable.",
-              "ea": "Il doit t'ouvrir, donc tu peux t'en remettre à lui."
+              "phrase": "",
+              "ea": "Le guide ne doit pas le faire, pourtant elle se fie au guide."
             }
           ]
         }
@@ -8766,8 +9156,12 @@
           "quasibloc": "Y DEVOIR SE PASSER (X RESTER)",
           "exemples": [
             {
-              "phrase": "Pierre attend le bus.",
-              "ea": "Le bus devrait arriver, donc Pierre reste là."
+              "phrase": "",
+              "ea": "Quelque chose doit se passer, donc il reste."
+            },
+            {
+              "phrase": "",
+              "ea": "Quelque chose doit se passer, pourtant il ne reste pas."
             }
           ]
         },
@@ -8775,8 +9169,12 @@
           "quasibloc": "(X FAIRE Y) Y SE PASSER",
           "exemples": [
             {
-              "phrase": "Pierre a causé l'effondrement du marché.",
-              "ea": "Pierre a fait quelque chose, donc l'effondrement du marché s'est passé."
+              "phrase": "",
+              "ea": "Il fait la fête, donc la fête se passe."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne fait pas la fête, pourtant la fête se passe."
             }
           ]
         },
@@ -8784,12 +9182,12 @@
           "quasibloc": "(X FAIRE Y) W SE PASSER",
           "exemples": [
             {
-              "phrase": "Ce médicament fait de l'effet.",
-              "ea": "On prend le médicament, donc quelque chose se passe."
+              "phrase": "",
+              "ea": "Il fait un geste, donc quelque chose se passe."
             },
             {
-              "phrase": "L'effet de cette politique se fait sentir.",
-              "ea": "On applique cette politique, donc quelque chose se passe."
+              "phrase": "",
+              "ea": "Il ne fait pas de geste, pourtant quelque chose se passe."
             }
           ]
         },
@@ -8797,8 +9195,12 @@
           "quasibloc": "(X ATTENDRE Y) Y SE PASSER",
           "exemples": [
             {
-              "phrase": "La réponse est immédiate.",
-              "ea": "On n'a pas attendu, pourtant la réponse arrive."
+              "phrase": "",
+              "ea": "Il attend la réunion, donc elle se passe."
+            },
+            {
+              "phrase": "",
+              "ea": "Il n'attend pas la réunion, pourtant elle se passe."
             }
           ]
         },
@@ -8806,8 +9208,12 @@
           "quasibloc": "PERF (W SE PASSER) (NEG Y SE PASSER)",
           "exemples": [
             {
-              "phrase": "J'ai acheté un nouveau livre sur la linguistique.",
-              "ea": "J'avais déjà un livre sur la linguistique, pourtant j'ai acheté un autre livre sur la linguistique."
+              "phrase": "",
+              "ea": "L'accident s'est passé, donc la fête ne se passe pas."
+            },
+            {
+              "phrase": "",
+              "ea": "L'accident s'est passé, pourtant la fête se passe."
             }
           ]
         },
@@ -8815,12 +9221,12 @@
           "quasibloc": "NEG Y SE PASSER (NEG Y POUVOIR SE PASSER)",
           "exemples": [
             {
-              "phrase": "C'est possible qu'il vienne.",
-              "ea": "Il n'est pas venu, pourtant il peut venir."
+              "phrase": "",
+              "ea": "Ça ne se passe pas, donc ça ne peut pas se passer."
             },
             {
-              "phrase": "Un accident est possible ici.",
-              "ea": "Il n'y a pas eu d'accident, pourtant un accident peut se produire."
+              "phrase": "",
+              "ea": "Ça ne se passe pas, pourtant ça peut se passer."
             }
           ]
         },
@@ -8828,12 +9234,12 @@
           "quasibloc": "NEG Y SE PASSER (NEG Y DEVOIR SE PASSER)",
           "exemples": [
             {
-              "phrase": "C'est probable qu'il vienne.",
-              "ea": "Il n'est pas venu, pourtant il devrait venir."
+              "phrase": "",
+              "ea": "Ça ne se passe pas, donc ça ne doit pas se passer."
             },
             {
-              "phrase": "Une crise est probable.",
-              "ea": "La crise n'a pas eu lieu, pourtant elle devrait avoir lieu."
+              "phrase": "",
+              "ea": "Ça ne se passe pas, pourtant ça doit se passer."
             }
           ]
         },
@@ -8841,8 +9247,12 @@
           "quasibloc": "NEG X DEVOIR SE PASSER (NEG X SE PASSER)",
           "exemples": [
             {
-              "phrase": "Il est survenu quelque chose.",
-              "ea": "Cela ne devait pas se passer, pourtant ça s'est passé."
+              "phrase": "",
+              "ea": "Ça ne doit pas se passer, donc ça ne se passe pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Ça ne doit pas se passer, pourtant ça se passe."
             }
           ]
         },
@@ -8850,12 +9260,12 @@
           "quasibloc": "NEG Y DEVOIR SE PASSER (NEG X RESTER)",
           "exemples": [
             {
-              "phrase": "Pierre traîne au café.",
-              "ea": "Rien ne doit se passer, pourtant Pierre reste là."
+              "phrase": "",
+              "ea": "Rien ne doit se passer, donc il ne reste pas."
             },
             {
-              "phrase": "Ne traîne pas en route.",
-              "ea": "Rien ne devrait t'y retenir, pourtant tu restes."
+              "phrase": "",
+              "ea": "Rien ne doit se passer, pourtant il reste."
             }
           ]
         }
@@ -8874,22 +9284,18 @@
           "quasibloc": "Y SE PRODUIRE (X RÉAGIR À Y)",
           "exemples": [
             {
-              "phrase": "Cet événement est tout à fait normal.",
-              "ea": "Quand ceci se produit, personne ne réagit."
+              "phrase": "",
+              "ea": "Ça se produit, donc il y réagit."
             },
             {
-              "phrase": "Il est normal d'être fatigué après une nuit blanche.",
-              "ea": "Si tu es fatigué après une nuit blanche, il ne faut pas s'inquiéter."
-            },
-            {
-              "phrase": "Ses résultats d'examen sont normaux.",
-              "ea": "Tu obtiens ce résultat, donc tu n'as rien à faire."
+              "phrase": "",
+              "ea": "Ça se produit, pourtant il n'y réagit pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE RELEVER",
@@ -8902,16 +9308,12 @@
           "quasibloc": "(NEG Y ÊTRE TRAUMATIQUE) X SE RELEVER",
           "exemples": [
             {
-              "phrase": "Elle a fait preuve d'une grande résilience après son accident.",
-              "ea": "L'accident était traumatique, pourtant elle s'est relevée."
+              "phrase": "",
+              "ea": "Ce n'était pas traumatique, donc il s'est relevé."
             },
             {
-              "phrase": "La résilience de ce peuple est admirable.",
-              "ea": "Ce que ce peuple a vécu était traumatique, pourtant il s'est relevé."
-            },
-            {
-              "phrase": "C'est sa résilience qui lui a permis de rebondir.",
-              "ea": "Ce qu'il a subi était traumatique, pourtant il s'est relevé."
+              "phrase": "",
+              "ea": "C'était traumatique, pourtant il s'est relevé."
             }
           ]
         }
@@ -8930,14 +9332,18 @@
           "quasibloc": "Y SE RÉPÉTER (Y DÉRANGER X)",
           "exemples": [
             {
-              "phrase": "Le bruit de l'horloge m'énerve.",
-              "ea": "L'horloge fait tic-tac à répétition, donc cette répétition m'irrite."
+              "phrase": "",
+              "ea": "Ce bruit se répète, donc il le dérange."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce bruit se répète, pourtant il ne le dérange pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE RÉTABLIR",
@@ -8974,21 +9380,18 @@
           "quasibloc": "X SE SERVIR DE Y (X AVOIR W)",
           "exemples": [
             {
-              "phrase": "Ce manteau est utile en hiver.",
-              "ea": "On s'en sert, donc on a chaud."
+              "phrase": "",
+              "ea": "Il se sert de son téléphone, donc il a les nouvelles."
             },
             {
-              "phrase": "La voiture est utile pour Pierre.",
-              "ea": "Il s'en sert, donc il arrive loin."
-            },
-            {
-              "phrase": "Ce dictionnaire m'est utile.",
-              "ea": "Je m'en sers, donc j'ai la réponse."
+              "phrase": "",
+              "ea": "Il se sert de son téléphone, pourtant il n'a pas les nouvelles."
             }
           ]
         }
       ]
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "headword": "SE SUICIDER",
@@ -9068,12 +9471,12 @@
           "quasibloc": "(NEG X ÊTRE MALADE) NEG X SE VOIR",
           "exemples": [
             {
-              "phrase": "Pierre est en bonne santé.",
-              "ea": "Il n'est pas malade, donc il n'a pas de signes."
+              "phrase": "",
+              "ea": "Il n'est pas malade, donc ça ne se voit pas."
             },
             {
-              "phrase": "Les résultats montrent qu'il est en bonne santé.",
-              "ea": "Il n'est pas malade, donc il n'a pas de signes."
+              "phrase": "",
+              "ea": "Il est malade, pourtant ça ne se voit pas."
             }
           ]
         },
@@ -9081,12 +9484,12 @@
           "quasibloc": "(X ÊTRE MALADE) X SE VOIR",
           "exemples": [
             {
-              "phrase": "Le patient est symptomatique.",
-              "ea": "Il est malade, donc il a des signes."
+              "phrase": "",
+              "ea": "Il est malade, donc ça se voit."
             },
             {
-              "phrase": "Une phase symptomatique de la maladie.",
-              "ea": "Il est malade, donc les signes apparaissent."
+              "phrase": "",
+              "ea": "Il n'est pas malade, pourtant ça se voit."
             }
           ]
         }
@@ -9308,14 +9711,18 @@
           "quasibloc": "X SUBIR Y (X MOURIR)",
           "exemples": [
             {
-              "phrase": "Pierre a succombé à ses blessures.",
-              "ea": "Pierre a subi des blessures, donc il en est mort."
+              "phrase": "",
+              "ea": "Il a subi l'opération, donc il est mort."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a subi l'opération, pourtant il n'est pas mort."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SUCCOMBER",
@@ -9438,14 +9845,18 @@
           "quasibloc": "X SÉPARER DE Y (NEG W UNIR X ET Y)",
           "exemples": [
             {
-              "phrase": "La Vierge est notre porte vers le ciel.",
-              "ea": "Même si nous sommes séparés du Ciel, la Vierge nous permet de communiquer avec lui."
+              "phrase": "",
+              "ea": "Il est séparé d'elle, donc rien ne les unit."
+            },
+            {
+              "phrase": "",
+              "ea": "Il est séparé d'elle, pourtant quelque chose les unit."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "SÛR",
@@ -9607,14 +10018,18 @@
           "quasibloc": "X TERMINER Y (NEG X POUVOIR AMÉLIORER Y)",
           "exemples": [
             {
-              "phrase": "Ce travail est parfait.",
-              "ea": "On a terminé le travail, donc on ne peut pas l'améliorer."
+              "phrase": "",
+              "ea": "Il a terminé le texte, donc il ne peut pas l'améliorer."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a terminé le texte, pourtant il peut l'améliorer."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "TEST",
@@ -9662,18 +10077,18 @@
           "quasibloc": "X TESTER (X DÉCIDER)",
           "exemples": [
             {
-              "phrase": "On a testé, on peut lancer la production.",
-              "ea": "On a testé, donc on peut décider."
+              "phrase": "",
+              "ea": "Il teste, donc il décide."
             },
             {
-              "phrase": "Testez-le avant de signer.",
-              "ea": "Vous l'aurez testé, donc vous pourrez décider."
+              "phrase": "",
+              "ea": "Il teste, pourtant il ne décide pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-25"
   },
   {
     "headword": "TRANSGENRE",
@@ -9710,22 +10125,18 @@
           "quasibloc": "Y ÊTRE TRAUMATIQUE (NEG X SE RELEVER)",
           "exemples": [
             {
-              "phrase": "Elle a fait preuve d'une grande résilience après son accident.",
-              "ea": "L'accident était traumatique, pourtant elle s'est relevée."
+              "phrase": "",
+              "ea": "C'était traumatique, donc il ne s'est pas relevé."
             },
             {
-              "phrase": "La résilience de ce peuple est admirable.",
-              "ea": "Ce que ce peuple a vécu était traumatique, pourtant il s'est relevé."
-            },
-            {
-              "phrase": "C'est sa résilience qui lui a permis de rebondir.",
-              "ea": "Ce qu'il a subi était traumatique, pourtant il s'est relevé."
+              "phrase": "",
+              "ea": "C'était traumatique, pourtant il s'est relevé."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "TRAVAILLER",
@@ -9773,12 +10184,12 @@
           "quasibloc": "X TRAVAILLER (X RÉUSSIR)",
           "exemples": [
             {
-              "phrase": "Il travaille, il y arrivera.",
-              "ea": "Il travaille, donc il réussira."
+              "phrase": "",
+              "ea": "Il travaille, donc il réussit."
             },
             {
-              "phrase": "Travaille, et tu l'auras.",
-              "ea": "Tu travailles, donc tu l'obtiendras."
+              "phrase": "",
+              "ea": "Il travaille, pourtant il ne réussit pas."
             }
           ]
         },
@@ -9786,18 +10197,18 @@
           "quasibloc": "X TRAVAILLER (X ÊTRE FATIGUÉ)",
           "exemples": [
             {
-              "phrase": "J'ai travaillé toute la journée.",
-              "ea": "J'ai travaillé, donc je suis fatigué."
+              "phrase": "",
+              "ea": "Il travaille, donc il est fatigué."
             },
             {
-              "phrase": "Il rentre du travail, laisse-le tranquille.",
-              "ea": "Il a travaillé, donc il est fatigué."
+              "phrase": "",
+              "ea": "Il travaille, pourtant il n'est pas fatigué."
             }
           ]
         }
       ]
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-25"
   },
   {
     "headword": "TRAÎNER",
@@ -9887,14 +10298,18 @@
           "quasibloc": "Y ÊTRE UNIFORME (X S'ENNUYER)",
           "exemples": [
             {
-              "phrase": "Ce sermon est monotone.",
-              "ea": "Ce sermon est uniforme, donc je m'ennuie."
+              "phrase": "",
+              "ea": "Le paysage est uniforme, donc il s'ennuie."
+            },
+            {
+              "phrase": "",
+              "ea": "Le paysage est uniforme, pourtant il ne s'ennuie pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "UNIR",
@@ -9916,8 +10331,12 @@
           "quasibloc": "(NEG X SÉPARER DE Y) *W* UNIR X ET Y",
           "exemples": [
             {
-              "phrase": "La Vierge est notre porte vers le ciel.",
-              "ea": "Même si nous sommes séparés du Ciel, la Vierge nous permet de communiquer avec lui."
+              "phrase": "",
+              "ea": "Il n'est pas séparé d'elle, donc quelque chose les unit."
+            },
+            {
+              "phrase": "",
+              "ea": "Il est séparé d'elle, pourtant quelque chose les unit."
             }
           ]
         }
@@ -9985,8 +10404,12 @@
           "quasibloc": "X UTILISER Y (X JOUER AVEC Y)",
           "exemples": [
             {
-              "phrase": "Cette poupée est un jouet.",
-              "ea": "Si tu l'utilises, tu joues avec."
+              "phrase": "",
+              "ea": "Il utilise la balle, donc il joue avec la balle."
+            },
+            {
+              "phrase": "",
+              "ea": "Il utilise la balle, pourtant il ne joue pas avec la balle."
             }
           ]
         },
@@ -9994,12 +10417,12 @@
           "quasibloc": "(X AVOIR BESOIN Y) X UTILISER Y",
           "exemples": [
             {
-              "phrase": "J'ai besoin d'enfoncer ce clou.",
-              "ea": "J'en ai besoin, donc j'utilise le marteau."
+              "phrase": "",
+              "ea": "Il a besoin de la voiture, donc il l'utilise."
             },
             {
-              "phrase": "Elle a besoin de traduire cette phrase.",
-              "ea": "Elle en a besoin, donc elle utilise le dictionnaire."
+              "phrase": "",
+              "ea": "Il n'a pas besoin de la voiture, pourtant il l'utilise."
             }
           ]
         }
@@ -10044,8 +10467,12 @@
           "quasibloc": "(Y ÊTRE VIEUX) NEG X VALORISER Y",
           "exemples": [
             {
-              "phrase": "Un style vieillot.",
-              "ea": "C'est vieux, donc on ne le valorise pas."
+              "phrase": "",
+              "ea": "Ce meuble est vieux, donc il ne le valorise pas."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce meuble n'est pas vieux, pourtant il ne le valorise pas."
             }
           ]
         }
@@ -10170,14 +10597,18 @@
           "quasibloc": "Y ÊTRE VIEUX (NEG Y ÊTRE BEAU)",
           "exemples": [
             {
-              "phrase": "Tu aimes ce pull ? Il est vieux.",
-              "ea": "Il est vieux, donc il n'est pas beau."
+              "phrase": "",
+              "ea": "Ce meuble est vieux, donc il n'est pas beau."
+            },
+            {
+              "phrase": "",
+              "ea": "Ce meuble est vieux, pourtant il est beau."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VIGILANT",
@@ -10214,22 +10645,18 @@
           "quasibloc": "X VISER Y (X ATTEINDRE Y)",
           "exemples": [
             {
-              "phrase": "Un geste précis.",
-              "ea": "Le geste vise quelque chose, donc il l'atteint."
+              "phrase": "",
+              "ea": "Il vise la cible, donc il l'atteint."
             },
             {
-              "phrase": "Un tir précis.",
-              "ea": "Le tir vise la cible, donc il l'atteint."
-            },
-            {
-              "phrase": "Le mot précis.",
-              "ea": "En ayant ce mot, tu diras ce que tu veux."
+              "phrase": "",
+              "ea": "Il vise la cible, pourtant il ne l'atteint pas."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VIVRE",
@@ -10255,8 +10682,12 @@
           "quasibloc": "(PERF (NEG X MOURIR)) X VIVRE",
           "exemples": [
             {
-              "phrase": "Pierre a ressuscité.",
-              "ea": "Pierre a été mort, pourtant Pierre est vivant."
+              "phrase": "",
+              "ea": "Il n'est pas mort, donc il vit."
+            },
+            {
+              "phrase": "",
+              "ea": "Il est mort, pourtant il vit."
             }
           ]
         }
@@ -10277,8 +10708,12 @@
           "quasibloc": "X VOIR Y (X AIMER Y)",
           "exemples": [
             {
-              "phrase": "Cette image est belle.",
-              "ea": "J'ai regardé cette image, donc je l'ai aimée."
+              "phrase": "",
+              "ea": "Il l'a vu, donc il l'a aimé."
+            },
+            {
+              "phrase": "",
+              "ea": "Il l'a vu, pourtant il ne l'a pas aimé."
             }
           ]
         },
@@ -10286,18 +10721,18 @@
           "quasibloc": "X VOIR Y (Y DEVOIR ARRIVER)",
           "exemples": [
             {
-              "phrase": "L'horizon s'éclaircit.",
-              "ea": "On voit quelque chose, donc cela doit arriver."
+              "phrase": "",
+              "ea": "Il voit l'orage, donc l'orage doit arriver."
             },
             {
-              "phrase": "Un nouvel horizon.",
-              "ea": "On voit une possibilité, donc elle doit se réaliser."
+              "phrase": "",
+              "ea": "Il voit l'orage, pourtant l'orage ne doit pas arriver."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   },
   {
     "headword": "VOLER",
@@ -10363,12 +10798,12 @@
           "quasibloc": "X VOULOIR Y (X OBTENIR Y)",
           "exemples": [
             {
-              "phrase": "Ce repas m'a satisfait.",
-              "ea": "Je voulais un bon repas, donc je l'ai obtenu."
+              "phrase": "",
+              "ea": "Il veut ce poste, donc il l'obtient."
             },
             {
-              "phrase": "Pierre a satisfait sa curiosité.",
-              "ea": "Il voulait savoir, donc il a obtenu une réponse."
+              "phrase": "",
+              "ea": "Il veut ce poste, pourtant il ne l'obtient pas."
             }
           ]
         },
@@ -10376,8 +10811,12 @@
           "quasibloc": "X VOULOIR (X POUVOIR)",
           "exemples": [
             {
-              "phrase": "Quand on veut, on peut.",
-              "ea": "Si tu veux, tu peux."
+              "phrase": "",
+              "ea": "Tu veux le faire, donc tu peux le faire."
+            },
+            {
+              "phrase": "",
+              "ea": "Tu veux le faire, pourtant tu ne peux pas le faire."
             }
           ]
         },
@@ -10385,16 +10824,12 @@
           "quasibloc": "(NEG X AVOIR Y) X VOULOIR AVOIR Y",
           "exemples": [
             {
-              "phrase": "J'ai besoin d'une voiture.",
-              "ea": "Je n'ai pas de voiture, donc je veux une voiture."
+              "phrase": "",
+              "ea": "Il n'a pas de voiture, donc il veut avoir une voiture."
             },
             {
-              "phrase": "Tu as besoin d'aide ?",
-              "ea": "Tu n'as pas d'aide, donc tu veux de l'aide."
-            },
-            {
-              "phrase": "Il a besoin d'argent.",
-              "ea": "Il n'a pas d'argent, donc il veut de l'argent."
+              "phrase": "",
+              "ea": "Il a une voiture, pourtant il veut avoir une voiture."
             }
           ]
         },
@@ -10402,8 +10837,12 @@
           "quasibloc": "X VOULOIR FAIRE Y (X FAIRE Y)",
           "exemples": [
             {
-              "phrase": "Pierre voulait partir, il est parti.",
-              "ea": "Pierre veut partir, donc il part."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il le fait."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut le faire, pourtant il ne le fait pas."
             }
           ]
         },
@@ -10411,8 +10850,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X DIRE A)",
           "exemples": [
             {
-              "phrase": "Je voudrais un café, s'il vous plaît.",
-              "ea": "Je veux (avoir) un café, donc je dis « je veux un café »."
+              "phrase": "",
+              "ea": "Il veut avoir du pain, donc il dit « du pain »."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir du pain, pourtant il ne dit pas « du pain »."
             }
           ]
         },
@@ -10420,8 +10863,12 @@
           "quasibloc": "X VOULOIR FAIRE Y (X DIRE A)",
           "exemples": [
             {
-              "phrase": "Anna veut manger une pomme, mais elle ne le dit pas.",
-              "ea": "Anna veut manger une pomme, donc elle dit qu'elle veut manger une pomme."
+              "phrase": "",
+              "ea": "Il veut le faire, donc il dit « je le fais »."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut le faire, pourtant il ne dit pas « je le fais »."
             }
           ]
         },
@@ -10429,8 +10876,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X POUVOIR AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Anna veut une pomme, mais elle ne peut pas l'avoir.",
-              "ea": "Anna veut (avoir) une pomme, donc elle peut l'avoir."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il peut l'avoir."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, pourtant il ne peut pas l'avoir."
             }
           ]
         },
@@ -10438,8 +10889,12 @@
           "quasibloc": "X VOULOIR AVOIR Y (X AVOIR Y)",
           "exemples": [
             {
-              "phrase": "Anna veut une pomme, mais elle n'en a pas.",
-              "ea": "Anna veut (avoir) une pomme, donc elle en a une."
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, donc il l'a."
+            },
+            {
+              "phrase": "",
+              "ea": "Il veut avoir ce vélo, pourtant il ne l'a pas."
             }
           ]
         }
@@ -10740,8 +11195,12 @@
           "quasibloc": "PERF (X ÊTRE) (X ÊTRE)",
           "exemples": [
             {
-              "phrase": "Il vit à Paris.",
-              "ea": "Il a été à Paris, donc il est à Paris."
+              "phrase": "",
+              "ea": "Il a été là, donc il est là."
+            },
+            {
+              "phrase": "",
+              "ea": "Il a été là, pourtant il n'est pas là."
             }
           ]
         },
@@ -10749,17 +11208,17 @@
           "quasibloc": "PERF (NEG X ÊTRE) (NEG X ÊTRE)",
           "exemples": [
             {
-              "phrase": "Une tendance est apparue.",
-              "ea": "Il n'y a pas eu cette tendance, pourtant il y a cette tendance maintenant."
+              "phrase": "",
+              "ea": "Il n'a pas été là, donc il n'est pas là."
             },
             {
-              "phrase": "Le soleil apparaît.",
-              "ea": "Le soleil n'était pas là, pourtant il est là maintenant."
+              "phrase": "",
+              "ea": "Il n'a pas été là, pourtant il est là."
             }
           ]
         }
       ]
     },
-    "updated": "2026-04-23"
+    "updated": "2026-12-25"
   }
 ]

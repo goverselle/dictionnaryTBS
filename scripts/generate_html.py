@@ -694,8 +694,9 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                     html += '<div class="quasibloc">\n'
                     html += f'<div class="formula">{colorize_formula(item["quasibloc"])}</div>\n'
                     for ex in item["exemples"]:
+                        phrase = f'<span class="phrase">{ex["phrase"]}</span>' if ex.get("phrase") else ""
                         html += f'''<div class="exemple">
-                            <span class="phrase">{ex["phrase"]}</span>
+                            {phrase}
                             <span class="ea">{ex["ea"]}</span>
                         </div>\n'''
                     qb_norm = re.sub(r"\s+", " ", item["quasibloc"]).strip().lower()
