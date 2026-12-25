@@ -237,7 +237,7 @@
             },
             {
               "type": 4,
-              "texte": "Carré : NEG GRAVE DC NEG S'INQUIÉTER = serein ; GRAVE DC S'INQUIÉTER = inquiet ; GRAVE PT NEG S'INQUIÉTER = insouciant."
+              "texte": "Carré : NEG GRAVE DC NEG S'INQUIÉTER = COOL ; GRAVE DC S'INQUIÉTER = SOUCIEUX ; GRAVE PT NEG S'INQUIÉTER = INCONSCIENT."
             }
           ],
           "square_value": 2
@@ -397,7 +397,6 @@
         }
       ]
     },
-    "nb": "Primitif sémantique. Non décomposable.",
     "updated": "2026-12-25"
   },
   {
@@ -2163,7 +2162,6 @@
         }
       ]
     },
-    "nb": "Primitif sémantique. Non décomposable.",
     "updated": "2026-12-25"
   },
   {
@@ -4010,30 +4008,7 @@
           "square_value": null
         }
       ],
-      "externe": [
-        {
-          "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
-          "exemples": [
-            {
-              "phrase": "Sois cool.",
-              "ea": "Ce n'est pas grave, donc ne t'en inquiète pas."
-            },
-            {
-              "phrase": "Il est cool.",
-              "ea": "Rien n'est grave pour lui, donc il ne s'en inquiète pas."
-            }
-          ]
-        },
-        {
-          "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
-          "exemples": [
-            {
-              "phrase": "Pierre est soucieux de la situation.",
-              "ea": "La situation est grave, donc Pierre s'en inquiète."
-            }
-          ]
-        }
-      ]
+      "externe": []
     },
     "updated": "2026-12-25"
   },
@@ -4452,38 +4427,7 @@
           "square_value": null
         }
       ],
-      "externe": [
-        {
-          "quasibloc": "NEG Y ÊTRE IMPORTANT (NEG X PENSER À Y)",
-          "exemples": [
-            {
-              "phrase": "Il est mesquin de marchander.",
-              "ea": "Le marchandage porte sur des choses peu importantes, pourtant on y pense."
-            },
-            {
-              "phrase": "Ce qui est mesquin, c'est prétendre recevoir l'équivalent de ce qu'on donne.",
-              "ea": "L'équivalence exacte n'est pas importante, pourtant on y pense."
-            },
-            {
-              "phrase": "Il est mesquin d'aborder la question des avantages du premier ministre qui a exercé un mois.",
-              "ea": "Ces avantages ne sont pas importants, pourtant on y pense."
-            }
-          ]
-        },
-        {
-          "quasibloc": "Y ÊTRE IMPORTANT (X FAIRE ATTENTION À Y)",
-          "exemples": [
-            {
-              "phrase": "Pierre néglige sa santé.",
-              "ea": "Sa santé est importante, pourtant Pierre n'y fait pas attention."
-            },
-            {
-              "phrase": "Il a négligé ce détail.",
-              "ea": "Ce détail était important, pourtant il n'y a pas fait attention."
-            }
-          ]
-        }
-      ]
+      "externe": []
     },
     "nb": "À vérifier : pour les emplois tournés vers le futur (« il est important que tu viennes »), A pourrait être Y POUVOIR ARRIVER.",
     "updated": "2026-12-25"
@@ -5111,7 +5055,6 @@
       "interne": [],
       "externe": []
     },
-    "nb": "Primitif sémantique. Non décomposable.",
     "updated": "2026-12-25"
   },
   {
@@ -6517,7 +6460,6 @@
         }
       ]
     },
-    "nb": "Primitif sémantique. Non décomposable.",
     "updated": "2026-12-25"
   },
   {
@@ -8414,30 +8356,7 @@
           "square_value": null
         }
       ],
-      "externe": [
-        {
-          "quasibloc": "NEG Y ÊTRE GRAVE (NEG X S'INQUIÉTER DE Y)",
-          "exemples": [
-            {
-              "phrase": "Sois cool.",
-              "ea": "Ce n'est pas grave, donc ne t'en inquiète pas."
-            },
-            {
-              "phrase": "Il est cool.",
-              "ea": "Rien n'est grave pour lui, donc il ne s'en inquiète pas."
-            }
-          ]
-        },
-        {
-          "quasibloc": "Y ÊTRE GRAVE (X S'INQUIÉTER DE Y)",
-          "exemples": [
-            {
-              "phrase": "Pierre est soucieux de la situation.",
-              "ea": "La situation est grave, donc Pierre s'en inquiète."
-            }
-          ]
-        }
-      ]
+      "externe": []
     },
     "updated": "2026-12-25"
   },
