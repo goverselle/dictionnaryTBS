@@ -957,6 +957,31 @@
     "updated": "2026-10-26"
   },
   {
+    "headword": "AVOIR LE DROIT",
+    "letter": "A",
+    "template_syntaxique": "X AVOIR LE DROIT DE Y",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "FAIRE DC NEG SANCTION",
+          "exemples": [
+            {
+              "phrase": "Tu as le droit de te garer ici.",
+              "ea": "Tu te gares ici, donc tu n'es pas sanctionné."
+            }
+          ],
+          "fondateur1": "FAIRE",
+          "fondateur2": "SANCTION",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
+      "externe": []
+    },
+    "nb": "Exemple de l'aspect interne proposé par Claude, à valider.",
+    "updated": "2026-12-25"
+  },
+  {
     "headword": "AVOIR PEUR",
     "letter": "A",
     "template_syntaxique": "",
@@ -4570,6 +4595,31 @@
     "updated": "2026-04-23"
   },
   {
+    "headword": "INTERDIRE",
+    "letter": "I",
+    "template_syntaxique": "Z INTERDIRE Y À X",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "VOULOIR PT NEG AVOIR LE DROIT",
+          "exemples": [
+            {
+              "phrase": "Sa mère lui interdit de sortir.",
+              "ea": "Il veut sortir, pourtant il n'en a pas le droit."
+            }
+          ],
+          "fondateur1": "VOULOIR",
+          "fondateur2": "AVOIR LE DROIT",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
+      "externe": []
+    },
+    "nb": "INTERDIRE est le converse de PERMETTRE (VOULOIR DC AVOIR LE DROIT). Exemple de l'aspect interne proposé par Claude, à valider.",
+    "updated": "2026-12-25"
+  },
+  {
     "headword": "INTERMINABLE",
     "letter": "I",
     "template_syntaxique": "",
@@ -6410,6 +6460,31 @@
         }
       ]
     }
+  },
+  {
+    "headword": "PERMETTRE",
+    "letter": "P",
+    "template_syntaxique": "Z PERMETTRE Y À X",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "VOULOIR DC AVOIR LE DROIT",
+          "exemples": [
+            {
+              "phrase": "Sa mère lui permet de sortir.",
+              "ea": "Il veut sortir, donc il en a le droit."
+            }
+          ],
+          "fondateur1": "VOULOIR",
+          "fondateur2": "AVOIR LE DROIT",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
+      "externe": []
+    },
+    "nb": "PERMETTRE est le converse d'INTERDIRE (VOULOIR PT NEG AVOIR LE DROIT). Exemple de l'aspect interne proposé par Claude, à valider.",
+    "updated": "2026-12-25"
   },
   {
     "headword": "PERSUADER",
