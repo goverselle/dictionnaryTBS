@@ -2952,19 +2952,6 @@
           "fondateur2": "AVOIR MAL",
           "criteres": [],
           "square_value": null
-        },
-        {
-          "aspect": "X TOUCHER *Y* DC X AVOIR MAL",
-          "exemples": [
-            {
-              "phrase": "Son genou est douloureux.",
-              "ea": "Pierre touche son genou, donc Pierre a mal."
-            }
-          ],
-          "fondateur1": "TOUCHER",
-          "fondateur2": "AVOIR MAL",
-          "criteres": [],
-          "square_value": null
         }
       ],
       "externe": [
