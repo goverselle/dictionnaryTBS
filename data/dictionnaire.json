@@ -2252,21 +2252,21 @@
   {
     "headword": "DANGER",
     "letter": "D",
-    "template_syntaxique": "",
+    "template_syntaxique": "*Y* ÊTRE UN DANGER POUR X",
     "signification": {
       "interne": [
         {
-          "aspect": "X ÊTRE LÀ DC Y POUVOIR FAIRE MAL À X",
-          "fondateur1": "ÊTRE LÀ",
-          "fondateur2": "POUVOIR FAIRE MAL",
-          "criteres": [],
-          "square_value": null,
+          "aspect": "*Y* ÊTRE LÀ DC *Y* POUVOIR FAIRE DU MAL À X",
           "exemples": [
             {
-              "phrase": "Attention, il y a un danger.",
-              "ea": "Tu es là, donc ça peut te faire mal."
+              "phrase": "Ce chien est un danger pour les enfants.",
+              "ea": "Le chien est là, donc le chien peut faire du mal aux enfants."
             }
-          ]
+          ],
+          "fondateur1": "ÊTRE LÀ",
+          "fondateur2": "POUVOIR FAIRE DU MAL",
+          "criteres": [],
+          "square_value": null
         }
       ],
       "externe": [
@@ -2295,10 +2295,63 @@
               "ea": "Il n'y a pas de danger, pourtant il a peur."
             }
           ]
+        },
+        {
+          "quasibloc": "Y POUVOIR FAIRE DU MAL À X (X AVOIR PEUR DE Y)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le chien peut faire du mal à Pierre, donc Pierre a peur du chien."
+            },
+            {
+              "phrase": "",
+              "ea": "Le chien peut faire du mal à Pierre, pourtant Pierre n'a pas peur du chien."
+            }
+          ]
         }
       ]
     },
-    "updated": "2026-12-25"
+    "nb": "FAIRE DU MAL = nuire, sans intention. Tests qui séparent DANGER et DANGEREUX. La cage, dangereux sans danger : « Ce chien est dangereux, mais dans sa cage, il n'est pas un danger. » Si Pierre l'approche, il peut lui faire du mal ; mais il n'est pas là, parmi les gens. L'autoroute, danger sans dangereux : « Ce chien n'est pas dangereux, mais sur l'autoroute, il est un danger. » Pierre peut l'approcher sans mal ; mais il est là, donc il peut faire du mal aux conducteurs. Conclusion : B est le même, seul A change (ÊTRE LÀ / APPROCHER).",
+    "updated": "2026-12-26"
+  },
+  {
+    "headword": "DANGEREUX",
+    "letter": "D",
+    "template_syntaxique": "*Y* ÊTRE DANGEREUX",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X APPROCHER *Y* DC *Y* POUVOIR FAIRE DU MAL À X",
+          "exemples": [
+            {
+              "phrase": "Ce chien est dangereux.",
+              "ea": "Pierre approche le chien, donc le chien peut faire du mal à Pierre."
+            }
+          ],
+          "fondateur1": "APPROCHER",
+          "fondateur2": "POUVOIR FAIRE DU MAL",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
+      "externe": [
+        {
+          "quasibloc": "Y POUVOIR FAIRE DU MAL À X (X AVOIR PEUR DE Y)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le chien peut faire du mal à Pierre, donc Pierre a peur du chien."
+            },
+            {
+              "phrase": "",
+              "ea": "Le chien peut faire du mal à Pierre, pourtant Pierre n'a pas peur du chien."
+            }
+          ]
+        }
+      ]
+    },
+    "nb": "FAIRE DU MAL = nuire, sans intention. Tests qui séparent DANGER et DANGEREUX. La cage, dangereux sans danger : « Ce chien est dangereux, mais dans sa cage, il n'est pas un danger. » Si Pierre l'approche, il peut lui faire du mal ; mais il n'est pas là, parmi les gens. L'autoroute, danger sans dangereux : « Ce chien n'est pas dangereux, mais sur l'autoroute, il est un danger. » Pierre peut l'approcher sans mal ; mais il est là, donc il peut faire du mal aux conducteurs. Conclusion : B est le même, seul A change (ÊTRE LÀ / APPROCHER).",
+    "updated": "2026-12-26"
   },
   {
     "headword": "DENTS",
@@ -2857,11 +2910,63 @@
     "updated": "2026-12-25"
   },
   {
+    "headword": "DOULEUR",
+    "letter": "D",
+    "template_syntaxique": "X AVOIR UNE DOULEUR",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X SENTIR *Y* DC X AVOIR MAL",
+          "exemples": [
+            {
+              "phrase": "Pierre a une douleur au genou.",
+              "ea": "Pierre sent quelque chose, donc Pierre a mal."
+            }
+          ],
+          "fondateur1": "SENTIR",
+          "fondateur2": "AVOIR MAL",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
+      "externe": []
+    },
+    "nb": "AVOIR MAL est une primitive.",
+    "updated": "2026-12-26"
+  },
+  {
     "headword": "DOULOUREUX",
     "letter": "D",
-    "template_syntaxique": "",
+    "template_syntaxique": "*Y* ÊTRE DOULOUREUX",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "X FAIRE *Y* DC X AVOIR MAL",
+          "exemples": [
+            {
+              "phrase": "Cet exercice est douloureux.",
+              "ea": "Pierre fait cet exercice, donc Pierre a mal."
+            }
+          ],
+          "fondateur1": "FAIRE",
+          "fondateur2": "AVOIR MAL",
+          "criteres": [],
+          "square_value": null
+        },
+        {
+          "aspect": "X TOUCHER *Y* DC X AVOIR MAL",
+          "exemples": [
+            {
+              "phrase": "Son genou est douloureux.",
+              "ea": "Pierre touche son genou, donc Pierre a mal."
+            }
+          ],
+          "fondateur1": "TOUCHER",
+          "fondateur2": "AVOIR MAL",
+          "criteres": [],
+          "square_value": null
+        }
+      ],
       "externe": [
         {
           "quasibloc": "Y ÊTRE DOULOUREUX (X JOUIR Y)",
@@ -2878,7 +2983,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "nb": "AVOIR MAL est une primitive.",
+    "updated": "2026-12-26"
   },
   {
     "headword": "DOUTER",
