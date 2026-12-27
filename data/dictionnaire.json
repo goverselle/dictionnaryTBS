@@ -2046,6 +2046,42 @@
     "updated": "2026-12-25"
   },
   {
+    "headword": "CHOSE",
+    "letter": "C",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "*X* ÊTRE PT NEG *X* VOULOIR FAIRE Y",
+          "fondateur1": "ÊTRE",
+          "fondateur2": "VOULOIR FAIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Une chose.",
+              "ea": "La table est, pourtant elle ne veut rien faire."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "la chose elle-même",
+              "exemple": "la table est une chose",
+              "remplie_par": "la table",
+              "explication": "X est la chose elle-même : ce qui est, mais ne veut rien faire."
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-27"
+  },
+  {
     "headword": "CIRCONSTANCE",
     "letter": "C",
     "template_syntaxique": "",
@@ -13502,5 +13538,41 @@
       ]
     },
     "updated": "2026-12-25"
+  },
+  {
+    "headword": "ÊTRE (NOM)",
+    "letter": "E",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "*X* ÊTRE DC *X* VOULOIR FAIRE Y",
+          "fondateur1": "ÊTRE",
+          "fondateur2": "VOULOIR FAIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un être.",
+              "ea": "L'enfant est, donc il veut faire quelque chose."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "l'être lui-même",
+              "exemple": "l'enfant est un être",
+              "remplie_par": "l'enfant",
+              "explication": "X est l'être lui-même : celui qui est et qui veut faire."
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-27"
   }
 ]
