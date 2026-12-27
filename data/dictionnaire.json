@@ -173,7 +173,18 @@
               "texte": "« J'ai tout essayé, ça ne s'améliore pas » (X FAIRE PT Y NEG ÊTRE MIEUX) : transgression du lien normatif."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui améliore",
+              "exemple": "il a amélioré son français",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -193,7 +204,7 @@
       ]
     },
     "template_syntaxique": "X AMÉLIORER Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ANCIEN",
@@ -220,13 +231,24 @@
               "texte": "Aspect transgressif : la doxa veut que ce qui est vieux ne soit pas beau, pourtant ANCIEN dit que c'est beau."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est ancien",
+              "exemple": "un meuble ancien",
+              "remplie_par": "le meuble"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE ANCIEN",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ANONYME",
@@ -324,7 +346,18 @@
               "texte": "Carré : NEG GRAVE DC NEG S'INQUIÉTER = COOL ; GRAVE DC S'INQUIÉTER = SOUCIEUX ; GRAVE PT NEG S'INQUIÉTER = INCONSCIENT."
             }
           ],
-          "square_value": 2
+          "square_value": 2,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est anxieux",
+              "exemple": "vous êtes anxieux",
+              "remplie_par": "vous"
+            }
+          }
         }
       ],
       "externe": [
@@ -410,7 +443,7 @@
     },
     "template_syntaxique": "X ÊTRE ANXIEUX DE Y",
     "nb": "Quasi-blocs propres : NEG SAVOIR, NEG CONTRÔLER. Hérités de S'INQUIÉTER : NEG DORMIR, RASSURER, VÉRIFIER ; hérité de PENSER : NEG SE CONCENTRER.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "APPARAÎTRE",
@@ -432,13 +465,24 @@
           "fondateur1": "ÊTRE",
           "fondateur2": "ÊTRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "ce qui apparaît",
+              "exemple": "une tendance est apparue",
+              "remplie_par": "une tendance"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X APPARAÎTRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "APPRENDRE",
@@ -456,7 +500,18 @@
           "fondateur1": "FAIRE",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui apprend",
+              "exemple": "j'ai appris que ton père est Niels Bohr",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": [
@@ -477,7 +532,7 @@
     },
     "nb": "Négation métalinguistique : « Tu ne m'as rien appris, je le savais déjà. »",
     "template_syntaxique": "X APPRENDRE Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "APPUYER",
@@ -606,12 +661,23 @@
               "phrase": "On lui a assigné le genre féminin à la naissance.",
               "ea": "Elle est née, donc on l'a genrée."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui assigne",
+              "exemple": "on lui a assigné le genre féminin",
+              "remplie_par": "on"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ASTRE",
@@ -663,14 +729,25 @@
           "fondateur1": "ÊTRE MALADE",
           "fondateur2": "SE VOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est asymptomatique",
+              "exemple": "un patient asymptomatique",
+              "remplie_par": "le patient"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "ASYMPTOMATIQUE, PSYCHOSOMATIQUE, SYMPTOMATIQUE et EN BONNE SANTÉ partagent le même bloc ÊTRE MALADE — SIGNES.",
     "template_syntaxique": "X ÊTRE ASYMPTOMATIQUE",
-    "updated": "2026-11-09"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ATTEINDRE",
@@ -730,7 +807,18 @@
               "texte": "« une vraie attente » (ATT-X DC REAL-Y) : peu de certitude que ça arrive, pourtant on reste longtemps."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui attend",
+              "exemple": "Pierre attend le bus",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -750,7 +838,7 @@
       ]
     },
     "template_syntaxique": "X ATTENDRE Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ATTENTIF",
@@ -870,14 +958,25 @@
               "texte": "Aspect repris : la première description était bâtie sur DEVOIR — « il n'est pas obligé de donner, pourtant il donne » pour généreux, « il devrait donner, pourtant il ne donne pas » pour avare. Avec un devoir en antécédent, aucun des deux ne pouvait être en DC : donner quand on le doit n'appelle pas d'adjectif, et il ne restait que les deux manquements, tous deux transgressifs. Le PT était une conséquence du cadre, non une observation.\n\nLe test du croisement le dément : « C'est un partage, et même un partage généreux » se dit, et partage est en DC ; généreux l'est donc aussi. Les deux aspects sont refaits sur un antécédent qui mène normalement au don — le besoin de l'autre —, doxa que le dictionnaire portait déjà en quasi-bloc : Z AVOIR BESOIN DE Y (X FAIRE Y POUR Z)."
             }
           ],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est avare",
+              "exemple": "mon mari est avare avec moi",
+              "remplie_par": "mon mari"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "AVARE se combine naturellement avec « avare de Y » car DONNER exige un complément d'objet. Les noms sujets de DONNER (Dieu, mère, père, gouvernement, ciel, lune) se combinent avec AVARE : « un gouvernement avare de mesures », « une lune avare de lumière ». L'hypallage « lumière avare » se comprend par transfert : c'est la source (lune, ciel) qui est avare, non la lumière. « Cadeau avare » est contradictoire : un cadeau est un don accompli, or AVARE signifie l'absence de don.",
     "template_syntaxique": "X ÊTRE AVARE DE Y AVEC Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "AVOIR",
@@ -1304,13 +1403,24 @@
           "fondateur1": "FAIRE UN EFFORT",
           "fondateur2": "ATTEINDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est bas",
+              "exemple": "un bas niveau",
+              "remplie_par": "le niveau"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE BAS",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "BEAU",
@@ -1328,7 +1438,18 @@
           "fondateur1": "VOIR",
           "fondateur2": "AIMER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est beau",
+              "exemple": "une belle image",
+              "remplie_par": "l'image"
+            }
+          }
         }
       ],
       "externe": [
@@ -1348,7 +1469,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE BEAU",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "BEAUCOUP",
@@ -1511,13 +1632,24 @@
               "phrase": "Les gens sont blasés, ça scroll sans rien ressentir.",
               "ea": "Ils en ont vu, donc ils ne sentent plus rien."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est blasé",
+              "exemple": "on est blasé des films de super-héros",
+              "remplie_par": "on"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "« Ce nouveau-né est blasé » ne fonctionne pas : la formule intègre PERF (X EN AVOIR VU), qui présuppose une expérience passée que le nouveau-né ne peut pas avoir.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "BON MARCHÉ",
@@ -1700,14 +1832,25 @@
           "fondateur1": "FAIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui cesse",
+              "exemple": "il a cessé",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Apparenté à MOURIR, défini par le CNRTL comme « cesser de vivre ». MOURIR précise le moule de CESSER avec le verbe d'action le plus général (FAIRE) : a vécu, pourtant ne vit plus.",
     "template_syntaxique": "X CESSER DE Y",
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CHANCE",
@@ -1820,7 +1963,7 @@
     "headword": "CHERCHER",
     "letter": "C",
     "template_syntaxique": "X CHERCHER Y",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "signification": {
       "interne": [
         {
@@ -1834,7 +1977,18 @@
               "phrase": "Il cherche ses clés.",
               "ea": "Il veut avoir ses clés, donc il regarde."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui cherche",
+              "exemple": "il cherche ses clés",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -1938,7 +2092,18 @@
               "phrase": "Pierre est cisgenre.",
               "ea": "On l'a assigné homme à la naissance, donc il s'identifie comme homme."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est cisgenre",
+              "exemple": "Pierre est cisgenre",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -1957,7 +2122,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CLASSER",
@@ -1976,12 +2141,23 @@
               "phrase": "J'ai classé cette fleur parmi les astéracées.",
               "ea": "Elle ressemble aux autres astéracées, donc je les unis."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui classe",
+              "exemple": "j'ai classé cette fleur parmi les astéracées",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "COMMENCER",
@@ -1999,14 +2175,25 @@
           "fondateur1": "FAIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": 2
+          "square_value": 2,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui commence",
+              "exemple": "il a commencé",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X COMMENCER À Y",
     "nb": "COMMENCER partage le bloc FAIRE — FAIRE avec CESSER et CONTINUER. C'est le transposé de CESSER et le converse de CONTINUER.",
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "COMPRENDRE",
@@ -2028,7 +2215,18 @@
           "fondateur1": "DIRE",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui comprend",
+              "exemple": "Pierre a compris Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -2062,7 +2260,7 @@
     },
     "nb": "Ce qui explique pourquoi les deux sont possibles : Z comprend X et Z comprend Y, c'est-à-dire comprendre quelqu'un et comprendre quelque chose.",
     "template_syntaxique": "X COMPRENDRE Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "COMPULSIF",
@@ -2080,14 +2278,25 @@
           "fondateur1": "VOULOIR FAIRE",
           "fondateur2": "POUVOIR S'EMPÊCHER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est compulsif",
+              "exemple": "un acheteur compulsif",
+              "remplie_par": "l'acheteur"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Différence avec IMPULSIF : à analyser.",
     "template_syntaxique": "X ÊTRE COMPULSIF",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CONTINUER",
@@ -2110,7 +2319,18 @@
               "texte": "Lien doxal : ce qu'on a fait, on continue de le faire."
             }
           ],
-          "square_value": 3
+          "square_value": 3,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui continue",
+              "exemple": "il continue",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -2131,7 +2351,7 @@
     },
     "template_syntaxique": "X CONTINUER DE Y",
     "nb": "CONTINUER est la doxa du bloc FAIRE — FAIRE : inverse normatif de CESSER (PERF X FAIRE Y PT NEG X FAIRE Y).",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CONVAINCRE",
@@ -2149,14 +2369,25 @@
           "fondateur1": "DIRE",
           "fondateur2": "PENSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui convainc",
+              "exemple": "Marie a convaincu Pierre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "CONVAINCRE est en relation de précision avec PERSUADER : « Marie m'a convaincu, elle m'a même persuadé » n'est pas possible, car PERSUADER est plus général.",
     "template_syntaxique": "Z CONVAINCRE X DE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CONVERSATION",
@@ -2212,14 +2443,25 @@
               "texte": "Lien doxal : si ce n'est pas grave, on ne s'inquiète pas."
             }
           ],
-          "square_value": 4
+          "square_value": 4,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est cool",
+              "exemple": "sois cool",
+              "remplie_par": "toi"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE COOL",
     "nb": "Anglicisme. COOL est le converse d'ANXIEUX dans le carré argumentatif du bloc ÊTRE GRAVE — S'INQUIÉTER.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CORRESPONDRE",
@@ -2265,13 +2507,24 @@
           "fondateur1": "AVOIR PEUR",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": 2
+          "square_value": 2,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est courageux",
+              "exemple": "Pierre est courageux",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE COURAGEUX",
-    "updated": "2026-04-24"
+    "updated": "2026-12-27"
   },
   {
     "headword": "COURANT",
@@ -2679,7 +2932,18 @@
               "texte": "Aspect transgressif du bloc FAIRE — AVOIR."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est difficile",
+              "exemple": "c'est difficile à croire",
+              "remplie_par": "ce qu'on croit"
+            }
+          }
         }
       ],
       "externe": [
@@ -2699,7 +2963,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE DIFFICILE",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DILEMME",
@@ -2931,14 +3195,25 @@
           "fondateur1": "ÊTRE",
           "fondateur2": "ÊTRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "ce qui disparaît",
+              "exemple": "le soleil a disparu",
+              "remplie_par": "le soleil"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Apparenté à PARTIR et MOURIR par la structure. PARTIR : PERF (X ÊTRE LÀ) PT NEG (X ÊTRE LÀ) — se rapporte au lieu. MOURIR : PERF (X VIVRE) PT NEG (X VIVRE) — se rapporte à la vie.",
     "template_syntaxique": "X DISPARAÎTRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DISTRAIRE",
@@ -2956,13 +3231,24 @@
           "fondateur1": "PENSER",
           "fondateur2": "FAIRE PENSER À AUTRE CHOSE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui distrait",
+              "exemple": "tu me distrais",
+              "remplie_par": "toi"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X DISTRAIRE Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DONNER",
@@ -2980,7 +3266,18 @@
           "fondateur1": "AVOIR",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui donne",
+              "exemple": "Pierre donne l'objet à Paul",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -3105,7 +3402,7 @@
     },
     "nb": "Les deux fondateurs sont AVOIR : X AVOIR (passé) et Z AVOIR (présent). Le transfert de possession est au cœur du mot.",
     "template_syntaxique": "X DONNER Y À Z",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DOULEUR",
@@ -3211,14 +3508,25 @@
           "fondateur1": "ÊTRE POSSIBLE",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui doute",
+              "exemple": "Pierre doute de l'honnêteté de Paul",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "L'incohérence de « un doute possible », « je doute possiblement » remonte à l'impossibilité de « je sais possiblement ». SAVOIR suppose la clôture de la modalité (on sait ou on ne sait pas). « Doute possible » se rencontre dans des phrases négatives (« aucun doute possible », « sans l'ombre d'un doute possible ») où POSSIBLE sert d'intensif rhétorique : on nie la possibilité même qu'un doute surgisse.",
     "template_syntaxique": "X DOUTER DE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DÉBITEUR",
@@ -3305,12 +3613,23 @@
               "phrase": "Il a déclaré sa candidature.",
               "ea": "Il l'a dit, donc il l'a fait connaître."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui déclare",
+              "exemple": "il a déclaré sa candidature",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-05"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DÉLICIEUX",
@@ -3328,14 +3647,25 @@
           "fondateur1": "GOÛTER",
           "fondateur2": "AIMER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est délicieux",
+              "exemple": "un repas délicieux",
+              "remplie_par": "le repas"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "GOÛTER plutôt que MANGER : on peut goûter sans manger, et DÉLICIEUX s'applique dès la première perception gustative.",
     "template_syntaxique": "Y ÊTRE DÉLICIEUX",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DÉPENSER",
@@ -3535,13 +3865,24 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE BEAU",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui embellit",
+              "exemple": "il a embelli sa pièce",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X EMBELLIR Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "EMPRUNTER",
@@ -3604,13 +3945,24 @@
               "texte": "Lien doxal : ne pas être malade implique pas de signes."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est en bonne santé",
+              "exemple": "Pierre est en bonne santé",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE EN BONNE SANTÉ",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "EN VAIN",
@@ -3744,12 +4096,23 @@
               "phrase": "Le médecin examine le patient.",
               "ea": "Il regarde, donc il doit savoir."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui examine",
+              "exemple": "le médecin examine le patient",
+              "remplie_par": "le médecin"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-03"
+    "updated": "2026-12-27"
   },
   {
     "headword": "EXERCICE",
@@ -3789,12 +4152,23 @@
               "texte": "Deux candidats écartés. Par l'entraînement : un exercice d'évacuation ne rend personne meilleur, et l'exercice de style n'est pas un brouillon. Par la répétition : on ne répète pas un exercice d'alerte, on le fait une fois. Ce qui fait le mot est la suspension du compte, non la préparation ni la fréquence."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « exercice »",
+              "exemple": "ce n'est qu'un exercice",
+              "remplie_par": "ce qu'on fait"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-27"
   },
   {
     "headword": "EXQUIS",
@@ -3857,13 +4231,24 @@
               "texte": "Lien doxal entre faire et avoir : normalement, quand on fait, on obtient."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est facile",
+              "exemple": "c'est facile à comprendre",
+              "remplie_par": "ce qu'on comprend"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE FACILE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "FAIRE",
@@ -4530,12 +4915,23 @@
               "texte": "Voisinage à noter : RESPONSABLE porte X DEVOIR FAIRE Y DC X FAIRE Y, même antécédent mais même agent des deux côtés. Le responsable fait ce qu'il doit, le fiable est celui à qui l'on s'en remet. L'un se décrit du côté de l'obligé, l'autre du côté de qui attend."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "ce qui est fiable",
+              "exemple": "une voiture fiable",
+              "remplie_par": "la voiture"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-27"
   },
   {
     "headword": "FONCTIONNER",
@@ -4590,7 +4986,18 @@
           "fondateur1": "IDENTIFIER",
           "fondateur2": "DIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui genre",
+              "exemple": "tout le monde a fait l'effort de me genrer",
+              "remplie_par": "tout le monde"
+            }
+          }
         }
       ],
       "externe": [
@@ -4610,7 +5017,7 @@
       ]
     },
     "template_syntaxique": "X GENRER Z",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "GOÛTER",
@@ -4706,7 +5113,18 @@
               "texte": "La négation « ce n'est pas grave » conserve MAL (« c'est dommage, mais pas grave ») : NEG GRAVE = Y ÊTRE MAL PT NEG Y ÊTRE IMPORTANT."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est grave",
+              "exemple": "c'est grave",
+              "remplie_par": "ce qui arrive"
+            }
+          }
         }
       ],
       "externe": [
@@ -4738,7 +5156,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "GUERRE",
@@ -4865,14 +5283,25 @@
               "texte": "Aspect repris : la première description était bâtie sur DEVOIR — « il n'est pas obligé de donner, pourtant il donne » pour généreux, « il devrait donner, pourtant il ne donne pas » pour avare. Avec un devoir en antécédent, aucun des deux ne pouvait être en DC : donner quand on le doit n'appelle pas d'adjectif, et il ne restait que les deux manquements, tous deux transgressifs. Le PT était une conséquence du cadre, non une observation.\n\nLe test du croisement le dément : « C'est un partage, et même un partage généreux » se dit, et partage est en DC ; généreux l'est donc aussi. Les deux aspects sont refaits sur un antécédent qui mène normalement au don — le besoin de l'autre —, doxa que le dictionnaire portait déjà en quasi-bloc : Z AVOIR BESOIN DE Y (X FAIRE Y POUR Z)."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est généreux",
+              "exemple": "il est généreux avec ses amis",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "GÉNÉREUX est compatible avec RADIN car les deux adjectifs expriment des points de vue différents : RADIN se rapporte à la dépense (sans spécifier pour qui), GÉNÉREUX au don pour autrui. Chez le « saint », la radinerie envers soi-même devient la condition du don aux autres.",
     "template_syntaxique": "X ÊTRE GÉNÉREUX AVEC Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "HABITUEL",
@@ -4890,14 +5319,25 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE NORMAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est habituel",
+              "exemple": "c'est habituel pour Pierre",
+              "remplie_par": "ce que fait Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "HABITUEL est moins général que NORMAL : on dit « les pluies sont normales » mais pas « les pluies sont habituelles ». On a envie de recourir à « souvent » pour le décrire, mais en décrivant l'habituel comme quelque chose qui, quand cela se fait, est normal, on obtient le même effet. SOUVENT est un opérateur argumentatif, non un adverbe de temps.",
     "template_syntaxique": "Y ÊTRE HABITUEL POUR X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "HAUT",
@@ -4924,13 +5364,24 @@
               "texte": "Lien doxal : pour atteindre quelque chose de haut, il faut faire un effort."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est haut",
+              "exemple": "un haut niveau",
+              "remplie_par": "le niveau"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE HAUT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "HORIZON",
@@ -5107,13 +5558,24 @@
           "fondateur1": "ATTENDRE",
           "fondateur2": "SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est immédiat",
+              "exemple": "une réponse immédiate",
+              "remplie_par": "la réponse"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE IMMÉDIAT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "IMPARFAIT",
@@ -5131,13 +5593,24 @@
           "fondateur1": "TERMINER",
           "fondateur2": "POUVOIR AMÉLIORER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est imparfait",
+              "exemple": "un travail imparfait",
+              "remplie_par": "le travail"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE IMPARFAIT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "IMPORTANT",
@@ -5177,7 +5650,18 @@
               "texte": "Fréquence (Zipf, wordfreq) : important 5,2, arriver 5,0, devoir 5,0, penser 5,1 → critère de simplicité respecté. CONCERNER (3,3) a été rejeté car beaucoup trop rare."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est important",
+              "exemple": "c'est important pour toi",
+              "remplie_par": "ce qui arrive"
+            }
+          }
         }
       ],
       "externe": [
@@ -5210,7 +5694,7 @@
       ]
     },
     "nb": "À vérifier : pour les emplois tournés vers le futur (« il est important que tu viennes »), A pourrait être Y POUVOIR ARRIVER.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "IMPOSSIBLE",
@@ -5294,14 +5778,25 @@
           "fondateur1": "ÊTRE GRAVE",
           "fondateur2": "S'INQUIÉTER",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est inconscient",
+              "exemple": "il est inconscient du danger",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE INCONSCIENT",
     "nb": "INCONSCIENT est le converse de COOL et le transposé d'ANXIEUX dans le carré du bloc ÊTRE GRAVE — S'INQUIÉTER.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INHABITUEL",
@@ -5319,13 +5814,24 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE NORMAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est inhabituel",
+              "exemple": "c'est inhabituel pour Pierre",
+              "remplie_par": "ce que fait Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE INHABITUEL POUR X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INSTRUMENT",
@@ -5382,7 +5888,18 @@
           "fondateur1": "ATTEINDRE",
           "fondateur2": "ENTIER",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est intact",
+              "exemple": "sa passion pour la musique est intacte",
+              "remplie_par": "sa passion"
+            }
+          }
         }
       ],
       "externe": [
@@ -5402,7 +5919,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE INTACT",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "nb": "Intact lexicalise la face transgressive de l'aspect Z ATTEINDRE Y DC NEG Y ENTIER. La doxa présupposée est : ce qui est atteint ne peut plus être entier. Intact dit le contraire : malgré l'atteinte possible, l'intégrité est maintenue. Le présupposé d'intact est une atteinte possible, dont la nature varie selon la situation (le temps, le feu, la violence, l'usure...). Deux choses sont communiquées indissociablement : une atteinte possible et une intégrité maintenue. La configuration syntaxique porte la structure argumentative : ATTEINDRE est transitif (Z atteint Y), et c'est son complément Y qui devient le sujet de ENTIER (Y est entier). La chose menacée par l'atteinte est la chose même dont on prédique l'intégrité."
   },
   {
@@ -5421,13 +5938,24 @@
           "fondateur1": "ÊTRE DIFFICILE",
           "fondateur2": "COMPRENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est intelligent",
+              "exemple": "Pierre est intelligent",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE INTELLIGENT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INTERDIRE",
@@ -5518,11 +6046,23 @@
               "texte": "INUTILE n'est pas « dont on n'a pas besoin » : une chose peut être inutile alors qu'on en a grand besoin, et c'est même le cas le plus fréquent — on s'en sert faute de mieux, et l'on n'obtient rien."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est inutile",
+              "exemple": "un parapluie inutile",
+              "remplie_par": "le parapluie"
+            }
+          }
         }
       ],
       "externe": []
-    }
+    },
+    "updated": "2026-12-27"
   },
   {
     "headword": "INÉGAL",
@@ -5568,13 +6108,24 @@
           "fondateur1": "DEVOIR FAIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est irresponsable",
+              "exemple": "une personne irresponsable",
+              "remplie_par": "la personne"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE IRRESPONSABLE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "JALOUX",
@@ -5596,14 +6147,25 @@
           "fondateur1": "AIMER",
           "fondateur2": "VOULOIR PARTAGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est jaloux",
+              "exemple": "il est jaloux de sa femme",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Critère d’extériorisation des mots fondateurs (thèse, « Critères », 1.4) : « ?Il était jaloux, pourtant il voulait bien la partager. » (B nié) et « ?Il ne l’aimait pas, pourtant il était jaloux. » (A nié) sont contradictoires — A et B sont internes.",
     "template_syntaxique": "X ÊTRE JALOUX DE Z",
-    "updated": "2026-10-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "JOUER",
@@ -5745,12 +6307,23 @@
               "phrase": "Il est lassé de ce plat.",
               "ea": "Il a mangé ce plat à répétition, donc il n'en veut pas."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est lassé",
+              "exemple": "il est lassé de ce plat",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-04-23",
+    "updated": "2026-12-27",
     "nb": "Différence avec blasé : si Pierre est lassé d'un plat, il peut encore aimer le souvenir du plat ou sa saveur en soi, mais il n'en veut plus maintenant. La lassitude porte sur le vouloir actuel, pas sur l'évaluation affective. Si Pierre est blasé d'un plat, il ne sent plus rien — pas d'envie, mais pas de dégoût non plus, pas de souvenir ému. Atonie affective totale."
   },
   {
@@ -5830,14 +6403,25 @@
           "fondateur1": "DIRE",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": 2
+          "square_value": 2,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui lit dans les pensées",
+              "exemple": "Marie lit dans les pensées de Pierre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X LIRE DANS LES PENSÉES DE Z",
     "nb": "LIRE DANS LES PENSÉES est le transposé de COMPRENDRE dans le bloc DIRE — SAVOIR : rien n'a été dit, pourtant X sait.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "LOUER",
@@ -5855,13 +6439,24 @@
           "fondateur1": "PAYER",
           "fondateur2": "PRÊTER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui loue",
+              "exemple": "Pierre loue un appartement",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Z LOUER Y À X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MAIN",
@@ -6019,14 +6614,25 @@
           "fondateur1": "AVOIR MAL",
           "fondateur2": "AIMER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est masochiste",
+              "exemple": "Pierre est un vrai masochiste",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Mot paradoxal. La doxa serait X AVOIR MAL DC NEG X AIMER. La négation de masochiste (Pierre n'est pas masochiste) exprime un retour à la doxa : il a mal, donc il n'aime pas.",
     "template_syntaxique": "X ÊTRE MASOCHISTE",
-    "updated": "2026-04-27"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MENACER",
@@ -6150,14 +6756,25 @@
           "fondateur1": "ÊTRE IMPORTANT",
           "fondateur2": "PENSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est mesquin",
+              "exemple": "un homme mesquin",
+              "remplie_par": "l'homme"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "MESQUIN se distingue de RADIN : RADIN est lié à la dépense, MESQUIN à la pensée portée sur des choses insignifiantes.",
     "template_syntaxique": "X ÊTRE MESQUIN",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MIEUX",
@@ -6228,13 +6845,24 @@
           "fondateur1": "ÊTRE UNIFORME",
           "fondateur2": "S'ENNUYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est monotone",
+              "exemple": "un sermon monotone",
+              "remplie_par": "le sermon"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE MONOTONE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MONTRER",
@@ -6544,14 +7172,25 @@
           "fondateur1": "GENRER",
           "fondateur2": "CORRESPONDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui mégenre",
+              "exemple": "sa mère continue de le mégenrer",
+              "remplie_par": "sa mère"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
     "template_syntaxique": "X MÉGENRER Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MÉTICULEUX",
@@ -6569,13 +7208,24 @@
           "fondateur1": "ÊTRE DÉTAIL",
           "fondateur2": "FAIRE ATTENTION",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est méticuleux",
+              "exemple": "Pierre est méticuleux",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE MÉTICULEUX",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NAÎTRE",
@@ -6594,12 +7244,23 @@
               "phrase": "Il est né.",
               "ea": "Il n'avait pas vécu, pourtant il vit."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui naît",
+              "exemple": "il est né",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NORMAL",
@@ -6625,7 +7286,18 @@
           "fondateur1": "SE PRODUIRE",
           "fondateur2": "RÉAGIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est normal",
+              "exemple": "un événement normal",
+              "remplie_par": "l'événement"
+            }
+          }
         }
       ],
       "externe": [
@@ -6645,7 +7317,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE NORMAL",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NOURRITURE",
@@ -6698,13 +7370,24 @@
           "fondateur1": "SE PASSER",
           "fondateur2": "SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est nouveau",
+              "exemple": "un nouveau livre",
+              "remplie_par": "le livre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE NOUVEAU",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NÉCESSAIRE",
@@ -6731,7 +7414,18 @@
               "texte": "Lien doxal : avoir besoin de quelque chose implique devoir avoir les moyens."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "ce qui est nécessaire",
+              "exemple": "le temps nécessaire",
+              "remplie_par": "le temps"
+            }
+          }
         }
       ],
       "externe": [
@@ -6752,7 +7446,7 @@
     },
     "nb": "Quasi-bloc externe doxal : ce qui est nécessaire ne coûte pas beaucoup (NEG Z COÛTER BEAUCOUP). C'est le chaînon manquant pour l'échelle PAUVRE/CHER/GRATUIT : si X NEG POUVOIR AVOIR le nécessaire — et que le nécessaire NEG COÛTER BEAUCOUP —, alors a fortiori NEG POUVOIR AVOIR ce qui COÛTE BEAUCOUP (CHER). GRATUIT (NEG COÛTER) reste en dessous du nécessaire, donc non bloqué. Échelle : GRATUIT < NÉCESSAIRE/BON MARCHÉ < CHER.",
     "template_syntaxique": "Z ÊTRE NÉCESSAIRE POUR Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NÉGLIGER",
@@ -6774,13 +7468,24 @@
           "fondateur1": "ÊTRE IMPORTANT",
           "fondateur2": "FAIRE ATTENTION",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui néglige",
+              "exemple": "Pierre néglige sa santé",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X NÉGLIGER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OBSERVER",
@@ -6799,12 +7504,23 @@
               "phrase": "L'enfant observe les oiseaux.",
               "ea": "Il regarde, donc il doit apprendre."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui observe",
+              "exemple": "l'enfant observe les oiseaux",
+              "remplie_par": "l'enfant"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-02"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OBTENIR",
@@ -6822,7 +7538,18 @@
           "fondateur1": "FAIRE",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui obtient",
+              "exemple": "Pierre obtient une bonne note",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -6842,7 +7569,7 @@
       ]
     },
     "template_syntaxique": "X OBTENIR Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OBÉIR",
@@ -6864,13 +7591,24 @@
           "fondateur1": "DIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui obéit",
+              "exemple": "il obéit à ses parents",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Z OBÉIR À X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OCCASION",
@@ -7012,13 +7750,24 @@
           "fondateur1": "POUVOIR ESPÉRER",
           "fondateur2": "ESPÉRER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est optimiste",
+              "exemple": "un homme optimiste",
+              "remplie_par": "l'homme"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE OPTIMISTE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OUBLIER",
@@ -7040,14 +7789,25 @@
           "fondateur1": "SAVOIR",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui oublie",
+              "exemple": "j'ai oublié son nom",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X OUBLIER Y",
     "nb": "OUBLIER est le transposé d'APPRENDRE dans le carré du bloc SAVOIR — SAVOIR : APPRENDRE = PERF (NEG X SAVOIR Y) PT X SAVOIR Y ; OUBLIER = PERF (X SAVOIR Y) PT NEG X SAVOIR Y.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PARALLÈLE",
@@ -7118,13 +7878,24 @@
           "fondateur1": "TERMINER",
           "fondateur2": "POUVOIR AMÉLIORER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est parfait",
+              "exemple": "un travail parfait",
+              "remplie_par": "le travail"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE PARFAIT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PARTAGER",
@@ -7142,7 +7913,18 @@
           "fondateur1": "AVOIR",
           "fondateur2": "DONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui partage",
+              "exemple": "Pierre partage son gâteau avec Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -7162,7 +7944,7 @@
       ]
     },
     "template_syntaxique": "X PARTAGER Y AVEC Z",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PASSER",
@@ -7252,14 +8034,25 @@
               "texte": "Lien doxal contrapositif : si on ne dit pas, on ne sait pas."
             }
           ],
-          "square_value": 4
+          "square_value": 4,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui passe sous silence",
+              "exemple": "le journaliste a passé sous silence cette affaire",
+              "remplie_par": "le journaliste"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X PASSER SOUS SILENCE Y",
     "nb": "PASSER SOUS SILENCE est le réciproque de COMPRENDRE dans le bloc DIRE — SAVOIR : c'est la doxa contrapositive (NEG A DC NEG B). Face à LIRE DANS LES PENSÉES (converse).",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PATIENT",
@@ -7281,14 +8074,25 @@
           "fondateur1": "ÊTRE LONG",
           "fondateur2": "SUPPORTER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est patient",
+              "exemple": "sois patient",
+              "remplie_par": "toi"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Critère d’extériorisation des mots fondateurs (thèse, « Critères », 1.4) : « ?Il a été patient, pourtant il ne l’a pas supporté. » (B nié) et « ?Ce n’était pas long du tout, pourtant il a été patient. » (A nié) sont contradictoires — A et B sont internes.",
     "template_syntaxique": "X ÊTRE PATIENT",
-    "updated": "2026-10-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PAUVRE",
@@ -7306,14 +8110,25 @@
           "fondateur1": "ÊTRE NÉCESSAIRE",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est pauvre",
+              "exemple": "Pierre est pauvre",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "« Une main pauvre » se comprend comme la personne qui demande quelque chose. C'est le mot MAIN qui signifie une action, or dans PAUVRE l'action est dans le quasi-bloc.",
     "template_syntaxique": "X ÊTRE PAUVRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PAYER",
@@ -7331,7 +8146,18 @@
           "fondateur1": "ÊTRE ARGENT",
           "fondateur2": "DONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui paye",
+              "exemple": "Pierre paye le boulanger",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -7429,7 +8255,7 @@
       ]
     },
     "template_syntaxique": "X PAYER Y À Z",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PENSER",
@@ -7559,14 +8385,25 @@
           "fondateur1": "DIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui persuade",
+              "exemple": "Marie persuade Pierre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "PERSUADER est plus général que CONVAINCRE. CONVAINCRE : DIRE DC PENSER. PERSUADER : DIRE DC FAIRE.",
     "template_syntaxique": "Z PERSUADER X DE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "POMME",
@@ -7797,7 +8634,18 @@
           "fondateur1": "FAIRE",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui prend",
+              "exemple": "Pierre prend la pomme",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -7831,7 +8679,7 @@
     },
     "template_syntaxique": "X PRENDRE Y",
     "nb": "FACILE et PRENDRE partagent le même aspect (X FAIRE DC X AVOIR Y) mais diffèrent par l'application : FACILE porte l'accent sur Y (l'objet est aisé à obtenir), PRENDRE sur X (l'agent s'empare). Cette parenté se voit dans les locutions du type « il suffit de prendre » : il n'y a qu'à faire le geste pour l'avoir.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PREUVE",
@@ -8112,13 +8960,24 @@
           "fondateur1": "MONTRER",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui prouve",
+              "exemple": "Pierre a prouvé qu'il n'était pas ici",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X PROUVER W À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PRUDENT",
@@ -8140,13 +8999,24 @@
           "fondateur1": "ÊTRE DANGEREUX",
           "fondateur2": "ÊTRE ATTENTIF",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est prudent",
+              "exemple": "j'étais prudent",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE PRUDENT",
-    "updated": "2026-11-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PRÉCAIRE",
@@ -8235,13 +9105,24 @@
           "fondateur1": "VISER",
           "fondateur2": "ATTEINDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est précis",
+              "exemple": "un geste précis",
+              "remplie_par": "le geste"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE PRÉCIS",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PRÊTER",
@@ -8548,14 +9429,25 @@
           "fondateur1": "COÛTER",
           "fondateur2": "VOULOIR DÉPENSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est radin",
+              "exemple": "Pierre est radin",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "RADIN se rapporte à la dépense sans spécifier pour qui, ce qui le distingue de GÉNÉREUX (qui concerne le don à autrui). Les deux ne s'excluent pas : « C'était un saint […] Il donnait tout à ses pauvres. Mais, pour pouvoir tout donner, il ne pensait plus qu'à l'argent. Il était radin comme personne » (Duhamel). La structure « radin de Y » résiste car DÉPENSER n'accepte pas de complément d'objet de type Y ; la saturation se fait par une quantité : « radin de trois centimes ».",
     "template_syntaxique": "X ÊTRE RADIN",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RECONNAÎTRE",
@@ -8574,12 +9466,23 @@
               "phrase": "Je l'ai reconnu dans la rue.",
               "ea": "Je l'ai revu, donc je me suis souvenu de lui."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui reconnaît",
+              "exemple": "je l'ai reconnu dans la rue",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-03"
+    "updated": "2026-12-27"
   },
   {
     "headword": "REFUSER",
@@ -8601,13 +9504,24 @@
           "fondateur1": "PROPOSER",
           "fondateur2": "ACCEPTER",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui refuse",
+              "exemple": "il a refusé le poste",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X REFUSER Y",
-    "updated": "2026-06-04",
+    "updated": "2026-12-27",
     "nb": "Refuser lexicalise la face transgressive de Z PROPOSER Y À X DC X ACCEPTER Y. La doxa présupposée est : ce qui est proposé est accepté. Refuser dit le contraire : malgré la proposition, le sujet n'accepte pas. Le présupposé de refuser est qu'il y a eu proposition ou demande — on ne peut refuser que ce qui a été offert."
   },
   {
@@ -8627,7 +9541,18 @@
               "phrase": "Marie a regardé les emplois de ce mot.",
               "ea": "Marie voulait savoir ces emplois, donc elle les a vus."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui regarde",
+              "exemple": "Marie a regardé les emplois de ce mot",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": [
@@ -8646,7 +9571,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "REMBOURSER",
@@ -9088,13 +10013,24 @@
           "fondateur1": "MOURIR",
           "fondateur2": "VIVRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui ressuscite",
+              "exemple": "Pierre a ressuscité",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X RESSUSCITER",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RESTER",
@@ -9209,13 +10145,24 @@
           "fondateur1": "POUVOIR PERDRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui risque",
+              "exemple": "il a risqué sa vie",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "« Il a risqué sa vie, mais il ne pouvait pas la perdre » est contradictoire, donc POUVOIR PERDRE appartient à la signification interne.",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "nb_label": "Pourquoi POUVOIR"
   },
   {
@@ -9311,7 +10258,18 @@
           "fondateur1": "POSER UNE QUESTION",
           "fondateur2": "DIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui répond",
+              "exemple": "Pierre répond à Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -9344,7 +10302,7 @@
       ]
     },
     "template_syntaxique": "X RÉPONDRE À Z",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RÉSILIENCE",
@@ -9423,13 +10381,24 @@
           "fondateur1": "DORMIR",
           "fondateur2": "VOIR",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui rêve",
+              "exemple": "j'ai rêvé de toi",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X RÊVER DE Y",
-    "updated": "2026-06-05",
+    "updated": "2026-12-27",
     "nb": "Rêver lexicalise la face transgressive de X DORMIR DC NEG X VOIR Y. La doxa est : qui dort ne voit pas. Rêver dit le contraire : on dort, pourtant on voit."
   },
   {
@@ -9449,12 +10418,23 @@
               "phrase": "Il s'est arrêté.",
               "ea": "Il a marché, mais maintenant il ne marche plus."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui s'arrête",
+              "exemple": "il s'est arrêté",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "S'EMPÊCHER",
@@ -9521,12 +10501,23 @@
               "phrase": "Marie s'identifie comme femme.",
               "ea": "Marie se sent femme, donc elle se revendique comme femme."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui s'identifie",
+              "exemple": "Marie s'identifie comme femme",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "S'INQUIÉTER",
@@ -9558,7 +10549,18 @@
               "texte": "Carré : PT NEG PENSER = insouciant ; NEG POUVOIR ÊTRE MAL DC NEG PENSER = tranquille ; NEG POUVOIR ÊTRE MAL PT PENSER = « ça ne peut pas mal tourner, pourtant il y pense »."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui s'inquiète",
+              "exemple": "il s'inquiète de son examen",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -9590,7 +10592,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "S'ÉTEINDRE",
@@ -9609,12 +10611,23 @@
               "phrase": "Le feu s'est éteint.",
               "ea": "Il a brûlé, mais maintenant il ne brûle plus."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "ce qui s'éteint",
+              "exemple": "le feu s'est éteint",
+              "remplie_par": "le feu"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SACRIFIER",
@@ -9632,13 +10645,24 @@
           "fondateur1": "AVOIR BESOIN",
           "fondateur2": "DONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui sacrifie",
+              "exemple": "elle a sacrifié son écharpe pour toi",
+              "remplie_par": "elle"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Z SACRIFIER Y POUR X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SATISFAIRE",
@@ -9660,14 +10684,25 @@
           "fondateur1": "VOULOIR",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui satisfait",
+              "exemple": "ce repas m'a satisfait",
+              "remplie_par": "ce repas"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Se distingue d'OBTENIR (X FAIRE Y DC X AVOIR Y) par le premier terme : SATISFAIRE insiste sur le désir comblé (VOULOIR), OBTENIR sur l'action accomplie (FAIRE).",
     "template_syntaxique": "Y SATISFAIRE X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SATISFAIT",
@@ -9689,14 +10724,25 @@
           "fondateur1": "VOULOIR",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est satisfait",
+              "exemple": "Pierre est satisfait",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE SATISFAIT",
     "nb": "Forme adjectivale de SATISFAIRE : caractérise un sujet dont le désir est comblé.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SAVOIR",
@@ -10080,12 +11126,23 @@
               "phrase": "Il s'est rétabli.",
               "ea": "Il était malade, mais maintenant il n'est plus malade."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui se rétablit",
+              "exemple": "il s'est rétabli",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SE SERVIR",
@@ -10127,13 +11184,24 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE MORT",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui se suicide",
+              "exemple": "Marie s'est suicidée",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X SE SUICIDER",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SE TAIRE",
@@ -10152,12 +11220,23 @@
               "phrase": "Il s'est tu.",
               "ea": "Il a parlé, mais maintenant il ne parle plus."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui se tait",
+              "exemple": "il s'est tu",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SE TROMPER",
@@ -10270,13 +11349,24 @@
           "fondateur1": "AVOIR BESOIN",
           "fondateur2": "FAIRE POUR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui sert",
+              "exemple": "le serveur sert les clients",
+              "remplie_par": "le serveur"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X SERVIR Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SOLUTION",
@@ -10340,14 +11430,25 @@
               "texte": "Lien doxal : ce qui est grave suscite l'inquiétude."
             }
           ],
-          "square_value": 3
+          "square_value": 3,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est soucieux",
+              "exemple": "Pierre est soucieux de la situation",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE SOUCIEUX DE Y",
     "nb": "SOUCIEUX est la doxa du bloc ÊTRE GRAVE — S'INQUIÉTER : coin (1) du carré, face à ANXIEUX (3), COOL (2) et INCONSCIENT (4).",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SOUPÇONNER",
@@ -10365,13 +11466,24 @@
           "fondateur1": "SAVOIR",
           "fondateur2": "PENSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui soupçonne",
+              "exemple": "je soupçonne Pierre d'avoir menti",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X SOUPÇONNER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "STABLE",
@@ -10491,13 +11603,24 @@
           "fondateur1": "SUBIR",
           "fondateur2": "MOURIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui succombe",
+              "exemple": "Pierre a succombé à ses blessures",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X SUCCOMBER À Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SURFACE",
@@ -10544,13 +11667,24 @@
           "fondateur1": "DEVOIR SE PASSER",
           "fondateur2": "SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "ce qui survient",
+              "exemple": "il est survenu quelque chose",
+              "remplie_par": "quelque chose"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X SURVENIR",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SYMPTOMATIQUE",
@@ -10577,13 +11711,24 @@
               "texte": "Lien doxal : être malade implique des signes."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est symptomatique",
+              "exemple": "un patient symptomatique",
+              "remplie_par": "le patient"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE SYMPTOMATIQUE",
-    "updated": "2026-11-09"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SÉPARER",
@@ -10634,14 +11779,25 @@
               "texte": "Lien doxal : quand quelque chose est possible et qu'on a les éléments, on sait."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est sûr",
+              "exemple": "Pierre est sûr de l'honnêteté de Paul",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "SÛR et DOUTER partagent le même bloc POSSIBLE — SAVOIR : SÛR en est l'aspect normatif (DC), DOUTER en est l'aspect transgressif (PT).",
     "template_syntaxique": "X ÊTRE SÛR DE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TEMPS",
@@ -10749,14 +11905,25 @@
           "fondateur1": "VOULOIR AVOIR",
           "fondateur2": "ESSAYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui tente",
+              "exemple": "Pierre tente sa chance",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Dans d'autres langues, les mêmes paires : essayer/tenter, try/attempt, пробовать/пытаться.",
     "template_syntaxique": "X TENTER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TERMINER",
@@ -10869,12 +12036,23 @@
               "phrase": "Marie est transgenre.",
               "ea": "On l'a assignée d'un genre, pourtant elle ne s'identifie pas comme tel."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est transgenre",
+              "exemple": "Marie est transgenre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-05-04"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TRAUMATIQUE",
@@ -10938,7 +12116,18 @@
               "texte": "Un candidat écarté : la peine. On peut travailler sans peiner, et peiner sans travailler. Ce qui fait le mot n'est pas ce que l'action coûte mais ce vers quoi elle est tendue — d'où l'ordre des termes, le faire d'abord, l'obtention voulue ensuite."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui travaille",
+              "exemple": "il travaille",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -10970,7 +12159,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TRAÎNER",
@@ -10992,20 +12181,31 @@
           "fondateur1": "DEVOIR SE PASSER",
           "fondateur2": "RESTER",
           "criteres": [],
-          "square_value": 2
+          "square_value": 2,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui traîne",
+              "exemple": "Pierre traîne au café",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X TRAÎNER",
     "nb": "TRAÎNER partage le bloc DEVOIR SE PASSER — RESTER avec ATTENDRE : ATTENDRE est le normatif (quelque chose doit se passer, donc on reste) ; TRAÎNER est le transposé (rien ne doit se passer, pourtant on reste).",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TROUVER",
     "letter": "T",
     "template_syntaxique": "X TROUVER Y",
-    "updated": "2026-11-02",
+    "updated": "2026-12-27",
     "signification": {
       "interne": [
         {
@@ -11019,7 +12219,18 @@
               "phrase": "J'ai trouvé mes clés.",
               "ea": "J'ai cherché mes clés, donc je les ai."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui trouve",
+              "exemple": "j'ai trouvé mes clés",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
@@ -11041,13 +12252,24 @@
           "fondateur1": "FAIRE À",
           "fondateur2": "MOURIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui tue",
+              "exemple": "Marie a tué l'espoir",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X TUER Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "UNIFORME",
@@ -11147,11 +12369,23 @@
               "texte": "Aspect doxal : qui se sert d'une chose en tire quelque chose. C'est ce W obtenu qui fait l'utilité — non le besoin qu'on en a. Un objet dont on se sert sans rien obtenir n'est pas utile, quel que soit le besoin."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est utile",
+              "exemple": "un manteau utile en hiver",
+              "remplie_par": "le manteau"
+            }
+          }
         }
       ],
       "externe": []
-    }
+    },
+    "updated": "2026-12-27"
   },
   {
     "headword": "UTILISER",
@@ -11231,14 +12465,25 @@
           "fondateur1": "OCCUPER",
           "fondateur2": "POUVOIR OCCUPER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est vacant",
+              "exemple": "un appartement vacant",
+              "remplie_par": "l'appartement"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "LIBRE est l'équivalent plus général, du fait que OCCUPER est plus spécifique que FAIRE.",
     "template_syntaxique": "Y ÊTRE VACANT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VALORISER",
@@ -11384,13 +12629,24 @@
               "texte": "Lien doxal : ce qui est vieux n'est pas valorisé."
             }
           ],
-          "square_value": 3
+          "square_value": 3,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est vieillot",
+              "exemple": "un style vieillot",
+              "remplie_par": "le style"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE VIEILLOT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VIEUX",
@@ -11420,7 +12676,7 @@
     "headword": "VIGILANT",
     "letter": "V",
     "template_syntaxique": "X ÊTRE VIGILANT",
-    "updated": "2026-11-07",
+    "updated": "2026-12-27",
     "signification": {
       "interne": [
         {
@@ -11434,7 +12690,18 @@
               "phrase": "Rien ne se passait depuis des heures, pourtant il restait vigilant.",
               "ea": "Rien n’arrivait encore, pourtant il restait attentif."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est vigilant",
+              "exemple": "il restait vigilant",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
@@ -11480,7 +12747,18 @@
           "fondateur1": "ÊTRE",
           "fondateur2": "ÊTRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui vit",
+              "exemple": "il vit à Paris",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -11501,7 +12779,7 @@
     },
     "nb": "VIVRE implique une continuité de l'être : ce qui a été continue d'être.",
     "template_syntaxique": "X VIVRE",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VOIR",
@@ -11556,14 +12834,25 @@
           "fondateur1": "PAYER",
           "fondateur2": "PRENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui vole",
+              "exemple": "il a volé les pommes",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
     "template_syntaxique": "X VOLER Y À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VOLONTAIRE",
@@ -11585,13 +12874,24 @@
           "fondateur1": "DEVOIR FAIRE",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est volontaire",
+              "exemple": "Pierre est volontaire pour cette mission",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE VOLONTAIRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VOULOIR",
@@ -11749,13 +13049,24 @@
           "fondateur1": "FAIRE",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui échoue",
+              "exemple": "j'ai échoué à l'examen",
+              "remplie_par": "je"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÉCHOUER À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉCONOME",
@@ -11778,14 +13089,25 @@
               "texte": "Lien doxal : quand on n'a pas besoin de quelque chose, on ne dépense pas pour l'avoir."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est économe",
+              "exemple": "Pierre est économe",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "ÉCONOME sert souvent de réfutation à l'accusation de RADIN : « Je ne suis pas radin, je suis économe. »",
     "template_syntaxique": "X ÊTRE ÉCONOME",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉCONOMISER",
@@ -11887,13 +13209,24 @@
           "fondateur1": "SE RÉPÉTER",
           "fondateur2": "DÉRANGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui énerve",
+              "exemple": "le bruit de l'horloge m'énerve",
+              "remplie_par": "le bruit de l'horloge"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÉNERVER X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉTONNER",
@@ -11911,13 +13244,24 @@
           "fondateur1": "APPRENDRE",
           "fondateur2": "ATTENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui étonne",
+              "exemple": "son comportement m'étonne",
+              "remplie_par": "son comportement"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÉTONNER X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉTRANGE",
@@ -11939,14 +13283,25 @@
           "fondateur1": "VOIR",
           "fondateur2": "COMPRENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est étrange",
+              "exemple": "un bruit étrange",
+              "remplie_par": "le bruit"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Critère d’extériorisation des mots fondateurs (thèse, « Critères », 1.4) : « ?C’était étrange, pourtant je comprenais très bien. » (B nié) et « ?Je ne l’avais pas vu, pourtant il était étrange. » (A nié) sont contradictoires — A et B sont internes. Voir le chapitre 3.4 de la thèse.",
     "template_syntaxique": "Y ÊTRE ÉTRANGE",
-    "updated": "2026-10-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉVITER",
