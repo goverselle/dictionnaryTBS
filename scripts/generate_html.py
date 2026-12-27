@@ -864,8 +864,6 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                          f'data-entry="{parent}">{nom_parent}</span></div>\n')
                 if pa:
                     html += render_aspect_formula(pa[0], parent) + '\n'
-                    html += (f'<div class="heritage-note">hérité de {nom_parent} — seul X est commun ; '
-                             f'le Y hérité n’est pas celui de l’aspect propre.</div>\n')
                 else:
                     html += f'<div class="heritage-note">{parent} n’a pas d’aspect : à compléter.</div>\n'
                 html += '</div></div>\n'
