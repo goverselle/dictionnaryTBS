@@ -1,7 +1,7 @@
 # Cellules à valider (aspects sans astérisque)
 Rien de ce fichier n’est enregistré. Proposition tirée du template : la lettre en tête du template, la catégorie d’après « ÊTRE UN … » (nom), « ÊTRE … » (adjectif), sinon verbe.
 
-203 aspects : 131 sans doute apparent, 72 douteux.
+176 aspects restent à valider.
 
 ## 1. Sans doute apparent
 
@@ -152,63 +152,36 @@ Rien de ce fichier n’est enregistré. Proposition tirée du template : la lett
 | EFFET | Y AVOIR UN EFFET | X FAIRE Y DC W SE PASSER | nom ? | template « AVOIR UN … » : nom, cellule peut-être Y et non Y |
 | MAIN | X AVOIR UNE MAIN | X AVOIR Y DC X POUVOIR FAIRE | nom ? | template « AVOIR UN … » : nom, cellule peut-être Y et non X |
 | MONOLOGUE | X FAIRE UN MONOLOGUE | X PARLER À Z DC NEG Z RÉPONDRE À X | nom ? | template « AVOIR UN … » : nom, cellule peut-être Y et non X |
-| ANONYME | — | X ÉCRIRE Y PT NEG X SIGNER Y | ? ? | template vide, aspect 1/2 |
-| ANONYME | — | Y ÊTRE NOMBREUX DC X NEG DISTINGUER Y | ? ? | template vide, aspect 2/2 |
-| ASTRE | — | Y BRILLER PT NEG X POUVOIR ATTEINDRE Y | ? ? | template vide |
 | ATTENTIF | X ÊTRE ATTENTIF À Y | NEG X VOULOIR MANQUER Y DC X ÉCOUTER Y | adjectif X | aspect 1/2 |
 | ATTENTIF | X ÊTRE ATTENTIF À Y | NEG X VOULOIR MANQUER Y DC X REGARDER Y | adjectif X | aspect 2/2 |
-| AVANCER | — | X FAIRE Y DC X S'APPROCHER DE W | ? ? | template vide |
 | BANAL | — | NEG DÉTAILS DIFFÉRENTS PT NEG HARMONIE | ? ? | template vide |
 | BOUCLE | — | X AVANCER PT X REVENIR | ? ? | template vide |
-| CIRCONSTANCE | — | Y SE PASSER DC Y COMPTER | ? ? | template vide |
-| COURANT | — | Y COULER DC Y NEG SE CORROMPRE | ? ? | template vide |
-| CUIRE | — | X CHAUFFER Y DC X POUVOIR MANGER Y | ? ? | template vide |
 | DEVENIR | X DEVENIR Y | PERF(NEG ÊTRE) PT ÊTRE | verbe X | X absent de l’aspect |
-| DÉBITEUR | — | X RECEVOIR Y DC X DEVOIR RENDRE Y | ? ? | template vide |
 | EXQUIS | — | DES DÉTAILS DIFFÉRENTS PT HARMONIE | ? ? | template vide |
-| GUERRE | — | Y ÊTRE PRÉCIEUX PT X DÉTRUIRE Y | ? ? | template vide |
 | IDENTIFIER | X IDENTIFIER Y | X REGARDER Y DC X CLASSER Y | verbe X | aspect 1/4 |
 | IDENTIFIER | X IDENTIFIER Y | Y SE DISTINGUER DE W PT X UNIR Y ET W | verbe X | aspect 2/4 |
 | IDENTIFIER | X IDENTIFIER Y | X SE RECONNAÎTRE DC X ÊTRE Y | verbe X | aspect 3/4 |
 | IDENTIFIER | X IDENTIFIER Y | Z AVOIR IDENTITÉ DC X TROUVER Z | verbe X | aspect 4/4 |
-| IMMUABLE | — | X FAIRE À Y PT Y ÊTRE MÊME | ? ? | template vide |
-| IMPÉRATIF | — | X DIRE Y À Z DC Z DEVOIR FAIRE Y | ? ? | template vide |
 | INTERDIRE | Z INTERDIRE Y À X | VOULOIR PT NEG AVOIR LE DROIT | verbe Z | Z absent de l’aspect |
-| INTERMINABLE | — | Y ÊTRE LENT DC X NEG SUPPORTER Y | ? ? | template vide |
 | INÉGAL | — | X PARTAGER Y AVEC Z PT NEG X ÊTRE MÊME QUE Z | ? ? | template vide |
 | LENT | — | W PASSER PT NEG X AVANCER VERS Y | ? ? | template vide |
-| MARCHER | — | X FAIRE DES PAS DC X AVANCER | ? ? | template vide |
 | MENACER | X MENACER Z | X DIRE DC X ALLER FAIRE MAL À Z | verbe X | aspect 1/2 |
 | MENACER | X MENACER Z | Y ÊTRE MAL DC Y POUVOIR ARRIVER | verbe X | X absent de l’aspect, aspect 2/2 |
-| MER | — | X PARCOURIR Y PT NEG X FINIR Y | ? ? | template vide |
-| MORT | — | PERF (X VIVRE) PT NEG X VIVRE | ? ? | template vide |
-| MOURIR | — | PERF (X VIVRE) PT NEG X VIVRE | ? ? | template vide |
-| OCCASION | — | Y ÊTRE CIRCONSTANCE DC X POUVOIR FAIRE | ? ? | template vide |
-| OPINION | — | NEG X SAVOIR Y PT Y SEMBLER À X W | ? ? | template vide |
-| OPPORTUNITÉ | — | Y ÊTRE OCCASION DC X PROFITER DE Y | ? ? | template vide |
 | PARALLÈLE | — | X SUIVRE Z PT X NEG REJOINDRE Z | ? ? | template vide |
 | PARANOÏAQUE | X ÊTRE PARANOÏAQUE | NEG DANGER PT AVOIR PEUR | adjectif X | X absent de l’aspect |
 | PERMETTRE | Z PERMETTRE Y À X | VOULOIR DC AVOIR LE DROIT | verbe Z | Z absent de l’aspect |
 | PROBLÈME | — | X FAIRE Y PT NEG X POUVOIR CONTINUER Y | ? ? | template vide |
-| PROFITER | — | Y ÊTRE BON DC X AVOIR Y | ? ? | template vide |
-| PRÉCAIRE | — | Y TENIR PT Y POUVOIR TOMBER | ? ? | template vide |
 | PSYCHOSOMATIQUE | Y ÊTRE PSYCHOSOMATIQUE | NEG X ÊTRE MALADE PT X SE VOIR | adjectif Y | Y absent de l’aspect |
 | RESPONSABLE | X ÊTRE RESPONSABLE DE Y | X DEVOIR FAIRE Y DC X FAIRE Y | adjectif X | aspect 1/2 |
 | RESPONSABLE | X ÊTRE RESPONSABLE DE Y | Y ÊTRE FAUTE DC X DEVOIR RÉPONDRE DE Y | adjectif X | aspect 2/2 |
-| RÉCALCITRANT | — | X POUSSER Y PT Y NEG CÉDER | ? ? | template vide |
 | SE TROMPER | — | X CROIRE *Y* PT NEG *Y* ÊTRE VRAI | ? ? | template vide |
-| SEMBLER | — | X REGARDER Y DC Y POUVOIR ÊTRE W | ? ? | template vide |
 | SOLUTION | — | Y ÊTRE PROBLÈME DC X POUVOIR RÉSOUDRE Y | ? ? | template vide |
-| STABLE | — | Y TENIR DC Y NEG POUVOIR TOMBER | ? ? | template vide |
-| STAGNANT | — | Y NEG COULER DC Y SE CORROMPRE | ? ? | template vide |
 | TEMPS | X AVOIR DU TEMPS | X AVOIR Y DC X POUVOIR FAIRE W | verbe X | aspect 1/6 |
 | TEMPS | X AVOIR DU TEMPS | X PASSER DC X DONNER À Z | verbe X | aspect 2/6 |
 | TEMPS | X AVOIR DU TEMPS | X PASSER DC X PRENDRE À Z | verbe X | aspect 3/6 |
 | TEMPS | X AVOIR DU TEMPS | X PASSER DC NEG X REVENIR | verbe X | aspect 4/6 |
 | TEMPS | X AVOIR DU TEMPS | X PASSER DC Y CHANGER | verbe X | aspect 5/6 |
 | TEMPS | X AVOIR DU TEMPS | X AVOIR Y DC Y DEVOIR FAIRE | verbe X | aspect 6/6 |
-| UNIR | — | X FAIRE DC Y ET W ÊTRE ENSEMBLE | ? ? | template vide |
-| VENT | — | Y SOUFFLER PT NEG X SAISIR Y | ? ? | template vide |
 | VERGLAS | IL Y A DU VERGLAS | GLISSER DC Y POUVOIR FAIRE MAL | ? ? | template non lu |
 | VULGAIRE | — | DÉTAILS DIFFÉRENTS DC NEG HARMONIE | ? ? | template vide |
 | ÉGAL | — | X PARTAGER Y AVEC Z DC X ÊTRE MÊME QUE Z | ? ? | template vide |

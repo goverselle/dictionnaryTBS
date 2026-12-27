@@ -249,7 +249,18 @@
           "fondateur1": "ÉCRIRE",
           "fondateur2": "SIGNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est anonyme : ce qu’on a écrit sans le signer",
+              "exemple": "une lettre anonyme",
+              "remplie_par": "la lettre"
+            }
+          }
         },
         {
           "aspect": "Y ÊTRE NOMBREUX DC X NEG DISTINGUER Y",
@@ -266,12 +277,23 @@
           "fondateur1": "ÊTRE NOMBREUX",
           "fondateur2": "DISTINGUER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est anonyme : ce qu’on ne distingue pas",
+              "exemple": "une foule anonyme",
+              "remplie_par": "la foule"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-06"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ANXIEUX",
@@ -601,12 +623,21 @@
           "fondateur1": "BRILLER",
           "fondateur2": "ATTEINDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « astre »"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ASYMPTOMATIQUE",
@@ -784,12 +815,21 @@
           "fondateur1": "FAIRE",
           "fondateur2": "S'APPROCHER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui avance"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-13"
+    "updated": "2026-12-27"
   },
   {
     "headword": "AVARE",
@@ -1855,12 +1895,21 @@
           "fondateur1": "SE PASSER",
           "fondateur2": "COMPTER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « circonstance »"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CISGENRE",
@@ -2231,12 +2280,23 @@
           "fondateur1": "COULER",
           "fondateur2": "SE CORROMPRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est courant",
+              "exemple": "de l'eau courante",
+              "remplie_par": "l'eau"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "COÛTER",
@@ -2326,12 +2386,21 @@
           "fondateur1": "CHAUFFER",
           "fondateur2": "POUVOIR MANGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui cuit"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-15"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DANGER",
@@ -3165,12 +3234,23 @@
               "texte": "Négation : « il n'est pas mon débiteur » = il a reçu pourtant il ne me doit rien (RECEVOIR PT NEG DEVOIR RENDRE). C'est la structure du don — ce qui confirme que le bloc opposé au débiteur n'est pas l'oubli de la dette mais la gratuité."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est débiteur",
+              "exemple": "vous êtes débiteur à cette personne",
+              "remplie_par": "vous"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-06"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DÉCIDER",
@@ -4688,12 +4768,23 @@
               "texte": "Deux candidats écartés. Par l'affrontement de deux camps : un duel oppose deux camps sans être une guerre, et l'on parle de guerre là où un seul camp frappe. Par la violence : une rixe est violente sans être une guerre. Ce qui manque dans les deux cas est le prix de ce qui se perd."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "exemple": "c'est la guerre",
+              "remplie_par": "toute la situation"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-09-16"
+    "updated": "2026-12-27"
   },
   {
     "headword": "GÂTEAU",
@@ -4968,12 +5059,21 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE MÊME",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est immuable"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-09"
+    "updated": "2026-12-27"
   },
   {
     "headword": "IMMÉDIAT",
@@ -5140,14 +5240,25 @@
           "fondateur1": "DIRE",
           "fondateur2": "DEVOIR FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « impératif »",
+              "exemple": "« Fermez la porte » est un impératif",
+              "remplie_par": "« Fermez la porte »"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "",
     "nb": "Cas spécial : signification d'une forme grammaticale.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INCONSCIENT",
@@ -5337,12 +5448,21 @@
           "fondateur1": "ÊTRE LENT",
           "fondateur2": "SUPPORTER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est interminable"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-10"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INUTILE",
@@ -5826,7 +5946,16 @@
           "fondateur1": "FAIRE",
           "fondateur2": "AVANCER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui marche"
+            }
+          }
         }
       ],
       "externe": [
@@ -5845,7 +5974,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MASOCHISTE",
@@ -5957,12 +6086,23 @@
           "fondateur1": "PARCOURIR",
           "fondateur2": "FINIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « mer »",
+              "exemple": "la mer s’étend devant nous",
+              "remplie_par": "la mer"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MESQUIN",
@@ -6139,7 +6279,18 @@
               "phrase": "Il est mort.",
               "ea": "Il a vécu, pourtant il ne vit plus."
             }
-          ]
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est mort",
+              "exemple": "il est mort",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -6158,7 +6309,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MORT NATURELLE",
@@ -6262,7 +6413,18 @@
               "phrase": "Il est mort.",
               "ea": "Il a vécu, pourtant il ne vit plus."
             }
-          ]
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui meurt",
+              "exemple": "il est mort",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": [
@@ -6333,7 +6495,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MÉGENRER",
@@ -6700,12 +6862,21 @@
           "fondateur1": "CIRCONSTANCE",
           "fondateur2": "POUVOIR FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « occasion »"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OCCUPER",
@@ -6748,12 +6919,23 @@
           "fondateur1": "SAVOIR",
           "fondateur2": "SEMBLER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "W"
+          ],
+          "cellules_exemples": {
+            "W": {
+              "designe": "ce que nomme « opinion » : ce qui me semble",
+              "exemple": "mon opinion est qu'il a tort",
+              "remplie_par": "qu'il a tort"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-11-02"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OPPORTUNITÉ",
@@ -6772,12 +6954,23 @@
           "fondateur1": "OCCASION",
           "fondateur2": "PROFITER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « opportunité »",
+              "exemple": "ce travail est une opportunité pour toi",
+              "remplie_par": "ce travail"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-17"
+    "updated": "2026-12-27"
   },
   {
     "headword": "OPTIMISTE",
@@ -7832,12 +8025,21 @@
           "fondateur1": "ÊTRE BON",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui profite"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-20"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PROFONDEUR",
@@ -7941,12 +8143,23 @@
           "fondateur1": "TENIR",
           "fondateur2": "TOMBER",
           "criteres": [],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est précaire",
+              "exemple": "une situation précaire",
+              "remplie_par": "la situation"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-06"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PRÉCIEUX",
@@ -9037,12 +9250,23 @@
               "texte": "Négation : « il n'est pas récalcitrant » → il cède dès qu'on le pousse (POUSSER DC CÉDER)."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est récalcitrant : ce qui ne cède pas",
+              "exemple": "un témoin récalcitrant",
+              "remplie_par": "le témoin"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-06",
+    "updated": "2026-12-27",
     "nb": "Exemple de cancéreux récalcitrant qui fume malgré l'interdit. Le couple demander / obéir (registre d'autorité) est un effet caractérisant marginal ; l'ancrage primitif probant est pousser / céder. La donnée tranche en faveur du physique/processuel."
   },
   {
@@ -9986,12 +10210,23 @@
           "fondateur1": "REGARDER",
           "fondateur2": "POUVOIR ÊTRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce dont on dit que ça semble être W",
+              "exemple": "il semble fatigué",
+              "remplie_par": "il"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-21"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SERVIR",
@@ -10129,12 +10364,23 @@
           "fondateur1": "TENIR",
           "fondateur2": "TOMBER",
           "criteres": [],
-          "square_value": 3
+          "square_value": 3,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est stable",
+              "exemple": "une situation stable",
+              "remplie_par": "la situation"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-06"
+    "updated": "2026-12-27"
   },
   {
     "headword": "STAGNANT",
@@ -10161,12 +10407,23 @@
           "fondateur1": "COULER",
           "fondateur2": "SE CORROMPRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est stagnant",
+              "exemple": "une eau stagnante",
+              "remplie_par": "l'eau"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "SUBIR",
@@ -10800,7 +11057,16 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE ENSEMBLE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui unit"
+            }
+          }
         }
       ],
       "externe": [
@@ -10819,7 +11085,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "UTILE",
@@ -11021,12 +11287,23 @@
           "fondateur1": "SOUFFLER",
           "fondateur2": "SAISIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « vent »",
+              "exemple": "le vent souffle",
+              "remplie_par": "le vent"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VERGLAS",
