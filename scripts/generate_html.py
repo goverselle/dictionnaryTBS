@@ -23,11 +23,16 @@ MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin',
            'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
 
 def format_date_fr(date_str):
-    """Convertit '2026-05-03' en '3 mai 2026' et ajoute l'heure courante."""
+    """Convertit '2026-05-03' en '3 mai 2026' (avec l'heure courante), ou
+    '2026-05-03T20:13' en '3 mai 2026 à 20h13'. L'heure, quand elle est notée,
+    départage les mots modifiés le même jour (« dernières modifications »)."""
     if not date_str:
         return ""
     try:
         from datetime import datetime
+        if "T" in date_str:
+            d = datetime.strptime(date_str, "%Y-%m-%dT%H:%M")
+            return f"{d.day} {MOIS_FR[d.month-1]} {d.year} à {d.hour}h{d.minute:02d}"
         d = datetime.strptime(date_str, "%Y-%m-%d")
         now = datetime.now()
         return f"{d.day} {MOIS_FR[d.month-1]} {d.year} à {now.hour}h{now.minute:02d}"
