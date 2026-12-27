@@ -6333,7 +6333,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "PERF (ON PARLER DE *Y*) DC X PARLER DE *Y*",
+          "aspect": "PERF (X PARLER DE *Y*) DC X PARLER DE *Y*",
           "fondateur1": "PARLER",
           "fondateur2": "PARLER",
           "criteres": [],
@@ -12315,7 +12315,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "NEG PERF (ON PARLER DE *Y*) PT X PARLER DE *Y*",
+          "aspect": "NEG PERF (X PARLER DE *Y*) PT X PARLER DE *Y*",
           "fondateur1": "PARLER",
           "fondateur2": "PARLER",
           "criteres": [],
