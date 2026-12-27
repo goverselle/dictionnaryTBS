@@ -527,7 +527,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « argent »"
+              "designe": "ce que nomme « argent »",
+              "exemple": "ce billet est de l’argent",
+              "remplie_par": "ce billet"
             }
           }
         }
@@ -630,7 +632,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « astre »"
+              "designe": "ce que nomme « astre »",
+              "exemple": "le soleil est un astre",
+              "remplie_par": "le soleil"
             }
           }
         }
@@ -822,7 +826,9 @@
           ],
           "cellules_exemples": {
             "X": {
-              "designe": "celui qui avance"
+              "designe": "celui qui avance",
+              "exemple": "Pierre avance",
+              "remplie_par": "Pierre"
             }
           }
         }
@@ -1596,7 +1602,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « bouton »"
+              "designe": "ce que nomme « bouton »",
+              "exemple": "ce carré rouge est un bouton",
+              "remplie_par": "le carré rouge"
             }
           }
         }
@@ -1902,7 +1910,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « circonstance »"
+              "designe": "ce que nomme « circonstance »",
+              "exemple": "la pluie est une circonstance",
+              "remplie_par": "la pluie"
             }
           }
         }
@@ -2393,7 +2403,9 @@
           ],
           "cellules_exemples": {
             "X": {
-              "designe": "celui qui cuit"
+              "designe": "celui qui cuit",
+              "exemple": "Pierre cuit la viande",
+              "remplie_par": "Pierre"
             }
           }
         }
@@ -3656,7 +3668,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « erreur »"
+              "designe": "ce que nomme « erreur »",
+              "exemple": "ce calcul est une erreur",
+              "remplie_par": "ce calcul"
             }
           }
         }
@@ -5066,7 +5080,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce qui est immuable"
+              "designe": "ce qui est immuable",
+              "exemple": "des principes immuables",
+              "remplie_par": "les principes"
             }
           }
         }
@@ -5215,7 +5231,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce qui est impossible"
+              "designe": "ce qui est impossible",
+              "exemple": "un voyage impossible",
+              "remplie_par": "le voyage"
             }
           }
         }
@@ -5455,7 +5473,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce qui est interminable"
+              "designe": "ce qui est interminable",
+              "exemple": "un discours interminable",
+              "remplie_par": "le discours"
             }
           }
         }
@@ -5953,7 +5973,9 @@
           ],
           "cellules_exemples": {
             "X": {
-              "designe": "celui qui marche"
+              "designe": "celui qui marche",
+              "exemple": "Pierre marche",
+              "remplie_par": "Pierre"
             }
           }
         }
@@ -6869,7 +6891,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « occasion »"
+              "designe": "ce que nomme « occasion »",
+              "exemple": "ce voyage est une occasion",
+              "remplie_par": "ce voyage"
             }
           }
         }
@@ -8032,7 +8056,9 @@
           ],
           "cellules_exemples": {
             "X": {
-              "designe": "celui qui profite"
+              "designe": "celui qui profite",
+              "exemple": "Pierre profite du soleil",
+              "remplie_par": "Pierre"
             }
           }
         }
@@ -10801,7 +10827,9 @@
           ],
           "cellules_exemples": {
             "Y": {
-              "designe": "ce que nomme « test »"
+              "designe": "ce que nomme « test »",
+              "exemple": "cet examen est un test",
+              "remplie_par": "cet examen"
             }
           }
         }
@@ -11064,7 +11092,9 @@
           ],
           "cellules_exemples": {
             "X": {
-              "designe": "celui qui unit"
+              "designe": "celui qui unit",
+              "exemple": "le mariage unit Pierre et Marie",
+              "remplie_par": "le mariage"
             }
           }
         }
