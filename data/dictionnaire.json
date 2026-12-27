@@ -12322,7 +12322,7 @@
           "square_value": null,
           "exemples": [
             {
-              "phrase": "Un chien aboyait.",
+              "phrase": "C'est un chien.",
               "ea": "On n'a pas parlé d'un chien, pourtant je parle d'un chien."
             }
           ],
@@ -12333,7 +12333,7 @@
           "cellules_exemples": {
             "Y": {
               "designe": "ce dont on parle",
-              "exemple": "Un chien aboyait",
+              "exemple": "c'est un chien",
               "remplie_par": "un chien",
               "explication": "« Un » vise Y, ce dont on parle. Il remplit une cellule, comme un nom, mais sans contenu propre : il la remplit avec ce dont on n'a pas encore parlé."
             }
