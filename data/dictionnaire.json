@@ -5420,6 +5420,43 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "HOMME",
+    "letter": "H",
+    "template_syntaxique": "",
+    "est_un": "ÊTRE (NOM)",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "Y ÊTRE DUR PT *X* DEVOIR SUPPORTER Y",
+          "fondateur1": "ÊTRE DUR",
+          "fondateur2": "DEVOIR SUPPORTER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un homme.",
+              "ea": "La vie est dure, pourtant l'homme doit supporter la vie."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "l'homme lui-même",
+              "exemple": "un homme",
+              "remplie_par": "l'homme",
+              "explication": "X est l'homme lui-même : celui qui doit supporter ce qui est dur."
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-27T20:40"
+  },
+  {
     "headword": "HORIZON",
     "letter": "H",
     "signification": {

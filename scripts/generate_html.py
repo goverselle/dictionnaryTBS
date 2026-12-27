@@ -121,6 +121,7 @@ def render_cells(text, item, hw):
     return re.sub(r'\b(DC|PT|NEG|[XYZW])\b', _repl, text)
 
 
+_ENTRIES_BY_HW = {}  # headword → entrée (héritage « est un »)
 _SAME_ASPECT = {}   # aspect normalisé → [(headword, cellules)]
 
 
@@ -851,6 +852,24 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                         html += '</details>\n'
                     html += '</div>\n'
 
+            # Héritage (« est un ») : l'aspect est lu dans l'entrée parente, jamais recopié
+            parent = entry.get("est_un")
+            if parent:
+                pe = _ENTRIES_BY_HW.get(parent)
+                pa = (pe or {}).get("signification", {}).get("interne", [])
+                nom_parent = parent.replace(" (NOM)", "").lower()
+                html += '<div class="section-title">Aspect hérité</div>\n'
+                html += '<div class="aspect-group"><div class="aspect">\n'
+                html += (f'<div class="fondateurs">Est un : <span class="tree-label tree-label--entry" '
+                         f'data-entry="{parent}">{nom_parent}</span></div>\n')
+                if pa:
+                    html += render_aspect_formula(pa[0], parent) + '\n'
+                    html += (f'<div class="heritage-note">hérité de {nom_parent} — seul X est commun ; '
+                             f'le Y hérité n’est pas celui de l’aspect propre.</div>\n')
+                else:
+                    html += f'<div class="heritage-note">{parent} n’a pas d’aspect : à compléter.</div>\n'
+                html += '</div></div>\n'
+
             # Signification externe
             if entry["signification"]["externe"]:
                 html += '<div class="section-title">Signification externe (quasi-blocs)</div>\n'
@@ -967,6 +986,8 @@ def generate_html(entries, types_criteres, template):
     decomp_map = _build_decomp_map(entries)
     _HEADWORDS.clear()
     _HEADWORDS.update(e["headword"] for e in entries)
+    _ENTRIES_BY_HW.clear()
+    _ENTRIES_BY_HW.update({e["headword"]: e for e in entries})
     op_map = _build_operator_map(entries)
     aspect_index = _build_aspect_index(entries)
     fondateur_index = _build_fondateur_index(sorted_entries)
