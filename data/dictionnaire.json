@@ -5412,6 +5412,42 @@
     "updated": "2026-04-23"
   },
   {
+    "headword": "HUMAIN",
+    "letter": "H",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "Z SOUFFRIR DC X VOULOIR AIDER Z",
+          "fondateur1": "SOUFFRIR",
+          "fondateur2": "VOULOIR AIDER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un patron très humain.",
+              "ea": "Quelqu'un souffre, donc il veut l'aider."
+            }
+          ],
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est humain",
+              "exemple": "un patron très humain",
+              "remplie_par": "le patron"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "nb": "Sens 2 : qui a du cœur (un patron très humain).",
+    "updated": "2026-12-27"
+  },
+  {
     "headword": "IDENTIFIER",
     "letter": "I",
     "template_syntaxique": "X IDENTIFIER Y",
