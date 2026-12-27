@@ -6327,6 +6327,43 @@
     "nb": "Différence avec blasé : si Pierre est lassé d'un plat, il peut encore aimer le souvenir du plat ou sa saveur en soi, mais il n'en veut plus maintenant. La lassitude porte sur le vouloir actuel, pas sur l'évaluation affective. Si Pierre est blasé d'un plat, il ne sent plus rien — pas d'envie, mais pas de dégoût non plus, pas de souvenir ému. Atonie affective totale."
   },
   {
+    "headword": "LE",
+    "letter": "L",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "PERF (ON PARLER DE *Y*) DC X PARLER DE *Y*",
+          "fondateur1": "PARLER",
+          "fondateur2": "PARLER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Le chien aboyait.",
+              "ea": "On a parlé du chien, donc je parle du chien."
+            }
+          ],
+          "categorie": "article",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce dont on parle",
+              "exemple": "Le chien aboyait",
+              "remplie_par": "le chien",
+              "explication": "« Le » vise Y, ce dont on parle. Il remplit une cellule, comme un nom, mais sans contenu propre : il la remplit avec ce dont on a déjà parlé."
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "nb": "Formes : la, l', les.",
+    "updated": "2026-12-27"
+  },
+  {
     "headword": "LENT",
     "letter": "L",
     "template_syntaxique": "",
@@ -12269,6 +12306,43 @@
       "externe": []
     },
     "template_syntaxique": "X TUER Z",
+    "updated": "2026-12-27"
+  },
+  {
+    "headword": "UN",
+    "letter": "U",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "NEG PERF (ON PARLER DE *Y*) PT X PARLER DE *Y*",
+          "fondateur1": "PARLER",
+          "fondateur2": "PARLER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un chien aboyait.",
+              "ea": "On n'a pas parlé d'un chien, pourtant je parle d'un chien."
+            }
+          ],
+          "categorie": "article",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce dont on parle",
+              "exemple": "Un chien aboyait",
+              "remplie_par": "un chien",
+              "explication": "« Un » vise Y, ce dont on parle. Il remplit une cellule, comme un nom, mais sans contenu propre : il la remplit avec ce dont on n'a pas encore parlé."
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "nb": "Formes : une, des.",
     "updated": "2026-12-27"
   },
   {

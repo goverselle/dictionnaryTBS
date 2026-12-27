@@ -922,7 +922,10 @@
         }
         function showTip(el) {
             var L = el.dataset.cell === 'BLOC' ? 'BLOC' : el.dataset.cell;
-            tip.textContent = L + ' : ' + el.dataset.designe + ' · cliquer pour en savoir plus';
+            tip.textContent = el.dataset.expl
+                ? el.dataset.expl + ' · cliquer pour en savoir plus'
+                : L + ' : ' + el.dataset.designe + ' · cliquer pour en savoir plus';
+            tip.classList.toggle('cell-tip--long', !!el.dataset.expl);
             tip.hidden = false;
             var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
             var top = r.bottom + 6;
@@ -946,7 +949,8 @@
             var ex2 = (c.dataset.ex && c.dataset.val)
                 ? '<p class="cell-modal-ex">' + esc(cap(c.dataset.ex)) + ' : ' + L + ' = ' + esc(c.dataset.val) + '.</p>'
                 : '<p class="cell-modal-ex cell-modal-manque">Exemple à fournir.</p>';
-            return '<div class="cell-modal-sec"><p>' + tagOf(c) + ' est ' + esc(c.dataset.designe) + '.</p>' + ex2 + '</div>';
+            var head = c.dataset.expl ? esc(c.dataset.expl) : tagOf(c) + ' est ' + esc(c.dataset.designe) + '.';
+            return '<div class="cell-modal-sec"><p>' + head + '</p>' + ex2 + '</div>';
         }
         // b) plusieurs cellules : « X : un enfant curieux, celui qui veut savoir. »
         function sectionMulti(c) {

@@ -83,6 +83,7 @@ def _cell_attrs(cat, hw, letter, info):
         "data-designe": _cell_designe(cat, hw, letter, info),
         "data-ex": info.get("exemple", ""),
         "data-val": info.get("remplie_par", ""),
+        "data-expl": info.get("explication", ""),
     }
     return " ".join(f'{k}="{html_escape(v, quote=True)}"' for k, v in vals.items())
 
@@ -97,7 +98,8 @@ def render_cells(text, item, hw):
     text = text.replace("*", "")
     if not cells:
         return colorize_formula(text)
-    kind = "cell--nom" if cat == "nom" else "cell--libre"
+    # nom et article remplissent la cellule ; adjectif et verbe la laissent libre
+    kind = "cell--nom" if cat in ("nom", "article") else "cell--libre"
     infos = item.get("cellules_exemples") or {}
 
     def _repl(m):
@@ -282,7 +284,7 @@ def generate_sidebar(by_letter):
     return html
 
 
-CATEGORIES = [("adjectif", "Adjectifs"), ("nom", "Noms"), ("verbe", "Verbes")]
+CATEGORIES = [("adjectif", "Adjectifs"), ("nom", "Noms"), ("verbe", "Verbes"), ("article", "Articles")]
 
 
 def _entry_cat_cells(entry):
@@ -498,7 +500,7 @@ def _build_aspect_index(entries):
     for e in entries:
         for item in e.get("signification", {}).get("interne", []):
             asp = item.get("aspect", "")
-            key = _normalize_aspect_for_match(asp)
+            key = _normalize_aspect_for_match(_simplify_negation(asp.replace("*", "")))
             if key:
                 idx.setdefault(key, []).append(e["headword"])
     return idx
@@ -632,7 +634,7 @@ def _render_carre(entry, aspect_item, aspect_index):
 
     # Recherche des autres mots qui matchent chaque coin
     def _match_words(corner_text):
-        key = _normalize_aspect_for_match(corner_text)
+        key = _normalize_aspect_for_match(_simplify_negation(corner_text))
         matches = aspect_index.get(key, [])
         return [w for w in matches if w != entry_hw]
 
