@@ -30,6 +30,10 @@
                 <button class="filter-btn" data-filter="paradoxal">Paradoxal</button>
             </div>
 
+            <div class="sb-catfilters">
+                {{CAT_FILTERS}}
+            </div>
+
             <div class="sb-search">
                 <input type="text" id="search-input" placeholder="Chercher un mot..." autocomplete="off" spellcheck="false">
             </div>
@@ -39,6 +43,8 @@
             </div>
 
             <div class="sb-list" id="sidebar-list">
+                <div class="sb-empty" id="sb-empty" hidden>Aucun mot ne correspond.
+                    <button class="filter-clear" id="filter-clear-empty">Effacer les filtres</button></div>
                 {{SIDEBAR}}
                 <div class="sb-separator" id="sb-separator">fondateur</div>
             </div>
@@ -392,10 +398,53 @@
             });
         });
 
+        // Filtres par catégorie (plusieurs à la fois)
+        var catBtns = document.querySelectorAll('.cat-btn');
+        function pressed(btn, on) {
+            btn.classList.toggle('cat-btn--active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        }
+        function syncTous() {
+            var any = Array.prototype.some.call(catBtns, function (b) { return b.dataset.cat && b.classList.contains('cat-btn--active'); });
+            pressed(document.querySelector('.cat-btn[data-cat=""]'), !any);
+        }
+        catBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (!this.dataset.cat) {
+                    catBtns.forEach(function (b) { pressed(b, false); });
+                } else {
+                    pressed(this, !this.classList.contains('cat-btn--active'));
+                }
+                syncTous();
+                applyFilters();
+            });
+        });
+        function clearFilters() {
+            catBtns.forEach(function (b) { pressed(b, false); });
+            filterBtns.forEach(function (b) { b.classList.remove('filter-btn--active'); });
+            syncTous();
+            applyFilters();
+        }
+        document.getElementById('filter-clear').addEventListener('click', clearFilters);
+        document.getElementById('filter-clear-empty').addEventListener('click', clearFilters);
+
+        function activeValues(btns, cls, key) {
+            var out = [];
+            btns.forEach(function (b) { if (b.classList.contains(cls) && b.dataset[key]) out.push(b.dataset[key]); });
+            return out;
+        }
+        function matchCat(item, cats) {
+            if (!cats.length) return true;
+            var mine = (item.dataset.cats || '').split(' ').filter(Boolean);
+            return cats.some(function (c) { return c === 'none' ? mine.length === 0 : mine.indexOf(c) !== -1; });
+        }
+
         function applyFilters() {
             var query = searchInput.value.trim().toUpperCase();
             var activeBtn = document.querySelector('.filter-btn--active');
             var filter = activeBtn ? activeBtn.dataset.filter : null;
+            var cats = activeValues(catBtns, 'cat-btn--active', 'cat');
+            var shown = 0;
             var list = document.getElementById('sidebar-list');
             var searching = query !== '';
             var hasHw = false;
@@ -408,7 +457,8 @@
                 var matchFond = searching && !matchHw && fonds.indexOf(query) !== -1;
                 var matchFilter = !filter || item.dataset[filter] === 'true';
                 var matchSearch = !searching || matchHw || matchFond;
-                var visible = matchSearch && matchFilter;
+                var visible = matchSearch && matchFilter && matchCat(item, cats);
+                if (visible) shown++;
 
                 item.classList.toggle('match-hw', !!matchHw && visible);
                 item.classList.toggle('match-fond', !!matchFond && visible);
@@ -417,6 +467,13 @@
                 if (visible && matchHw) hasHw = true;
                 if (visible && matchFond) hasFond = true;
             });
+
+            var anyFilter = !!filter || cats.length > 0;
+            document.getElementById('filter-count').textContent =
+                shown + (shown > 1 ? ' mots' : ' mot') + ' sur ' + sidebarWords.length;
+            document.getElementById('filter-clear').hidden = !anyFilter;
+            document.getElementById('sb-empty').hidden = shown > 0;
+            document.getElementById('filter-clear-empty').hidden = !anyFilter;
 
             list.classList.toggle('sb-list--searching', searching);
             list.classList.toggle('has-both-matches', searching && hasHw && hasFond);
@@ -430,6 +487,8 @@
                 }
             });
         }
+
+        applyFilters();
 
         // Title click → retour accueil
         document.getElementById('title-home').addEventListener('click', function () {
@@ -821,6 +880,161 @@
             try { document.execCommand('copy'); } catch (e) {}
             document.body.removeChild(ta);
         }
+    })();
+    </script>
+    <script>
+    // Cellules : survol = éclairage + infobulle d'une ligne ; clic = fenêtre
+    (function () {
+        var tip = document.createElement('div');
+        tip.className = 'cell-tip';
+        tip.setAttribute('role', 'tooltip');
+        tip.hidden = true;
+        document.body.appendChild(tip);
+
+        var back = document.createElement('div');
+        back.className = 'cell-modal-back';
+        back.hidden = true;
+        back.innerHTML = '<div class="cell-modal" role="dialog" aria-modal="true" aria-labelledby="cell-modal-title">'
+            + '<button class="cell-modal-close" aria-label="Fermer">✕</button>'
+            + '<div class="cell-modal-body"></div></div>';
+        document.body.appendChild(back);
+        var modal = back.querySelector('.cell-modal');
+        var body = back.querySelector('.cell-modal-body');
+        var opener = null;
+
+        function esc(t) { var d = document.createElement('div'); d.textContent = t || ''; return d.innerHTML; }
+        function cap(t) { return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+        function host(el) { return el.closest('.formula, .template-syntaxique'); }
+
+        function light(el) {
+            unlight();
+            var f = host(el);
+            if (f && el.classList.contains('cell')) {
+                f.classList.add('cells-active');
+                f.querySelectorAll('.cell[data-cell="' + el.dataset.cell + '"]').forEach(function (c) { c.classList.add('cell-on'); });
+            }
+        }
+        function unlight() {
+            document.querySelectorAll('.cells-active').forEach(function (x) {
+                x.classList.remove('cells-active');
+                x.querySelectorAll('.cell-on').forEach(function (c) { c.classList.remove('cell-on'); });
+            });
+        }
+        function showTip(el) {
+            var L = el.dataset.cell === 'BLOC' ? 'BLOC' : el.dataset.cell;
+            tip.textContent = L + ' : ' + el.dataset.designe + ' · cliquer pour en savoir plus';
+            tip.hidden = false;
+            var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+            var top = r.bottom + 6;
+            if (top + h > window.innerHeight - 8) top = r.top - h - 6;
+            tip.style.left = Math.max(16, Math.min(r.left, window.innerWidth - w - 16)) + 'px';
+            tip.style.top = top + 'px';
+        }
+        function hideTip() { tip.hidden = true; unlight(); }
+
+        function tagOf(c) {
+            var n = (c.className.match(/cell-(\d)/) || [0, 1])[1];
+            return '<span class="cell-tag cell-' + n + '">' + c.dataset.cell + '</span>';
+        }
+        // b) une cellule : « Y est ce qui est dangereux. Un chien dangereux : Y = le chien. »
+        function section(c) {
+            var L = c.dataset.cell;
+            if (L === 'BLOC') {
+                var ex = c.dataset.ex ? '<p class="cell-modal-ex">' + esc(cap(c.dataset.ex)) + ' : toute la situation.</p>' : '';
+                return '<div class="cell-modal-sec"><p>' + esc(cap(c.dataset.hw)) + ' nomme toute la situation, et non un des participants.</p>' + ex + '</div>';
+            }
+            var ex2 = (c.dataset.ex && c.dataset.val)
+                ? '<p class="cell-modal-ex">' + esc(cap(c.dataset.ex)) + ' : ' + L + ' = ' + esc(c.dataset.val) + '.</p>'
+                : '<p class="cell-modal-ex cell-modal-manque">Exemple à fournir.</p>';
+            return '<div class="cell-modal-sec"><p>' + tagOf(c) + ' est ' + esc(c.dataset.designe) + '.</p>' + ex2 + '</div>';
+        }
+        // b) plusieurs cellules : « X : un enfant curieux, celui qui veut savoir. »
+        function sectionMulti(c) {
+            var ex = c.dataset.ex ? esc(c.dataset.ex) + ', ' : '';
+            return '<p class="cell-modal-multi">' + tagOf(c) + ' : ' + ex + esc(c.dataset.designe) + '.</p>';
+        }
+        // c) toujours le même texte, catégorie du mot mise en valeur
+        function difference(cat, bloc) {
+            function p(on, html) { return '<div class="cell-diff-cat' + (on ? ' cell-diff-on' : '') + '">' + html + '</div>'; }
+            return '<div class="cell-modal-titre">Adjectif, nom, verbe : quelle différence ?</div>'
+                + '<p>Chaque mot contient un aspect avec des participants : X, Y, Z. La cellule montre celui que le mot vise.</p>'
+                + p(cat === 'adjectif', '<b>Adjectif</b> : la place est libre. Un nom vient la remplir.<br><span class="cell-diff-ex">dangereux → un <b>CHIEN</b> dangereux</span>')
+                + p(cat === 'verbe', '<b>Verbe</b> : la place est libre. Le sujet vient la remplir.<br><span class="cell-diff-ex">prêter → <b>PIERRE</b> prête son vélo</span>')
+                + p(cat === 'nom' && !bloc, '<b>Nom</b> : la place est déjà prise. Le mot nomme lui-même ce participant.<br><span class="cell-diff-ex">instrument → le marteau est un <b>INSTRUMENT</b></span>')
+                + p(bloc, 'Certains noms désignent toute la situation, et non un participant.<br><span class="cell-diff-ex">dilemme → c’est un <b>DILEMME</b></span>');
+        }
+        // d) même aspect, autre cellule
+        function sameAspect(f) {
+            if (!f || !f.dataset.same) return '';
+            var d = JSON.parse(f.dataset.same);
+            var mots = d.mots.map(function (m) {
+                return '<a href="#entry-' + esc(m.hw) + '" class="tree-label--entry cell-same-mot" data-entry="' + esc(m.hw) + '">'
+                    + esc(m.hw.toLowerCase()) + '</a> vise ' + m.cells.map(esc).join(' et ');
+            }).join(' · ');
+            return '<div class="cell-modal-titre">Même aspect, autre regard</div>'
+                + '<div class="formula cell-same-aspect">' + esc(d.aspect) + '</div><p>' + mots + '</p>';
+        }
+
+        function openModal(el) {
+            hideTip();
+            opener = el;
+            var f = host(el);
+            var entry = el.closest('.entry');
+            var hwEl = entry && entry.querySelector('.headword');
+            var hw = hwEl ? hwEl.firstChild.textContent.trim() : el.dataset.hw;
+            var cat = el.dataset.cat;
+            // a) le mot, sa catégorie, son aspect (cellule encadrée)
+            var formula = f ? f.innerHTML : '';
+            var html = '<div class="cell-modal-mot" id="cell-modal-title">' + esc(hw)
+                + (cat ? ' <span class="cat-badge">' + esc(cat) + '</span>' : '') + '</div>'
+                + '<div class="formula cell-modal-aspect">' + formula + '</div>';
+            // b) Dans ce mot
+            html += '<div class="cell-modal-titre">Dans ce mot</div>';
+            var bloc = el.dataset.cell === 'BLOC';
+            var firsts = [], seen = {};
+            if (!bloc && f) f.querySelectorAll('.cell').forEach(function (c) {
+                if (!seen[c.dataset.cell]) { seen[c.dataset.cell] = 1; firsts.push(c); }
+            });
+            if (firsts.length > 1) html += '<div class="cell-modal-sec">' + firsts.map(sectionMulti).join('') + '</div>';
+            else html += section(el);
+            html += difference(cat, bloc);
+            html += sameAspect(f);
+            body.innerHTML = html;
+            body.querySelectorAll('[tabindex]').forEach(function (x) { x.removeAttribute('tabindex'); });
+            var a = body.querySelector('.cell-modal-aspect');
+            if (el.dataset.cell !== 'BLOC') {
+                a.classList.add('cells-active');
+                a.querySelectorAll('.cell[data-cell="' + el.dataset.cell + '"]').forEach(function (c) { c.classList.add('cell-on'); });
+            }
+            back.hidden = false;
+            modal.querySelector('.cell-modal-close').focus();
+        }
+        function closeModal() {
+            if (back.hidden) return;
+            back.hidden = true;
+            if (opener) opener.focus({ preventScroll: true });
+            opener = null;
+        }
+
+        function target(e) { return e.target.closest && !e.target.closest('.cell-modal') && e.target.closest('.cell, .cell-bloc'); }
+        document.addEventListener('mouseover', function (e) { var t = target(e); if (t) { light(t); showTip(t); } });
+        document.addEventListener('mouseout', function (e) { if (target(e)) hideTip(); });
+        document.addEventListener('focusin', function (e) { var t = target(e); if (t) { light(t); showTip(t); } });
+        document.addEventListener('focusout', function (e) { if (target(e)) hideTip(); });
+        document.addEventListener('click', function (e) {
+            var t = target(e);
+            if (t) { e.stopPropagation(); e.preventDefault(); openModal(t); }
+        }, true);
+        back.addEventListener('click', function (e) { if (e.target === back) closeModal(); });
+        modal.querySelector('.cell-modal-close').addEventListener('click', closeModal);
+        // un mot cliquable de « Même aspect, autre regard » : fermer, puis le gestionnaire général ouvre l'entrée
+        body.addEventListener('click', function (e) { if (e.target.closest('.cell-same-mot')) { e.preventDefault(); back.hidden = true; opener = null; } });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { closeModal(); hideTip(); return; }
+            var t = target(e);
+            if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openModal(t); }
+        });
+        window.addEventListener('scroll', hideTip, true);
     })();
     </script>
 </body>

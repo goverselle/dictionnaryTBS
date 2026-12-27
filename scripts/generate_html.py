@@ -10,6 +10,7 @@ Produit : output/dictionnaire_tbs.html
 
 import json
 import re
+from html import escape as html_escape
 from pathlib import Path
 from datetime import datetime
 
@@ -46,6 +47,122 @@ def colorize_formula(text):
             return f'<span class="conn">{v}</span>'
         return v
     return re.sub(r'\b(DC|PT|NEG|[XYZW])\b', _repl, text)
+
+
+# Cellules : l'argument (ou les arguments) que le mot vise dans l'aspect
+CELL_LABELS = {
+    "adjectif": "Domaine d'application",
+    "verbe": "Sujet",
+    "nom": "Désigné",
+}
+
+
+def _cell_designe(cat, hw, letter, info):
+    """Ce que la cellule désigne, en quelques mots : « ce qui est dangereux »."""
+    info = info or {}
+    if info.get("designe"):
+        return info["designe"]
+    mot = hw.lower()
+    if letter == "BLOC":
+        return "toute la situation"
+    if cat == "adjectif":
+        return f"ce qui est {mot}"
+    if cat == "nom":
+        return f"ce que nomme « {mot} »"
+    if cat == "verbe":
+        return f"celui qui fait l'action de « {mot} »"
+    return f"l'argument visé par « {mot} »"
+
+
+def _cell_attrs(cat, hw, letter, info):
+    info = info or {}
+    vals = {
+        "data-cell": letter,
+        "data-hw": hw.lower(),
+        "data-cat": cat,
+        "data-designe": _cell_designe(cat, hw, letter, info),
+        "data-ex": info.get("exemple", ""),
+        "data-val": info.get("remplie_par", ""),
+    }
+    return " ".join(f'{k}="{html_escape(v, quote=True)}"' for k, v in vals.items())
+
+
+def render_cells(text, item, hw):
+    """Formule avec ses cellules encadrées. Sans cellules déclarées, les
+    lettres marquées *X* sont encadrées sans catégorie."""
+    cells = [c for c in (item.get("cellules") or []) if c != "BLOC"]
+    cat = item.get("categorie", "")
+    if not cells:
+        cells = sorted(set(re.findall(r"\*([XYZW])\*", text)))
+    text = text.replace("*", "")
+    if not cells:
+        return colorize_formula(text)
+    kind = "cell--nom" if cat == "nom" else "cell--libre"
+    infos = item.get("cellules_exemples") or {}
+
+    def _repl(m):
+        v = m.group(0)
+        if v in cells:
+            n = cells.index(v) + 1
+            return (f'<span class="cell {kind} cell-{n}" tabindex="0" role="button" '
+                    f'{_cell_attrs(cat, hw, v, infos.get(v))}>{v}</span>')
+        if v in ('X', 'Z'):
+            return f'<span class="var-xz">{v}</span>'
+        if v in ('Y', 'W'):
+            return f'<span class="var-yw">{v}</span>'
+        return f'<span class="conn">{v}</span>'
+    return re.sub(r'\b(DC|PT|NEG|[XYZW])\b', _repl, text)
+
+
+_SAME_ASPECT = {}   # aspect normalisé → [(headword, cellules)]
+
+
+def _item_cells(item):
+    cells = item.get("cellules") or sorted(set(re.findall(r"\*([XYZW])\*", item.get("aspect", ""))))
+    return list(cells)
+
+
+def build_same_aspect_index(entries):
+    _SAME_ASPECT.clear()
+    for e in entries:
+        for item in e.get("signification", {}).get("interne", []):
+            cells = _item_cells(item)
+            if cells:
+                key = _normalize_aspect_for_match(item.get("aspect", ""))
+                _SAME_ASPECT.setdefault(key, []).append((e["headword"], cells))
+
+
+def _same_aspect_attr(item, hw):
+    """« Même aspect, autre regard » : les mots qui ont le même aspect et une
+    autre cellule. Vide s'il n'y en a pas."""
+    mine = _item_cells(item)
+    key = _normalize_aspect_for_match(item.get("aspect", ""))
+    others = [(h, c) for h, c in _SAME_ASPECT.get(key, []) if h != hw and c != mine]
+    if not mine or not others:
+        return ""
+    data = {"aspect": item["aspect"].replace("*", ""),
+            "mots": [{"hw": hw, "cells": mine}] + [{"hw": h, "cells": c} for h, c in others]}
+    return f' data-same="{html_escape(json.dumps(data, ensure_ascii=False), quote=True)}"'
+
+
+def render_aspect_formula(item, hw):
+    inner = render_cells(item["aspect"], item, hw)
+    same = _same_aspect_attr(item, hw)
+    if "BLOC" in (item.get("cellules") or []):
+        info = (item.get("cellules_exemples") or {}).get("BLOC")
+        attrs = _cell_attrs(item.get("categorie", ""), hw, "BLOC", info)
+        return (f'<div class="formula"{same}><span class="cell-bloc" tabindex="0" role="button" '
+                f'{attrs}>{inner}</span></div>')
+    return f'<div class="formula"{same}>{inner}</div>'
+
+
+def _entry_categories(entry):
+    cats = []
+    for item in entry.get("signification", {}).get("interne", []):
+        c = item.get("categorie")
+        if c and c not in cats:
+            cats.append(c)
+    return cats
 
 
 # Icône « vérifié par CamemBERT » (liste, en-tête d'entrée, titre de section)
@@ -147,18 +264,56 @@ def generate_sidebar(by_letter):
             paradox = ' <span class="sb-paradox">⇄</span>' if is_paradoxal else ""
             verif = VERIF_ICON if entry.get("verification") else ""
             fondateurs_text = f"{f1} | {f2}"
+            cats, cells, multi = _entry_cat_cells(entry)
             html += (
                 f'  <a class="sb-word" data-entry="{hw}"'
                 f' data-paradoxal="{str(is_paradoxal).lower()}"'
                 f' data-normatif="{str(has_dc).lower()}"'
                 f' data-transgressif="{str(has_pt).lower()}"'
-                f' data-fondateurs="{fondateurs_text}">'
+                f' data-fondateurs="{fondateurs_text}"'
+                f' data-cats="{" ".join(cats)}"'
+                f' data-cells="{" ".join(cells)}"'
+                f' data-multi="{str(multi).lower()}">'
                 f'<span class="sb-word-name">{hw}{paradox}{verif}</span>'
                 f'<span class="sb-word-hint">{hint}</span>'
                 f'</a>\n'
             )
         html += '</div>\n'
     return html
+
+
+CATEGORIES = [("adjectif", "Adjectifs"), ("nom", "Noms"), ("verbe", "Verbes")]
+
+
+def _entry_cat_cells(entry):
+    """Catégories, cellules, et « plusieurs cellules dans un même aspect »."""
+    cats, cells, multi = [], [], False
+    for item in entry.get("signification", {}).get("interne", []):
+        c = item.get("categorie")
+        if c and c not in cats:
+            cats.append(c)
+        cs = item.get("cellules") or []
+        if len([x for x in cs if x != "BLOC"]) > 1:
+            multi = True
+        for x in cs:
+            if x not in cells:
+                cells.append(x)
+    return cats, cells, multi
+
+
+def generate_cat_filters(entries):
+    """Boutons de filtre par catégorie ; nombres tirés des données."""
+    infos = [_entry_cat_cells(e) for e in entries]
+    n_cat = {k: sum(1 for c, _, _ in infos if k in c) for k, _ in CATEGORIES}
+    n_none = sum(1 for c, _, _ in infos if not c)
+    h = '<div class="cat-filters" role="group" aria-label="Filtrer par catégorie">\n'
+    h += f'  <button class="cat-btn cat-btn--active" data-cat="" aria-pressed="true">Tous ({len(entries)})</button>\n'
+    for k, label in CATEGORIES:
+        h += f'  <button class="cat-btn" data-cat="{k}" aria-pressed="false">{label} ({n_cat[k]})</button>\n'
+    h += f'  <button class="cat-btn" data-cat="none" aria-pressed="false">À classer ({n_none})</button>\n'
+    h += '</div>\n<div class="filter-result"><span id="filter-count"></span>'
+    h += '<button class="filter-clear" id="filter-clear" hidden>Effacer les filtres</button></div>\n'
+    return h
 
 
 def _build_decomp_map(entries):
@@ -604,20 +759,22 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
             headword = entry["headword"]
             paradox_badge = ' <span class="paradox-badge" title="Mot paradoxal">⇄</span>' if entry.get("paradoxal") else ""
             verif_badge = VERIF_ICON if entry.get("verification") else ""
+            cats = _entry_categories(entry)
+            cat_badge = f' <span class="cat-badge">{" · ".join(cats)}</span>' if cats else ""
             html += f'''
             <div class="entry" id="entry-{headword}">
                 <div class="entry-toolbar">
                     <button class="btn-raw" data-hw="{headword}">{{ }} JSON</button>
                     <button class="btn-net" data-hw="{headword}">◉ Réseau</button>
                 </div>
-                <div class="headword">{headword}{paradox_badge}{verif_badge}</div>
+                <div class="headword">{headword}{cat_badge}{paradox_badge}{verif_badge}</div>
                 <div class="entry-updated">MAJ : {format_date_fr(entry.get("updated", ""))}</div>
             '''
             if entry.get("template_syntaxique"):
                 html += (
                     f'<div class="template-syntaxique">'
                     f'Template syntaxique : <span class="formula">'
-                    f'{colorize_formula(entry["template_syntaxique"])}'
+                    f'{render_cells(entry["template_syntaxique"], (entry["signification"]["interne"] or [{}])[0], headword)}'
                     f'</span></div>\n'
                 )
             # Fondateur de
@@ -637,11 +794,12 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                     f1 = item.get("fondateur1", "")
                     f2 = item.get("fondateur2", "")
                     html += '<div class="aspect-group">\n'
-                    html += f'<div class="aspect-num">Aspect {asp_idx}</div>\n'
+                    cat_txt = f' <span class="cat-badge">{item["categorie"]}</span>' if item.get("categorie") else ""
+                    html += f'<div class="aspect-num">Aspect {asp_idx}{cat_txt}</div>\n'
                     html += '<div class="aspect">\n'
                     if f1 and f2:
                         html += f'<div class="fondateurs">Termes fondateurs : <span>{f1} — {f2}</span></div>\n'
-                    html += f'<div class="formula">{colorize_formula(item["aspect"])}</div>\n'
+                    html += render_aspect_formula(item, headword) + '\n'
                     for ex in item["exemples"]:
                         html += f'''<div class="exemple">
                             <span class="phrase">{ex["phrase"]}</span>
@@ -795,6 +953,8 @@ def generate_html(entries, types_criteres, template):
     html = html.replace("{{ENTRIES_COUNT}}", str(len(entries)))
     html = html.replace("{{LETTERS_COUNT}}", str(len(by_letter)))
     html = html.replace("{{BLOCS_COUNT}}", str(len(by_bloc)))
+    build_same_aspect_index(entries)
+    html = html.replace("{{CAT_FILTERS}}", generate_cat_filters(sorted_entries))
     html = html.replace("{{SIDEBAR}}", generate_sidebar(by_letter))
     html = html.replace("{{SIDEBAR_LETTERS}}", generate_toc_letters(by_letter))
     decomp_map = _build_decomp_map(entries)

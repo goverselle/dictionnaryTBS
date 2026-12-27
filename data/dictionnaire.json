@@ -75,13 +75,24 @@
           "fondateur1": "PAYER",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui achète",
+              "exemple": "Pierre achète les pommes à Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "Exemple de négation métalinguistique : « Pierre n'a pas acheté les pommes, on les lui a donné. »",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "AIMER",
@@ -487,7 +498,16 @@
               "phrase": "C'est de l'argent.",
               "ea": "Si tu donnes ça, tu peux avoir ceci."
             }
-          ]
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « argent »"
+            }
+          }
         }
       ],
       "externe": [
@@ -519,7 +539,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ARRIVER",
@@ -1469,14 +1489,25 @@
           "fondateur1": "COÛTER",
           "fondateur2": "ÊTRE BEAUCOUP",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est bon marché",
+              "exemple": "des pommes bon marché",
+              "remplie_par": "les pommes"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "CHER et BON MARCHÉ partagent le même bloc COÛTER — ÊTRE BEAUCOUP.",
     "template_syntaxique": "Y ÊTRE BON MARCHÉ",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "BOUCLE",
@@ -1518,13 +1549,22 @@
           "fondateur1": "APPUYER",
           "fondateur2": "FONCTIONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « bouton »"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN BOUTON",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CAHIER",
@@ -1543,12 +1583,23 @@
           "fondateur1": "AVOIR",
           "fondateur2": "POUVOIR ÉCRIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « cahier »",
+              "exemple": "Marie a un cahier",
+              "remplie_par": "le cahier"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-10-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CAUSER",
@@ -1566,13 +1617,24 @@
           "fondateur1": "FAIRE",
           "fondateur2": "SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui cause",
+              "exemple": "Pierre a causé l'effondrement du marché",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X CAUSER Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CESSER",
@@ -1672,7 +1734,18 @@
           "fondateur1": "COÛTER",
           "fondateur2": "ÊTRE BEAUCOUP",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est cher",
+              "exemple": "un manteau cher",
+              "remplie_par": "le manteau"
+            }
+          }
         }
       ],
       "externe": [
@@ -1693,7 +1766,7 @@
     },
     "nb": "CHER et BON MARCHÉ partagent le même bloc COÛTER — ÊTRE BEAUCOUP. La règle « ce qui coûte ne se donne pas » est portée par COÛTER (quasi-bloc externe), dont CHER hérite par décomposition.",
     "template_syntaxique": "Y ÊTRE CHER",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CHERCHER",
@@ -2181,7 +2254,18 @@
           "fondateur1": "VOULOIR AVOIR",
           "fondateur2": "DEVOIR PAYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui coûte",
+              "exemple": "ce manteau coûte 200 euros",
+              "remplie_par": "ce manteau"
+            }
+          }
         }
       ],
       "externe": [
@@ -2228,7 +2312,7 @@
     },
     "nb": "Le quasi-bloc externe code le corollaire pragmatique : ce qui coûte n'est pas à donner gratuitement. Base de la nuance GÉNÉREUX (donne malgré le coût). CHER et BON MARCHÉ héritent de cette règle via la décomposition du bloc COÛTER — ÊTRE BEAUCOUP.",
     "template_syntaxique": "Y COÛTER W à X",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "CUIRE",
@@ -2266,7 +2350,18 @@
           "fondateur1": "ÊTRE LÀ",
           "fondateur2": "POUVOIR FAIRE DU MAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « danger »",
+              "exemple": "ce chien est un danger pour les enfants",
+              "remplie_par": "ce chien"
+            }
+          }
         }
       ],
       "externe": [
@@ -2312,7 +2407,7 @@
       ]
     },
     "nb": "FAIRE DU MAL = nuire, sans intention. Tests qui séparent DANGER et DANGEREUX. La cage, dangereux sans danger : « Ce chien est dangereux, mais dans sa cage, il n'est pas un danger. » Si Pierre l'approche, il peut lui faire du mal ; mais il n'est pas là, parmi les gens. L'autoroute, danger sans dangereux : « Ce chien n'est pas dangereux, mais sur l'autoroute, il est un danger. » Pierre peut l'approcher sans mal ; mais il est là, donc il peut faire du mal aux conducteurs. Conclusion : B est le même, seul A change (ÊTRE LÀ / APPROCHER).",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DANGEREUX",
@@ -2331,7 +2426,18 @@
           "fondateur1": "APPROCHER",
           "fondateur2": "POUVOIR FAIRE DU MAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est dangereux",
+              "exemple": "un chien dangereux",
+              "remplie_par": "le chien"
+            }
+          }
         }
       ],
       "externe": [
@@ -2351,7 +2457,7 @@
       ]
     },
     "nb": "FAIRE DU MAL = nuire, sans intention. Tests qui séparent DANGER et DANGEREUX. La cage, dangereux sans danger : « Ce chien est dangereux, mais dans sa cage, il n'est pas un danger. » Si Pierre l'approche, il peut lui faire du mal ; mais il n'est pas là, parmi les gens. L'autoroute, danger sans dangereux : « Ce chien n'est pas dangereux, mais sur l'autoroute, il est un danger. » Pierre peut l'approcher sans mal ; mais il est là, donc il peut faire du mal aux conducteurs. Conclusion : B est le même, seul A change (ÊTRE LÀ / APPROCHER).",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DENTS",
@@ -2556,12 +2662,23 @@
               "texte": "Deux candidats écartés. Par la difficulté : un choix difficile où l'on ne perd rien n'est pas un dilemme, et l'on parle de dilemme là où la décision est immédiate. Par le nombre des termes : malgré l'étymologie, rien n'exige qu'ils soient deux — c'est la perte qui fait le mot, non le compte des branches."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "exemple": "c'est un dilemme",
+              "remplie_par": "toute la situation"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-09-17"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DIRE",
@@ -2926,12 +3043,23 @@
           "fondateur1": "SENTIR",
           "fondateur2": "AVOIR MAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « douleur »",
+              "exemple": "Pierre a une douleur au genou",
+              "remplie_par": "la douleur"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DOULOUREUX",
@@ -2950,7 +3078,18 @@
           "fondateur1": "FAIRE",
           "fondateur2": "AVOIR MAL",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est douloureux",
+              "exemple": "un exercice douloureux",
+              "remplie_par": "l'exercice"
+            }
+          }
         }
       ],
       "externe": [
@@ -2969,7 +3108,7 @@
         }
       ]
     },
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DOUTER",
@@ -3122,7 +3261,18 @@
           "fondateur1": "AVOIR ARGENT",
           "fondateur2": "ACHETER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui dépense",
+              "exemple": "Pierre dépense beaucoup",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -3169,7 +3319,7 @@
     },
     "nb": "",
     "template_syntaxique": "X DÉPENSER",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "DÉRANGER",
@@ -3317,14 +3467,25 @@
           "fondateur1": "DONNER",
           "fondateur2": "DEVOIR RENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui emprunte",
+              "exemple": "Marie emprunte le vélo de Pierre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "PRÊTER et EMPRUNTER ont le même aspect différencié par application.",
     "template_syntaxique": "Z EMPRUNTER Y À X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "EN BONNE SANTÉ",
@@ -3408,12 +3569,21 @@
           "fondateur1": "FAIRE",
           "fondateur2": "ÊTRE BON",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « erreur »"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-15"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ESPÉRER",
@@ -4392,14 +4562,25 @@
           "fondateur1": "COÛTER",
           "fondateur2": "DEVOIR PAYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est gratuit",
+              "exemple": "une entrée gratuite",
+              "remplie_par": "l'entrée"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "GRATUIT est la converse de COÛTER : aspect nié des deux côtés (NEG … DC NEG …). L'application porte sur l'objet Y, comme pour COÛTER.",
     "template_syntaxique": "Y ÊTRE GRATUIT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "GRAVE",
@@ -4531,12 +4712,23 @@
           "fondateur1": "AVOIR",
           "fondateur2": "POUVOIR MANGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « gâteau »",
+              "exemple": "Paul a un gâteau",
+              "remplie_par": "le gâteau"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-10-26",
+    "updated": "2026-12-27",
     "herite": "NOURRITURE"
   },
   {
@@ -4916,12 +5108,21 @@
           "fondateur1": "SE PASSER",
           "fondateur2": "POUVOIR SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est impossible"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-17"
+    "updated": "2026-12-27"
   },
   {
     "headword": "IMPÉRATIF",
@@ -5013,13 +5214,24 @@
           "fondateur1": "AVOIR",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "l'objet que nomme « instrument »",
+              "exemple": "le marteau est un instrument",
+              "remplie_par": "le marteau"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN INSTRUMENT",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "INTACT",
@@ -5293,13 +5505,24 @@
           "fondateur1": "UTILISER",
           "fondateur2": "JOUER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « jouet »",
+              "exemple": "cette poupée est un jouet",
+              "remplie_par": "la poupée"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN JOUET",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "JOUIR",
@@ -5341,13 +5564,24 @@
           "fondateur1": "PARTAGER",
           "fondateur2": "COMPRENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « langue »",
+              "exemple": "la danse des abeilles est une langue",
+              "remplie_par": "la danse des abeilles"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UNE LANGUE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "LASSÉ",
@@ -5992,13 +6226,24 @@
               "texte": "MOT s'inscrit en amont de DIRE sur la carte argumentative."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « mot »",
+              "exemple": "les mots me manquent",
+              "remplie_par": "les mots"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X AVOIR LE MOT Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "MOURIR",
@@ -6235,12 +6480,23 @@
           "fondateur1": "AVOIR",
           "fondateur2": "POUVOIR MANGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « nourriture »",
+              "exemple": "il y a de la nourriture sur la table",
+              "remplie_par": "la nourriture"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-10-26"
+    "updated": "2026-12-27"
   },
   {
     "headword": "NOUVEAU",
@@ -7112,12 +7368,23 @@
           "fondateur1": "AVOIR",
           "fondateur2": "POUVOIR MANGER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « pomme »",
+              "exemple": "Anna a une pomme",
+              "remplie_par": "la pomme"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-10-26",
+    "updated": "2026-12-27",
     "herite": "NOURRITURE"
   },
   {
@@ -7136,13 +7403,24 @@
           "fondateur1": "SÉPARER",
           "fondateur2": "UNIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "W"
+          ],
+          "cellules_exemples": {
+            "W": {
+              "designe": "ce que nomme « porte » : ce qui unit",
+              "exemple": "la Vierge est notre porte vers le ciel",
+              "remplie_par": "la Vierge"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UNE PORTE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "POSER UNE QUESTION",
@@ -7189,7 +7467,18 @@
           "fondateur1": "SE PASSER",
           "fondateur2": "POUVOIR SE PASSER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est possible",
+              "exemple": "c'est possible qu'il vienne",
+              "remplie_par": "qu'il vienne"
+            }
+          }
         }
       ],
       "externe": [
@@ -7209,7 +7498,7 @@
       ]
     },
     "nb": "",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "POUVOIR",
@@ -7343,13 +7632,24 @@
           "fondateur1": "MONTRER",
           "fondateur2": "SAVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « preuve »",
+              "exemple": "cette rose est la preuve de mes sentiments",
+              "remplie_par": "cette rose"
+            }
+          }
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE LA PREUVE DE W",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PRIX",
@@ -7367,14 +7667,25 @@
           "fondateur1": "VOULOIR AVOIR",
           "fondateur2": "DEVOIR PAYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "W"
+          ],
+          "cellules_exemples": {
+            "W": {
+              "designe": "la somme que nomme « prix »",
+              "exemple": "le prix de ce manteau est 200 euros",
+              "remplie_par": "200 euros"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "PRIX et COÛTER ont le même aspect différencié par l'application : Y (ce qui coûte), W (le prix).",
     "template_syntaxique": "W ÊTRE LE PRIX DE Y",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PROBABLE",
@@ -7418,13 +7729,24 @@
               "texte": "Enchaînement discursif : « c'est probable, donc prépare-toi » oriente vers l'action (DEVOIR FAIRE). « C'est possible, donc fais attention » oriente vers la précaution (POUVOIR SE PASSER)."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est probable",
+              "exemple": "c'est probable qu'il vienne",
+              "remplie_par": "qu'il vienne"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "POSSIBLE et PROBABLE se ressemblent mais ne partagent pas le même bloc. Ils diffèrent par POUVOIR vs DEVOIR. Le quasi-bloc POUVOIR(DEVOIR) prédit leur relation scalaire.",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "PROBLÈME",
@@ -7698,7 +8020,18 @@
           "fondateur1": "DONNER",
           "fondateur2": "DEVOIR RENDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui prête",
+              "exemple": "Pierre prête son vélo à Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -7719,7 +8052,7 @@
     },
     "nb": "PRÊTER et EMPRUNTER ont le même aspect différencié par application.",
     "template_syntaxique": "X PRÊTER Y À Z",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "verification": {
       "titre": "13 paraphrases argumentatives",
       "texte": [
@@ -7932,14 +8265,25 @@
           "fondateur1": "ACCIDENT",
           "fondateur2": "MOURIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui périt",
+              "exemple": "les civils ont péri dans un raid",
+              "remplie_par": "les civils"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "On ne dit pas « les militaires ont péri » car les militaires doivent affronter des raids, cela ne leur « survient » pas. Selon Sketch Engine, « civils », « innocents », « empire » sont les sujets les plus communs de PÉRIR. La survenance est effective par rapport à ceux qui subissent, non à ceux qui affrontent.",
     "template_syntaxique": "X PÉRIR",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RADIN",
@@ -8081,14 +8425,25 @@
           "fondateur1": "DEVOIR",
           "fondateur2": "PAYER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "Z"
+          ],
+          "cellules_exemples": {
+            "Z": {
+              "designe": "celui qui rembourse",
+              "exemple": "Pierre rembourse Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
     "template_syntaxique": "Z REMBOURSER X",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RENDRE",
@@ -8107,7 +8462,18 @@
           "fondateur1": "DONNER",
           "fondateur2": "DONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui rend",
+              "exemple": "Pierre rend le vélo à Marie",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -8127,7 +8493,7 @@
       ]
     },
     "nb": "",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "verification": {
       "titre": "24 paraphrases argumentatives",
       "texte": [
@@ -8560,13 +8926,24 @@
           "fondateur1": "CHER",
           "fondateur2": "AVOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est riche",
+              "exemple": "Pierre est riche",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "RISQUER",
@@ -10160,7 +10537,16 @@
               "texte": "Un candidat écarté : l'épreuve. Une épreuve met en difficulté, un test renseigne, et l'on teste des choses qui ne subissent rien — un test de grossesse n'éprouve personne. Ce qui fait le mot est le savoir obtenu, non la peine imposée. À noter que Z, ce sur quoi l'on apprend, n'est pas Y, ce qu'on fait : c'est ce dédoublement qui distingue le test de la simple observation."
             }
           ],
-          "square_value": null
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « test »"
+            }
+          }
         }
       ],
       "externe": [
@@ -10179,7 +10565,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "TRANSGENRE",
@@ -10487,7 +10873,18 @@
           "fondateur1": "AVOIR",
           "fondateur2": "FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui utilise",
+              "exemple": "Pierre utilise le marteau",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": [
@@ -10520,7 +10917,7 @@
       ]
     },
     "template_syntaxique": "X UTILISER Y",
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VACANT",
@@ -10587,14 +10984,25 @@
           "fondateur1": "PAYER",
           "fondateur2": "DONNER",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui vend",
+              "exemple": "Marie vend des pommes à Pierre",
+              "remplie_par": "Marie"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
     "template_syntaxique": "X VENDRE Y À Z",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "VENT",
@@ -11088,14 +11496,25 @@
           "fondateur1": "DÉPENSER",
           "fondateur2": "AVOIR ARGENT",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui économise",
+              "exemple": "Pierre économise pour les vacances",
+              "remplie_par": "Pierre"
+            }
+          }
         }
       ],
       "externe": []
     },
     "nb": "",
     "template_syntaxique": "X ÉCONOMISER",
-    "updated": "2026-04-23"
+    "updated": "2026-12-27"
   },
   {
     "headword": "ÉGAL",

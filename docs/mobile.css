@@ -86,6 +86,16 @@
         padding: 0.4rem 0.8rem;
     }
 
+    .sb-catfilters { padding: 0.4rem 0.8rem; }
+    .cat-filters, .cell-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+    }
+    .cat-filters::-webkit-scrollbar, .cell-filters::-webkit-scrollbar { display: none; }
+
     .sb-search {
         padding: 0.4rem 0.8rem;
     }
