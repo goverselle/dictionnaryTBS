@@ -6340,7 +6340,7 @@
           "square_value": null,
           "exemples": [
             {
-              "phrase": "Le chien aboyait.",
+              "phrase": "C'est le chien.",
               "ea": "On a parlé du chien, donc je parle du chien."
             }
           ],
@@ -6351,7 +6351,7 @@
           "cellules_exemples": {
             "Y": {
               "designe": "ce dont on parle",
-              "exemple": "Le chien aboyait",
+              "exemple": "c'est le chien",
               "remplie_par": "le chien",
               "explication": "« Le » vise Y, ce dont on parle. Il remplit une cellule, comme un nom, mais sans contenu propre : il la remplit avec ce dont on a déjà parlé."
             }
