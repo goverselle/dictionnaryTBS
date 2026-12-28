@@ -1370,6 +1370,7 @@
     "updated": "2026-12-25",
     "formes": {
       "présent": "a peur",
+      "imparfait": "avait peur",
       "passé composé": "a eu peur",
       "subjonctif": "ait peur",
       "infinitif": "avoir peur"
@@ -2079,6 +2080,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "choisit",
+      "imparfait": "choisissait",
       "passé composé": "a choisi",
       "subjonctif": "choisisse",
       "infinitif": "choisir"
@@ -2279,6 +2281,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "combat",
+      "imparfait": "combattait",
       "passé composé": "a combattu",
       "subjonctif": "combatte",
       "infinitif": "combattre"
@@ -3318,6 +3321,7 @@
     "est_un": "FAIRE Y",
     "formes": {
       "présent": "dit",
+      "imparfait": "disait",
       "passé composé": "a dit",
       "subjonctif": "dise",
       "infinitif": "dire"
@@ -3763,6 +3767,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "décide",
+      "imparfait": "décidait",
       "passé composé": "a décidé",
       "subjonctif": "décide",
       "infinitif": "décider"
@@ -4914,6 +4919,7 @@
     "updated": "2026-12-28T11:39",
     "formes": {
       "présent": "fait",
+      "imparfait": "faisait",
       "passé composé": "a fait",
       "subjonctif": "fasse",
       "infinitif": "faire"
@@ -6764,6 +6770,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "lit",
+      "imparfait": "lisait",
       "passé composé": "a lu",
       "subjonctif": "lise",
       "infinitif": "lire"
@@ -7321,6 +7328,7 @@
     "updated": "2026-12-28T17:30",
     "formes": {
       "présent": "montre",
+      "imparfait": "montrait",
       "passé composé": "a montré",
       "subjonctif": "montre",
       "infinitif": "montrer"
@@ -9451,6 +9459,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "prouve",
+      "imparfait": "prouvait",
       "passé composé": "a prouvé",
       "subjonctif": "prouve",
       "infinitif": "prouver"
@@ -10035,6 +10044,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "refuse",
+      "imparfait": "refusait",
       "passé composé": "a refusé",
       "subjonctif": "refuse",
       "infinitif": "refuser"
@@ -10825,6 +10835,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "répond",
+      "imparfait": "répondait",
       "passé composé": "a répondu",
       "subjonctif": "réponde",
       "infinitif": "répondre"
@@ -11256,6 +11267,7 @@
     "est_un": "FAIRE",
     "formes": {
       "présent": "sacrifie",
+      "imparfait": "sacrifiait",
       "passé composé": "a sacrifié",
       "subjonctif": "sacrifie",
       "infinitif": "sacrifier"
@@ -13836,6 +13848,7 @@
     "est_un": "FAIRE Y",
     "formes": {
       "présent": "écrit",
+      "imparfait": "écrivait",
       "passé composé": "a écrit",
       "subjonctif": "écrive",
       "infinitif": "écrire"
