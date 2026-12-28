@@ -451,7 +451,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "PERF (NEG X ÊTRE) PT X ÊTRE",
+          "aspect": "PERF (NEG *Y* ÊTRE) PT *Y* ÊTRE",
           "exemples": [
             {
               "phrase": "Une tendance est apparue.",
@@ -468,10 +468,10 @@
           "square_value": null,
           "categorie": "verbe",
           "cellules": [
-            "X"
+            "Y"
           ],
           "cellules_exemples": {
-            "X": {
+            "Y": {
               "designe": "ce qui apparaît",
               "exemple": "une tendance est apparue",
               "remplie_par": "une tendance"
@@ -481,8 +481,8 @@
       ],
       "externe": []
     },
-    "template_syntaxique": "X APPARAÎTRE",
-    "updated": "2026-12-27"
+    "template_syntaxique": "Y APPARAÎTRE",
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "APPRENDRE",
@@ -1090,7 +1090,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR BESOIN Y (X DEVOIR AVOIR Z)",
+          "quasibloc": "X AVOIR BESOIN DE W (X DEVOIR AVOIR Y)",
           "exemples": [
             {
               "phrase": "",
@@ -1168,7 +1168,7 @@
           ]
         },
         {
-          "quasibloc": "(NEG X FAIRE Y) NEG X AVOIR Z",
+          "quasibloc": "(NEG X FAIRE Y) NEG X AVOIR W",
           "exemples": [
             {
               "phrase": "",
@@ -1313,7 +1313,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "AVOIR LE DROIT",
@@ -1543,7 +1543,7 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR BESOIN Y (X DEVOIR AVOIR Z)",
+          "quasibloc": "X AVOIR BESOIN DE W (X DEVOIR AVOIR Y)",
           "exemples": [
             {
               "phrase": "",
@@ -1596,7 +1596,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "BLASÉ",
@@ -1694,7 +1694,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X AVANCER PT X REVENIR",
+          "aspect": "Y AVANCER PT Y REVENIR",
           "exemples": [
             {
               "phrase": "La route fait une boucle.",
@@ -1709,7 +1709,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-06-07"
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "BOUTON",
@@ -1893,7 +1893,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "(X PASSER) Y CHANGER",
+          "quasibloc": "(Y PASSER) W CHANGER",
           "exemples": [
             {
               "phrase": "",
@@ -1907,7 +1907,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "CHER",
@@ -3221,7 +3221,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "PERF (X ÊTRE) PT NEG X ÊTRE",
+          "aspect": "PERF (*Y* ÊTRE) PT NEG *Y* ÊTRE",
           "exemples": [
             {
               "phrase": "Le soleil a disparu.",
@@ -3234,10 +3234,10 @@
           "square_value": null,
           "categorie": "verbe",
           "cellules": [
-            "X"
+            "Y"
           ],
           "cellules_exemples": {
-            "X": {
+            "Y": {
               "designe": "ce qui disparaît",
               "exemple": "le soleil a disparu",
               "remplie_par": "le soleil"
@@ -3248,8 +3248,8 @@
       "externe": []
     },
     "nb": "Apparenté à PARTIR et MOURIR par la structure. PARTIR : PERF (X ÊTRE LÀ) PT NEG (X ÊTRE LÀ) — se rapporte au lieu. MOURIR : PERF (X VIVRE) PT NEG (X VIVRE) — se rapporte à la vie.",
-    "template_syntaxique": "X DISPARAÎTRE",
-    "updated": "2026-12-27"
+    "template_syntaxique": "Y DISPARAÎTRE",
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "DISTRAIRE",
@@ -3370,7 +3370,7 @@
           ]
         },
         {
-          "quasibloc": "(X PASSER) X DONNER À Z",
+          "quasibloc": "(Y PASSER) Y DONNER À Z",
           "exemples": [
             {
               "phrase": "",
@@ -3438,7 +3438,7 @@
     },
     "nb": "Les deux fondateurs sont AVOIR : X AVOIR (passé) et Z AVOIR (présent). Le transfert de possession est au cœur du mot.",
     "template_syntaxique": "X DONNER Y À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "DOULEUR",
@@ -4632,7 +4632,7 @@
           ]
         },
         {
-          "quasibloc": "X FAIRE Y (X AVOIR Z)",
+          "quasibloc": "X FAIRE Y (X AVOIR W)",
           "exemples": [
             {
               "phrase": "",
@@ -4737,7 +4737,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "FAIRE ATTENTION",
@@ -5983,7 +5983,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "Z POUVOIR ATTEINDRE Y PT Y ENTIER",
+          "aspect": "W POUVOIR ATTEINDRE Y PT Y ENTIER",
           "exemples": [
             {
               "phrase": "À 64 ans, sa passion pour la musique est intacte.",
@@ -6013,7 +6013,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "X TOUCHER Y (Z ATTEINDRE Y)",
+          "quasibloc": "X TOUCHER Y (W ATTEINDRE Y)",
           "exemples": [
             {
               "phrase": "",
@@ -6028,7 +6028,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE INTACT",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28T11:38",
     "nb": "Intact lexicalise la face transgressive de l'aspect Z ATTEINDRE Y DC NEG Y ENTIER. La doxa présupposée est : ce qui est atteint ne peut plus être entier. Intact dit le contraire : malgré l'atteinte possible, l'intégrité est maintenue. Le présupposé d'intact est une atteinte possible, dont la nature varie selon la situation (le temps, le feu, la violence, l'usure...). Deux choses sont communiquées indissociablement : une atteinte possible et une intégrité maintenue. La configuration syntaxique porte la structure argumentative : ATTEINDRE est transitif (Z atteint Y), et c'est son complément Y qui devient le sujet de ENTIER (Y est entier). La chose menacée par l'atteinte est la chose même dont on prédique l'intégrité."
   },
   {
@@ -7541,7 +7541,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X AVOIR BESOIN Y DC X DEVOIR AVOIR Z",
+          "aspect": "X AVOIR BESOIN DE W DC X DEVOIR AVOIR *Y*",
           "exemples": [
             {
               "phrase": "Tu as le temps nécessaire pour finir la tâche.",
@@ -7563,10 +7563,10 @@
           "square_value": null,
           "categorie": "adjectif",
           "cellules": [
-            "Z"
+            "Y"
           ],
           "cellules_exemples": {
-            "Z": {
+            "Y": {
               "designe": "ce qui est nécessaire",
               "exemple": "le temps nécessaire",
               "remplie_par": "le temps"
@@ -7591,8 +7591,8 @@
       ]
     },
     "nb": "Quasi-bloc externe doxal : ce qui est nécessaire ne coûte pas beaucoup (NEG Z COÛTER BEAUCOUP). C'est le chaînon manquant pour l'échelle PAUVRE/CHER/GRATUIT : si X NEG POUVOIR AVOIR le nécessaire — et que le nécessaire NEG COÛTER BEAUCOUP —, alors a fortiori NEG POUVOIR AVOIR ce qui COÛTE BEAUCOUP (CHER). GRATUIT (NEG COÛTER) reste en dessous du nécessaire, donc non bloqué. Échelle : GRATUIT < NÉCESSAIRE/BON MARCHÉ < CHER.",
-    "template_syntaxique": "Z ÊTRE NÉCESSAIRE POUR Y",
-    "updated": "2026-12-27"
+    "template_syntaxique": "Y ÊTRE NÉCESSAIRE POUR W",
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "NÉGLIGER",
@@ -7962,7 +7962,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X SUIVRE Z PT X NEG REJOINDRE Z",
+          "aspect": "Y SUIVRE W PT NEG Y REJOINDRE W",
           "exemples": [
             {
               "phrase": "Nos parcours sont restés parallèles : on a fait la même route, mais nos chemins ne se sont jamais croisés.",
@@ -7977,7 +7977,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-06-06"
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "PARANOÏAQUE",
@@ -8100,7 +8100,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "X PASSER (X DONNER À Z)",
+          "quasibloc": "Y PASSER (Y DONNER À Z)",
           "exemples": [
             {
               "phrase": "",
@@ -8113,7 +8113,7 @@
           ]
         },
         {
-          "quasibloc": "*X* PASSER (*X* PRENDRE À Z)",
+          "quasibloc": "*Y* PASSER (*Y* PRENDRE À Z)",
           "exemples": [
             {
               "phrase": "",
@@ -8126,7 +8126,7 @@
           ]
         },
         {
-          "quasibloc": "X PASSER (NEG X REVENIR)",
+          "quasibloc": "Y PASSER (NEG Y REVENIR)",
           "exemples": [
             {
               "phrase": "",
@@ -8139,7 +8139,7 @@
           ]
         },
         {
-          "quasibloc": "X PASSER (Y CHANGER)",
+          "quasibloc": "Y PASSER (W CHANGER)",
           "exemples": [
             {
               "phrase": "",
@@ -8153,7 +8153,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "PASSER SOUS SILENCE",
@@ -8796,7 +8796,7 @@
       ],
       "externe": [
         {
-          "quasibloc": "(*X* PASSER) *X* PRENDRE À Z",
+          "quasibloc": "(*Y* PASSER) *Y* PRENDRE À Z",
           "exemples": [
             {
               "phrase": "",
@@ -8825,7 +8825,7 @@
     },
     "template_syntaxique": "X PRENDRE Y",
     "nb": "FACILE et PRENDRE partagent le même aspect (X FAIRE DC X AVOIR Y) mais diffèrent par l'application : FACILE porte l'accent sur Y (l'objet est aisé à obtenir), PRENDRE sur X (l'agent s'empare). Cette parenté se voit dans les locutions du type « il suffit de prendre » : il n'y a qu'à faire le geste pour l'avoir.",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "PREUVE",
@@ -9067,7 +9067,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "Z CACHER Y DC NEG X VOIR Y",
+          "aspect": "W CACHER Y DC NEG X VOIR Y",
           "exemples": [
             {
               "phrase": "La profondeur de son regard.",
@@ -9087,7 +9087,7 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE EN PROFONDEUR",
-    "updated": "2026-06-05",
+    "updated": "2026-12-28T11:38",
     "nb": "Profondeur lexicalise le bloc doxal Z CACHER Y DC NEG X VOIR Y. Ce qui est caché n'est pas vu. C'est la face normative dont surface est la converse (NEG Z CACHER Y DC X VOIR Y). Surface et profondeur partagent les mêmes fondateurs (CACHER, VOIR) mais en configuration inversée."
   },
   {
@@ -10210,7 +10210,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "(X PASSER) NEG X REVENIR",
+          "quasibloc": "(Y PASSER) NEG Y REVENIR",
           "exemples": [
             {
               "phrase": "",
@@ -10224,7 +10224,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "RICHE",
@@ -10269,11 +10269,11 @@
   {
     "headword": "RISQUER",
     "letter": "R",
-    "template_syntaxique": "X RISQUER Z",
+    "template_syntaxique": "X RISQUER W",
     "signification": {
       "interne": [
         {
-          "aspect": "X POUVOIR PERDRE Z PT X FAIRE Y",
+          "aspect": "X POUVOIR PERDRE W PT X FAIRE Y",
           "exemples": [
             {
               "phrase": "Il a risqué sa vie pour sauver l'enfant.",
@@ -10308,7 +10308,7 @@
       "externe": []
     },
     "nb": "« Il a risqué sa vie, mais il ne pouvait pas la perdre » est contradictoire, donc POUVOIR PERDRE appartient à la signification interne.",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28T11:38",
     "nb_label": "Pourquoi POUVOIR"
   },
   {
@@ -10743,11 +10743,11 @@
   {
     "headword": "S'ÉTEINDRE",
     "letter": "S",
-    "template_syntaxique": "X S'ÉTEINDRE",
+    "template_syntaxique": "Y S'ÉTEINDRE",
     "signification": {
       "interne": [
         {
-          "aspect": "PERF (X BRÛLER) PT NEG X BRÛLER",
+          "aspect": "PERF (*Y* BRÛLER) PT NEG *Y* BRÛLER",
           "fondateur1": "BRÛLER",
           "fondateur2": "BRÛLER",
           "criteres": [],
@@ -10760,11 +10760,11 @@
           ],
           "categorie": "verbe",
           "cellules": [
-            "X"
+            "Y"
           ],
           "cellules_exemples": {
-            "X": {
-              "designe": "ce qui s'éteint",
+            "Y": {
+              "designe": "ce qui s’éteint",
               "exemple": "le feu s'est éteint",
               "remplie_par": "le feu"
             }
@@ -10773,7 +10773,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "SACRIFIER",
@@ -11154,7 +11154,7 @@
           ]
         },
         {
-          "quasibloc": "NEG X DEVOIR SE PASSER (NEG X SE PASSER)",
+          "quasibloc": "NEG Y DEVOIR SE PASSER (NEG Y SE PASSER)",
           "exemples": [
             {
               "phrase": "",
@@ -11181,7 +11181,7 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T11:39"
   },
   {
     "headword": "SE PRODUIRE",
@@ -11774,7 +11774,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "Z NEG CACHER Y DC X VOIR Y",
+          "aspect": "W NEG CACHER Y DC X VOIR Y",
           "exemples": [
             {
               "phrase": "Le problème est en surface.",
@@ -11794,7 +11794,7 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE EN SURFACE",
-    "updated": "2026-06-05",
+    "updated": "2026-12-28T11:38",
     "nb": "Surface lexicalise le bloc normatif Z NEG CACHER Y DC X VOIR Y. Ce qui n'est pas caché est vu. Le converse (Z CACHER Y DC NEG X VOIR Y) correspond à la profondeur : ce qui est caché n'est pas vu. Surface présuppose l'existence d'une profondeur — il n'y a de surface que là où quelque chose pourrait être enfoui."
   },
   {
@@ -11803,7 +11803,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "NEG X DEVOIR SE PASSER PT X SE PASSER",
+          "aspect": "NEG *Y* DEVOIR SE PASSER PT *Y* SE PASSER",
           "exemples": [
             {
               "phrase": "Il est survenu quelque chose.",
@@ -11816,10 +11816,10 @@
           "square_value": null,
           "categorie": "verbe",
           "cellules": [
-            "X"
+            "Y"
           ],
           "cellules_exemples": {
-            "X": {
+            "Y": {
               "designe": "ce qui survient",
               "exemple": "il est survenu quelque chose",
               "remplie_par": "quelque chose"
@@ -11829,8 +11829,8 @@
       ],
       "externe": []
     },
-    "template_syntaxique": "X SURVENIR",
-    "updated": "2026-12-27"
+    "template_syntaxique": "Y SURVENIR",
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "SYMPTOMATIQUE",
@@ -11964,7 +11964,7 @@
           "square_value": null
         },
         {
-          "aspect": "X PASSER DC X DONNER À Z",
+          "aspect": "Y PASSER DC Y DONNER À Z",
           "exemples": [
             {
               "phrase": "Laisse passer du temps, tu verras, cela ira mieux.",
@@ -11977,7 +11977,7 @@
           "square_value": null
         },
         {
-          "aspect": "X PASSER DC X PRENDRE À Z",
+          "aspect": "Y PASSER DC Y PRENDRE À Z",
           "exemples": [
             {
               "phrase": "Avec le temps, j'ai moins d'énergie.",
@@ -11990,7 +11990,7 @@
           "square_value": null
         },
         {
-          "aspect": "X PASSER DC NEG X REVENIR",
+          "aspect": "Y PASSER DC NEG Y REVENIR",
           "exemples": [
             {
               "phrase": "Le temps perdu ne se rattrape pas.",
@@ -12003,7 +12003,7 @@
           "square_value": null
         },
         {
-          "aspect": "X PASSER DC Y CHANGER",
+          "aspect": "Y PASSER DC W CHANGER",
           "exemples": [
             {
               "phrase": "Les temps changent.",
@@ -12033,7 +12033,7 @@
     },
     "nb": "PRENDRE et DONNER ont AVOIR en eux. Syntagmes usuels : prendre du temps, donner du temps, perdre le temps.",
     "template_syntaxique": "X AVOIR DU TEMPS",
-    "updated": "2026-04-23"
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "TENTER",
@@ -13222,7 +13222,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X FAIRE Y PT NEG X AVOIR Z",
+          "aspect": "X FAIRE Y PT NEG X AVOIR W",
           "exemples": [
             {
               "phrase": "J'ai échoué à l'examen.",
@@ -13248,8 +13248,8 @@
       ],
       "externe": []
     },
-    "template_syntaxique": "X ÉCHOUER À Z",
-    "updated": "2026-12-27"
+    "template_syntaxique": "X ÉCHOUER À W",
+    "updated": "2026-12-28T11:38"
   },
   {
     "headword": "ÉCONOME",
