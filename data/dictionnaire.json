@@ -5066,6 +5066,42 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "GESTE",
+    "letter": "G",
+    "template_syntaxique": "",
+    "est_un": "CHOSE",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X FAIRE *Y* DC X MONTRER W",
+          "fondateur1": "FAIRE",
+          "fondateur2": "MONTRER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un geste.",
+              "ea": "Il fait ce geste, donc il montre quelque chose."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « geste » : ce qu’on fait",
+              "exemple": "il fait ce geste",
+              "remplie_par": "ce geste"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T14:01"
+  },
+  {
     "headword": "GOÛTER",
     "letter": "G",
     "template_syntaxique": "",
