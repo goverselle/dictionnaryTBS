@@ -6646,7 +6646,11 @@
               "explication": "Y est le livre lui-même. X est l'auteur, Z le lecteur."
             }
           },
-          "note": "X = l'auteur, Z = le lecteur. Ici, DEVOIR veut dire « est fait pour », pas une obligation."
+          "note": "X = l'auteur, Z = le lecteur. Ici, DEVOIR veut dire « est fait pour », pas une obligation.",
+          "roles": {
+            "X": "l'auteur",
+            "Z": "le lecteur"
+          }
         }
       ],
       "externe": []
