@@ -3734,7 +3734,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X VOULOIR FAIRE Y DC X ALLER FAIRE Y",
+          "aspect": "X VOULOIR FAIRE *Y* DC X ALLER FAIRE *Y*",
           "fondateur1": "VOULOIR FAIRE",
           "fondateur2": "ALLER FAIRE",
           "criteres": [],
@@ -3742,19 +3742,19 @@
           "exemples": [],
           "categorie": "nom",
           "cellules": [
-            "BLOC"
+            "Y"
           ],
           "cellules_exemples": {
-            "BLOC": {
-              "designe": "toute la situation",
-              "remplie_par": "toute la situation"
+            "Y": {
+              "designe": "ce qu’on a décidé de faire",
+              "remplie_par": "la décision"
             }
           }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29"
+    "updated": "2026-12-28T16:48"
   },
   {
     "headword": "DÉCLARER",
