@@ -92,7 +92,8 @@
       "externe": []
     },
     "nb": "Exemple de négation métalinguistique : « Pierre n'a pas acheté les pommes, on les lui a donné. »",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "AIMER",
@@ -204,7 +205,8 @@
       ]
     },
     "template_syntaxique": "X AMÉLIORER Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "ANCIEN",
@@ -532,7 +534,8 @@
     },
     "nb": "Négation métalinguistique : « Tu ne m'as rien appris, je le savais déjà. »",
     "template_syntaxique": "X APPRENDRE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "APPUYER",
@@ -556,7 +559,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "ARGENT",
@@ -677,7 +681,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "ASTRE",
@@ -923,7 +928,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "AVARE",
@@ -1969,7 +1975,7 @@
     "headword": "CHERCHER",
     "letter": "C",
     "template_syntaxique": "X CHERCHER Y",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28T17:30",
     "signification": {
       "interne": [
         {
@@ -2025,7 +2031,8 @@
           ]
         }
       ]
-    }
+    },
+    "est_un": "FAIRE"
   },
   {
     "headword": "CHOISIR",
@@ -2256,7 +2263,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "COMBATTRE",
@@ -2504,7 +2512,8 @@
     },
     "nb": "CONVAINCRE est en relation de précision avec PERSUADER : « Marie m'a convaincu, elle m'a même persuadé » n'est pas possible, car PERSUADER est plus général.",
     "template_syntaxique": "Z CONVAINCRE X DE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "CONVERSATION",
@@ -2792,7 +2801,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "DANGER",
@@ -3382,7 +3392,8 @@
       "externe": []
     },
     "template_syntaxique": "X DISTRAIRE Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "DONNER",
@@ -3765,7 +3776,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X VOULOIR FAIRE *Y* DC X ALLER FAIRE *Y*",
+          "aspect": "X VOULOIR FAIRE Y DC X ALLER FAIRE Y",
           "fondateur1": "VOULOIR FAIRE",
           "fondateur2": "ALLER FAIRE",
           "criteres": [],
@@ -3773,19 +3784,19 @@
           "exemples": [],
           "categorie": "nom",
           "cellules": [
-            "Y"
+            "BLOC"
           ],
           "cellules_exemples": {
-            "Y": {
-              "designe": "ce qu’on a décidé de faire",
-              "remplie_par": "la décision"
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
             }
           }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:48",
+    "updated": "2026-12-28T17:30",
     "genre": "f"
   },
   {
@@ -3821,7 +3832,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "DÉLICIEUX",
@@ -3933,7 +3945,8 @@
     },
     "nb": "",
     "template_syntaxique": "X DÉPENSER",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "DÉRANGER",
@@ -4005,7 +4018,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "EFFET",
@@ -4074,7 +4088,8 @@
       "externe": []
     },
     "template_syntaxique": "X EMBELLIR Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "EMPRUNTER",
@@ -4110,7 +4125,8 @@
     },
     "nb": "PRÊTER et EMPRUNTER ont le même aspect différencié par application.",
     "template_syntaxique": "Z EMPRUNTER Y À X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "EN BONNE SANTÉ",
@@ -4269,7 +4285,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "EXAMINER",
@@ -4304,7 +4321,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "EXERCICE",
@@ -5215,7 +5233,8 @@
       ]
     },
     "template_syntaxique": "X GENRER Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "GESTE",
@@ -5276,7 +5295,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "GRATUIT",
@@ -6289,7 +6309,8 @@
       "externe": []
     },
     "nb": "INTERDIRE est le converse de PERMETTRE (VOULOIR DC AVOIR LE DROIT). Exemple de l'aspect interne proposé par Claude, à valider.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "INTERMINABLE",
@@ -6498,7 +6519,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "JOUET",
@@ -6863,7 +6885,8 @@
       "externe": []
     },
     "template_syntaxique": "Z LOUER Y À X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "MAIN",
@@ -6954,7 +6977,8 @@
       "interne": [],
       "externe": []
     },
-    "updated": "2026-10-26"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "MARCHER",
@@ -6998,7 +7022,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "MASOCHISTE",
@@ -7293,13 +7318,14 @@
         }
       ]
     },
-    "updated": "2026-12-25",
+    "updated": "2026-12-28T17:30",
     "formes": {
       "présent": "montre",
       "passé composé": "a montré",
       "subjonctif": "montre",
       "infinitif": "montrer"
-    }
+    },
+    "est_un": "FAIRE"
   },
   {
     "headword": "MORDRE",
@@ -7323,7 +7349,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "MORT",
@@ -7622,7 +7649,8 @@
     },
     "nb": "",
     "template_syntaxique": "X MÉGENRER Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "MÉTICULEUX",
@@ -7952,7 +7980,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "OBTENIR",
@@ -8040,7 +8069,8 @@
       "externe": []
     },
     "template_syntaxique": "Z OBÉIR À X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "OCCASION",
@@ -8376,7 +8406,8 @@
       ]
     },
     "template_syntaxique": "X PARTAGER Y AVEC Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "PASSER",
@@ -8687,7 +8718,8 @@
       ]
     },
     "template_syntaxique": "X PAYER Y À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "PENSER",
@@ -8799,7 +8831,8 @@
       "externe": []
     },
     "nb": "PERMETTRE est le converse d'INTERDIRE (VOULOIR PT NEG AVOIR LE DROIT). Exemple de l'aspect interne proposé par Claude, à valider.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "PERSUADER",
@@ -8835,7 +8868,8 @@
     },
     "nb": "PERSUADER est plus général que CONVAINCRE. CONVAINCRE : DIRE DC PENSER. PERSUADER : DIRE DC FAIRE.",
     "template_syntaxique": "Z PERSUADER X DE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "POMME",
@@ -8930,7 +8964,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "POSSIBLE",
@@ -9111,7 +9146,8 @@
     },
     "template_syntaxique": "X PRENDRE Y",
     "nb": "FACILE et PRENDRE partagent le même aspect (X FAIRE DC X AVOIR Y) mais diffèrent par l'application : FACILE porte l'accent sur Y (l'objet est aisé à obtenir), PRENDRE sur X (l'agent s'empare). Cette parenté se voit dans les locutions du type « il suffit de prendre » : il n'y a qu'à faire le geste pour l'avoir.",
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "PREUVE",
@@ -9119,7 +9155,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X MONTRER *Y* À Z DC Z SAVOIR W",
+          "aspect": "X MONTRER Y À Z DC Z SAVOIR W",
           "exemples": [
             {
               "phrase": "Cette rose est la preuve de mes sentiments.",
@@ -9132,13 +9168,13 @@
           "square_value": null,
           "categorie": "nom",
           "cellules": [
-            "Y"
+            "BLOC"
           ],
           "cellules_exemples": {
-            "Y": {
-              "designe": "ce que nomme « preuve »",
-              "exemple": "cette rose est la preuve de mes sentiments",
-              "remplie_par": "cette rose"
+            "BLOC": {
+              "designe": "toute la situation",
+              "exemple": "c'est une preuve",
+              "remplie_par": "toute la situation"
             }
           }
         }
@@ -9146,8 +9182,9 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE LA PREUVE DE W",
-    "updated": "2026-12-28T16:30",
-    "nom_de": "PROUVER"
+    "updated": "2026-12-28T17:30",
+    "nom_de": "PROUVER",
+    "genre": "f"
   },
   {
     "headword": "PRIX",
@@ -9410,7 +9447,14 @@
       "externe": []
     },
     "template_syntaxique": "X PROUVER W À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "prouve",
+      "passé composé": "a prouvé",
+      "subjonctif": "prouve",
+      "infinitif": "prouver"
+    }
   },
   {
     "headword": "PRUDENT",
@@ -9605,7 +9649,7 @@
     },
     "nb": "PRÊTER et EMPRUNTER ont le même aspect différencié par application.",
     "template_syntaxique": "X PRÊTER Y À Z",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28T17:30",
     "verification": {
       "titre": "13 paraphrases argumentatives",
       "texte": [
@@ -9772,7 +9816,8 @@
         "<b>Ce que montre la mesure.</b> Les premières places reviennent à X DONNER Y À Z DC Z RENDRE Y À X, à condition que <i>donner</i> soit pris au sens de transférer («&nbsp;un moment&nbsp;»&nbsp;: 56&nbsp;; «&nbsp;quelques jours&nbsp;»&nbsp;: 54). Littéral, sans précision, il n'obtient que 47. Tous les aspects en DC (47–56) passent devant les aspects en PT (PRENDRE PT DEVOIR RENDRE&nbsp;: 41&nbsp;; UTILISER PT NEG APPARTENIR&nbsp;: 33)&nbsp;: le modèle reconnaît <i>prêter</i> dans un enchaînement en DC. Ajouter «&nbsp;pour un moment&nbsp;» à PRENDRE PT DEVOIR RENDRE ne change pas son score (41). DEVOIR n'ajoute rien pour le modèle (47 contre 48&nbsp;; 53 contre 56).",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
-    }
+    },
+    "est_un": "FAIRE"
   },
   {
     "headword": "PSYCHOSOMATIQUE",
@@ -10042,7 +10087,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "REMBOURSER",
@@ -10078,7 +10124,8 @@
     },
     "nb": "",
     "template_syntaxique": "Z REMBOURSER X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "RENDRE",
@@ -10774,7 +10821,14 @@
       ]
     },
     "template_syntaxique": "X RÉPONDRE À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "répond",
+      "passé composé": "a répondu",
+      "subjonctif": "réponde",
+      "infinitif": "répondre"
+    }
   },
   {
     "headword": "RÉPONSE",
@@ -10784,7 +10838,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "Z POSER UNE QUESTION À X DC X DIRE *Y* À Z",
+          "aspect": "Z POSER UNE QUESTION À X DC X DIRE Y À Z",
           "fondateur1": "POSER UNE QUESTION",
           "fondateur2": "DIRE",
           "criteres": [],
@@ -10792,19 +10846,19 @@
           "exemples": [],
           "categorie": "nom",
           "cellules": [
-            "Y"
+            "BLOC"
           ],
           "cellules_exemples": {
-            "Y": {
-              "designe": "ce qu’on dit en répondant",
-              "remplie_par": "la réponse"
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
             }
           }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29",
+    "updated": "2026-12-28T17:30",
     "genre": "f"
   },
   {
@@ -10862,7 +10916,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "RÊVER",
@@ -10937,7 +10992,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "S'EMPÊCHER",
@@ -11707,7 +11763,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SE SUICIDER",
@@ -11742,7 +11799,8 @@
       "externe": []
     },
     "template_syntaxique": "X SE SUICIDER",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SE TAIRE",
@@ -11777,7 +11835,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SE TROMPER",
@@ -11907,7 +11966,8 @@
       "externe": []
     },
     "template_syntaxique": "X SERVIR Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SOLDAT",
@@ -12323,7 +12383,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SÛR",
@@ -12494,7 +12555,8 @@
     },
     "nb": "Dans d'autres langues, les mêmes paires : essayer/tenter, try/attempt, пробовать/пытаться.",
     "template_syntaxique": "X TENTER Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "TERMINER",
@@ -12730,7 +12792,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "TRAÎNER",
@@ -12840,7 +12903,8 @@
       "externe": []
     },
     "template_syntaxique": "X TUER Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "UN",
@@ -12945,7 +13009,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "UTILE",
@@ -13055,7 +13120,8 @@
       ]
     },
     "template_syntaxique": "X UTILISER Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "VACANT",
@@ -13151,7 +13217,8 @@
     },
     "nb": "",
     "template_syntaxique": "X VENDRE Y À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "VENT",
@@ -13337,7 +13404,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "VIVRE",
@@ -13460,7 +13528,8 @@
     },
     "nb": "",
     "template_syntaxique": "X VOLER Y À Z",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "VOLONTAIRE",
@@ -13751,7 +13820,8 @@
     },
     "nb": "",
     "template_syntaxique": "X ÉCONOMISER",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T17:30",
+    "est_un": "FAIRE"
   },
   {
     "headword": "ÉCRIRE",
