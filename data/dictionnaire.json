@@ -11525,6 +11525,35 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "SOLDAT",
+    "letter": "S",
+    "template_syntaxique": "",
+    "est_un": "ÊTRE (NOM)",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "*X* SERVIR Z DC *X* DEVOIR COMBATTRE W",
+          "fondateur1": "SERVIR",
+          "fondateur2": "DEVOIR COMBATTRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "le soldat lui-même"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T12:04"
+  },
+  {
     "headword": "SOLUTION",
     "letter": "S",
     "template_syntaxique": "",
