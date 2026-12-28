@@ -6616,6 +6616,44 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "LIVRE",
+    "letter": "L",
+    "template_syntaxique": "",
+    "est_un": "CHOSE",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "PERF (X ÉCRIRE *Y*) DC Z DEVOIR LIRE *Y*",
+          "fondateur1": "ÉCRIRE",
+          "fondateur2": "DEVOIR LIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un livre.",
+              "ea": "L'auteur a écrit le livre, donc le lecteur doit lire le livre."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « livre » : ce qu'on écrit et qu'on lit",
+              "exemple": "un livre",
+              "remplie_par": "le livre",
+              "explication": "Y est le livre lui-même. X est l'auteur, Z le lecteur."
+            }
+          },
+          "note": "X = l'auteur, Z = le lecteur. Ici, DEVOIR veut dire « est fait pour », pas une obligation."
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T15:26"
+  },
+  {
     "headword": "LOUER",
     "letter": "L",
     "signification": {

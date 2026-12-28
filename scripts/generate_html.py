@@ -813,6 +813,8 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                             <span class="phrase">{ex["phrase"]}</span>
                             <span class="ea">{ex["ea"]}</span>
                         </div>\n'''
+                    if item.get("note"):
+                        html += f'<div class="heritage-note">Note : {item["note"]}</div>\n'
                     html += '</div>\n'
                     # Critères de cet aspect
                     if item.get("criteres"):
