@@ -143,7 +143,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "aime",
+      "imparfait": "aimait",
+      "passé composé": "a aimé",
+      "subjonctif": "aime",
+      "infinitif": "aimer"
+    }
   },
   {
     "headword": "AMÉLIORER",
@@ -205,8 +212,15 @@
       ]
     },
     "template_syntaxique": "X AMÉLIORER Y",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "améliore",
+      "imparfait": "améliorait",
+      "passé composé": "a amélioré",
+      "subjonctif": "améliore",
+      "infinitif": "améliorer"
+    }
   },
   {
     "headword": "ANCIEN",
@@ -622,7 +636,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "ARRIVER",
@@ -646,7 +661,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "arrive",
+      "imparfait": "arrivait",
+      "passé composé": "est arrivé",
+      "subjonctif": "arrive",
+      "infinitif": "arriver"
+    }
   },
   {
     "headword": "ASSIGNER",
@@ -681,8 +703,15 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "assigne",
+      "imparfait": "assignait",
+      "passé composé": "a assigné",
+      "subjonctif": "assigne",
+      "infinitif": "assigner"
+    }
   },
   {
     "headword": "ASTRE",
@@ -712,7 +741,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "ASYMPTOMATIQUE",
@@ -789,7 +819,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "atteint",
+      "imparfait": "atteignait",
+      "passé composé": "a atteint",
+      "subjonctif": "atteigne",
+      "infinitif": "atteindre"
+    }
   },
   {
     "headword": "ATTENDRE",
@@ -843,7 +880,14 @@
       ]
     },
     "template_syntaxique": "X ATTENDRE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "attend",
+      "imparfait": "attendait",
+      "passé composé": "a attendu",
+      "subjonctif": "attende",
+      "infinitif": "attendre"
+    }
   },
   {
     "headword": "ATTENTIF",
@@ -1319,7 +1363,14 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "a",
+      "imparfait": "avait",
+      "passé composé": "a eu",
+      "subjonctif": "ait",
+      "infinitif": "avoir"
+    }
   },
   {
     "headword": "AVOIR LE DROIT",
@@ -1757,7 +1808,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN BOUTON",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "CAHIER",
@@ -1792,7 +1844,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "CAUSER",
@@ -2151,7 +2204,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27T20:13"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "CIRCONSTANCE",
@@ -2181,7 +2235,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "CISGENRE",
@@ -2388,7 +2443,14 @@
     },
     "nb": "Ce qui explique pourquoi les deux sont possibles : Z comprend X et Z comprend Y, c'est-à-dire comprendre quelqu'un et comprendre quelque chose.",
     "template_syntaxique": "X COMPRENDRE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "comprend",
+      "imparfait": "comprenait",
+      "passé composé": "a compris",
+      "subjonctif": "comprenne",
+      "infinitif": "comprendre"
+    }
   },
   {
     "headword": "COMPULSIF",
@@ -2774,7 +2836,14 @@
     },
     "nb": "Le quasi-bloc externe code le corollaire pragmatique : ce qui coûte n'est pas à donner gratuitement. Base de la nuance GÉNÉREUX (donne malgré le coût). CHER et BON MARCHÉ héritent de cette règle via la décomposition du bloc COÛTER — ÊTRE BEAUCOUP.",
     "template_syntaxique": "Y COÛTER W à X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "coûte",
+      "imparfait": "coûtait",
+      "passé composé": "a coûté",
+      "subjonctif": "coûte",
+      "infinitif": "coûter"
+    }
   },
   {
     "headword": "CUIRE",
@@ -2881,7 +2950,8 @@
       ]
     },
     "nb": "FAIRE DU MAL = nuire, sans intention. Tests qui séparent DANGER et DANGEREUX. La cage, dangereux sans danger : « Ce chien est dangereux, mais dans sa cage, il n'est pas un danger. » Si Pierre l'approche, il peut lui faire du mal ; mais il n'est pas là, parmi les gens. L'autoroute, danger sans dangereux : « Ce chien n'est pas dangereux, mais sur l'autoroute, il est un danger. » Pierre peut l'approcher sans mal ; mais il est là, donc il peut faire du mal aux conducteurs. Conclusion : B est le même, seul A change (ÊTRE LÀ / APPROCHER).",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "DANGEREUX",
@@ -3016,7 +3086,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "doit",
+      "imparfait": "devait",
+      "passé composé": "a dû",
+      "subjonctif": "doive",
+      "infinitif": "devoir"
+    }
   },
   {
     "headword": "DIALOGUE",
@@ -3163,7 +3240,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "DIRE",
@@ -3551,8 +3629,15 @@
     },
     "nb": "Les deux fondateurs sont AVOIR : X AVOIR (passé) et Z AVOIR (présent). Le transfert de possession est au cœur du mot.",
     "template_syntaxique": "X DONNER Y À Z",
-    "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "donne",
+      "imparfait": "donnait",
+      "passé composé": "a donné",
+      "subjonctif": "donne",
+      "infinitif": "donner"
+    }
   },
   {
     "headword": "DOULEUR",
@@ -3587,7 +3672,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "DOULOUREUX",
@@ -3988,8 +4074,15 @@
     },
     "nb": "",
     "template_syntaxique": "X DÉPENSER",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "dépense",
+      "imparfait": "dépensait",
+      "passé composé": "a dépensé",
+      "subjonctif": "dépense",
+      "infinitif": "dépenser"
+    }
   },
   {
     "headword": "DÉRANGER",
@@ -4280,7 +4373,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "ESPÉRER",
@@ -4304,7 +4398,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "espère",
+      "imparfait": "espérait",
+      "passé composé": "a espéré",
+      "subjonctif": "espère",
+      "infinitif": "espérer"
+    }
   },
   {
     "headword": "ESSAYER",
@@ -4421,7 +4522,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "EXQUIS",
@@ -4998,7 +5100,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "fait attention",
+      "imparfait": "faisait attention",
+      "passé composé": "a fait attention",
+      "subjonctif": "fasse attention",
+      "infinitif": "faire attention"
+    }
   },
   {
     "headword": "FAIRE PENSER",
@@ -5083,7 +5192,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "fait un effort",
+      "imparfait": "faisait un effort",
+      "passé composé": "a fait un effort",
+      "subjonctif": "fasse un effort",
+      "infinitif": "faire un effort"
+    }
   },
   {
     "headword": "FAIRE À",
@@ -5107,7 +5223,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "fait quelque chose",
+      "imparfait": "faisait quelque chose",
+      "passé composé": "a fait quelque chose",
+      "subjonctif": "fasse quelque chose",
+      "infinitif": "faire quelque chose"
+    }
   },
   {
     "headword": "FAUTE",
@@ -5339,8 +5462,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "goûte",
+      "imparfait": "goûtait",
+      "passé composé": "a goûté",
+      "subjonctif": "goûte",
+      "infinitif": "goûter"
+    }
   },
   {
     "headword": "GRATUIT",
@@ -5515,7 +5645,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "GÂTEAU",
@@ -5550,8 +5681,9 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27",
-    "herite": "NOURRITURE"
+    "updated": "2026-12-28T23:45",
+    "herite": "NOURRITURE",
+    "genre": "m"
   },
   {
     "headword": "GÉNÉREUX",
@@ -6133,7 +6265,8 @@
     },
     "template_syntaxique": "",
     "nb": "Cas spécial : signification d'une forme grammaticale.",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "INCONSCIENT",
@@ -6239,7 +6372,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN INSTRUMENT",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "INTACT",
@@ -6637,7 +6771,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN JOUET",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "JOUIR",
@@ -6696,7 +6831,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UNE LANGUE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "LASSÉ",
@@ -7245,7 +7381,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "MESQUIN",
@@ -7501,8 +7638,9 @@
         }
       ]
     },
-    "updated": "2026-12-28T16:30",
-    "nom_de": "MOURIR"
+    "updated": "2026-12-28T23:45",
+    "nom_de": "MOURIR",
+    "genre": "f"
   },
   {
     "headword": "MORT NATURELLE",
@@ -7587,7 +7725,8 @@
       "externe": []
     },
     "template_syntaxique": "X AVOIR LE MOT Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "MOURIR",
@@ -7688,7 +7827,14 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "meurt",
+      "imparfait": "mourait",
+      "passé composé": "est mort",
+      "subjonctif": "meure",
+      "infinitif": "mourir"
+    }
   },
   {
     "headword": "MÉGENRER",
@@ -7896,7 +8042,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "NOUVEAU",
@@ -8184,7 +8331,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "OCCUPER",
@@ -8208,7 +8356,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "occupe",
+      "imparfait": "occupait",
+      "passé composé": "a occupé",
+      "subjonctif": "occupe",
+      "infinitif": "occuper"
+    }
   },
   {
     "headword": "OPINION",
@@ -8243,7 +8398,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "OPPORTUNITÉ",
@@ -8278,7 +8434,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "OPTIMISTE",
@@ -8840,8 +8997,15 @@
       ]
     },
     "template_syntaxique": "X PAYER Y À Z",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "paie",
+      "imparfait": "payait",
+      "passé composé": "a payé",
+      "subjonctif": "paie",
+      "infinitif": "payer"
+    }
   },
   {
     "headword": "PENSER",
@@ -8904,7 +9068,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "pense",
+      "imparfait": "pensait",
+      "passé composé": "a pensé",
+      "subjonctif": "pense",
+      "infinitif": "penser"
+    }
   },
   {
     "headword": "PERDRE",
@@ -9026,8 +9197,9 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27",
-    "herite": "NOURRITURE"
+    "updated": "2026-12-28T23:45",
+    "herite": "NOURRITURE",
+    "genre": "f"
   },
   {
     "headword": "PORTE",
@@ -9062,7 +9234,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UNE PORTE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "f"
   },
   {
     "headword": "POSER UNE QUESTION",
@@ -9205,7 +9378,14 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "peut",
+      "imparfait": "pouvait",
+      "passé composé": "a pu",
+      "subjonctif": "puisse",
+      "infinitif": "pouvoir"
+    }
   },
   {
     "headword": "PRENDRE",
@@ -9342,7 +9522,8 @@
     },
     "nb": "PRIX et COÛTER ont le même aspect différencié par l'application : Y (ce qui coûte), W (le prix).",
     "template_syntaxique": "W ÊTRE LE PRIX DE Y",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "PROBABLE",
@@ -10299,7 +10480,7 @@
       ]
     },
     "nb": "",
-    "updated": "2026-12-28T16:29",
+    "updated": "2026-12-28T23:45",
     "verification": {
       "titre": "24 paraphrases argumentatives",
       "texte": [
@@ -10588,7 +10769,14 @@
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
     },
-    "est_un": "DONNER Y"
+    "est_un": "DONNER Y",
+    "formes": {
+      "présent": "rend",
+      "imparfait": "rendait",
+      "passé composé": "a rendu",
+      "subjonctif": "rende",
+      "infinitif": "rendre"
+    }
   },
   {
     "headword": "RESPONSABLE",
@@ -10697,7 +10885,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "reste",
+      "imparfait": "restait",
+      "passé composé": "est resté",
+      "subjonctif": "reste",
+      "infinitif": "rester"
+    }
   },
   {
     "headword": "REVENIR",
@@ -10830,7 +11025,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "réagit",
+      "imparfait": "réagissait",
+      "passé composé": "a réagi",
+      "subjonctif": "réagisse",
+      "infinitif": "réagir"
+    }
   },
   {
     "headword": "RÉCALCITRANT",
@@ -11142,7 +11344,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "s'empêche",
+      "imparfait": "s'empêchait",
+      "passé composé": "s'est empêché",
+      "subjonctif": "s'empêche",
+      "infinitif": "s'empêcher"
+    }
   },
   {
     "headword": "S'ENNUYER",
@@ -11166,7 +11375,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "s'ennuie",
+      "imparfait": "s'ennuyait",
+      "passé composé": "s'est ennuyé",
+      "subjonctif": "s'ennuie",
+      "infinitif": "s'ennuyer"
+    }
   },
   {
     "headword": "S'IDENTIFIER",
@@ -11201,7 +11417,14 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "s'identifie",
+      "imparfait": "s'identifiait",
+      "passé composé": "s'est identifié",
+      "subjonctif": "s'identifie",
+      "infinitif": "s'identifier"
+    }
   },
   {
     "headword": "S'INQUIÉTER",
@@ -11276,7 +11499,14 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "s'inquiète",
+      "imparfait": "s'inquiétait",
+      "passé composé": "s'est inquiété",
+      "subjonctif": "s'inquiète",
+      "infinitif": "s'inquiéter"
+    }
   },
   {
     "headword": "S'ÉTEINDRE",
@@ -11606,7 +11836,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "sait",
+      "imparfait": "savait",
+      "passé composé": "a su",
+      "subjonctif": "sache",
+      "infinitif": "savoir"
+    }
   },
   {
     "headword": "SE FIER",
@@ -11630,7 +11867,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "se fie",
+      "imparfait": "se fiait",
+      "passé composé": "s'est fié",
+      "subjonctif": "se fie",
+      "infinitif": "se fier"
+    }
   },
   {
     "headword": "SE PASSER",
@@ -11758,7 +12002,14 @@
         }
       ]
     },
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "se passe",
+      "imparfait": "se passait",
+      "passé composé": "s'est passé",
+      "subjonctif": "se passe",
+      "infinitif": "se passer"
+    }
   },
   {
     "headword": "SE PRODUIRE",
@@ -11782,7 +12033,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "se produit",
+      "imparfait": "se produisait",
+      "passé composé": "s'est produit",
+      "subjonctif": "se produise",
+      "infinitif": "se produire"
+    }
   },
   {
     "headword": "SE RELEVER",
@@ -11889,8 +12147,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "se sert",
+      "imparfait": "se servait",
+      "passé composé": "s'est servi",
+      "subjonctif": "se serve",
+      "infinitif": "se servir"
+    }
   },
   {
     "headword": "SE SUICIDER",
@@ -12018,7 +12283,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "se voit",
+      "imparfait": "se voyait",
+      "passé composé": "s'est vu",
+      "subjonctif": "se voie",
+      "infinitif": "se voir"
+    }
   },
   {
     "headword": "SEMBLER",
@@ -12744,7 +13016,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "termine",
+      "imparfait": "terminait",
+      "passé composé": "a terminé",
+      "subjonctif": "termine",
+      "infinitif": "terminer"
+    }
   },
   {
     "headword": "TEST",
@@ -12814,7 +13093,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "TRANSGENRE",
@@ -13345,7 +13625,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "valorise",
+      "imparfait": "valorisait",
+      "passé composé": "a valorisé",
+      "subjonctif": "valorise",
+      "infinitif": "valoriser"
+    }
   },
   {
     "headword": "VENDRE",
@@ -13417,7 +13704,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   },
   {
     "headword": "VERGLAS",
@@ -13568,8 +13856,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T23:45",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "vise",
+      "imparfait": "visait",
+      "passé composé": "a visé",
+      "subjonctif": "vise",
+      "infinitif": "viser"
+    }
   },
   {
     "headword": "VIVRE",
@@ -13619,7 +13914,14 @@
     },
     "nb": "VIVRE implique une continuité de l'être : ce qui a été continue d'être.",
     "template_syntaxique": "X VIVRE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "vit",
+      "imparfait": "vivait",
+      "passé composé": "a vécu",
+      "subjonctif": "vive",
+      "infinitif": "vivre"
+    }
   },
   {
     "headword": "VOIR",
@@ -13656,7 +13958,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "voit",
+      "imparfait": "voyait",
+      "passé composé": "a vu",
+      "subjonctif": "voie",
+      "infinitif": "voir"
+    }
   },
   {
     "headword": "VOLER",
@@ -13848,7 +14157,14 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "veut",
+      "imparfait": "voulait",
+      "passé composé": "a voulu",
+      "subjonctif": "veuille",
+      "infinitif": "vouloir"
+    }
   },
   {
     "headword": "VULGAIRE",
@@ -14252,7 +14568,14 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T23:45",
+    "formes": {
+      "présent": "est",
+      "imparfait": "était",
+      "passé composé": "a été",
+      "subjonctif": "soit",
+      "infinitif": "être"
+    }
   },
   {
     "headword": "ÊTRE (NOM)",
@@ -14288,6 +14611,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27T20:13"
+    "updated": "2026-12-28T23:45",
+    "genre": "m"
   }
 ]
