@@ -2546,21 +2546,31 @@
           "square_value": 2,
           "categorie": "adjectif",
           "cellules": [
-            "X"
+            "X",
+            "Y"
           ],
           "cellules_exemples": {
             "X": {
               "designe": "celui qui est courageux",
               "exemple": "Pierre est courageux",
               "remplie_par": "Pierre"
+            },
+            "Y": {
+              "designe": "ce qu'on fait avec courage",
+              "exemple": "un geste courageux",
+              "remplie_par": "le geste"
             }
-          }
+          },
+          "priorite": [
+            "X",
+            "Y"
+          ]
         }
       ],
       "externe": []
     },
     "template_syntaxique": "X ÊTRE COURAGEUX",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T12:01"
   },
   {
     "headword": "COURANT",
