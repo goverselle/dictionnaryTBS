@@ -62,6 +62,41 @@ CELL_LABELS = {
 }
 
 
+def _affiche(h):
+    return h.replace(" (NOM)", "").lower()
+
+
+def _cellules_nom(h):
+    """La cellule du nom (aspect de catégorie nom), ex. « X », « BLOC »."""
+    for a in _ENTRIES_BY_HW.get(h, {}).get("signification", {}).get("interne", []):
+        if a.get("categorie") == "nom":
+            return ", ".join(a.get("cellules") or []) or None
+    return None
+
+
+def _aspect_nu(a):
+    t = a.replace("*", "").replace("PERF(", "PERF (")
+    return " ".join(t.split())
+
+
+def _meme_aspect(entries):
+    """Entrées qui ont exactement le même aspect (cellules non comptées) et ne sont pas liées par nom_de.
+    { HEADWORD: [(autre, cellule de l'autre), ...] }"""
+    par_aspect = {}
+    for e in entries:
+        for a in e["signification"]["interne"]:
+            if a.get("aspect"):
+                par_aspect.setdefault(_aspect_nu(a["aspect"]), []).append((e["headword"], ", ".join(a.get("cellules") or []) or None))
+    lies = {frozenset((e["headword"], e["nom_de"])) for e in entries if e.get("nom_de")}
+    out = {}
+    for groupe in par_aspect.values():
+        for h, _ in groupe:
+            for h2, c2 in groupe:
+                if h2 != h and frozenset((h, h2)) not in lies and (h2, c2) not in out.get(h, []):
+                    out.setdefault(h, []).append((h2, c2))
+    return out
+
+
 def _cell_designe(cat, hw, letter, info):
     """Ce que la cellule désigne, en quelques mots : « ce qui est dangereux »."""
     info = info or {}
@@ -122,6 +157,7 @@ def render_cells(text, item, hw):
 
 
 _ENTRIES_BY_HW = {}  # headword → entrée (héritage « est un »)
+_MEME_ASPECT = {}  # headword → [(autre, cellule)] : même aspect, sans lien nom_de
 _SAME_ASPECT = {}   # aspect normalisé → [(headword, cellules)]
 
 
@@ -794,6 +830,28 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                 )
                 html += '<div class="section-title">Fondateur de</div>\n'
                 html += f'<div class="fondateur-de">{links}</div>\n'
+            # Dérivation : « Nom de » (champ nom_de du nom) ; sur la fiche du verbe, « Nom », calculé à partir de nom_de
+            def _lien(h, cell=None):
+                c = f' ({cell})' if cell else ''
+                return f'<span class="tree-label tree-label--entry" data-entry="{h}">{_affiche(h)}{c}</span>'
+            if entry.get("nom_de") and entry["nom_de"] in _ENTRIES_BY_HW:
+                html += '<div class="section-title">Nom de</div>\n'
+                html += f'<div class="fondateur-de">{_lien(entry["nom_de"])}</div>\n'
+            noms = sorted(e["headword"] for e in _ENTRIES_BY_HW.values() if e.get("nom_de") == headword)
+            if noms:
+                html += '<div class="section-title">Nom</div>\n'
+                html += '<div class="fondateur-de">' + " · ".join(_lien(n, _cellules_nom(n)) for n in noms) + '</div>\n'
+            facon = entry.get("est_un")
+            if facon and not any(a.get("categorie") == "nom" for a in entry["signification"]["interne"]):
+                tete = max((h for h in _ENTRIES_BY_HW if facon == h or facon.startswith(h + " ")), key=len, default=None)
+                html += '<div class="section-title">Est une façon de</div>\n'
+                html += ('<div class="fondateur-de">' + (f'<span class="tree-label tree-label--entry" data-entry="{tete}">'
+                         f'{_affiche(tete)}{facon[len(tete):]}</span>' if tete else facon) + '</div>\n')
+            memes = _MEME_ASPECT.get(headword, [])
+            if memes:
+                html += '<div class="section-title">Même aspect</div>\n'
+                html += '<div class="fondateur-de">' + " · ".join(_lien(h, c) for h, c in memes) + '</div>\n'
+
 
             # Signification interne — chaque aspect avec ses fondateurs, critères, carré, arbre
             if entry["signification"]["interne"]:
@@ -854,8 +912,13 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                         html += '</details>\n'
                     html += '</div>\n'
 
-            # Héritage (« est un ») : l'aspect est lu dans l'entrée parente, jamais recopié
+            # Un verbe : « Est une façon de : FAIRE Y » (le premier mot renvoie à son entrée)
             parent = entry.get("est_un")
+            est_nom = any(a.get("categorie") == "nom" for a in entry["signification"]["interne"])
+            if parent and not est_nom:
+                parent = None                     # affiché en haut, sous « Fondateur de »
+
+            # Héritage (« est un ») : l'aspect est lu dans l'entrée parente, jamais recopié
             if parent:
                 pe = _ENTRIES_BY_HW.get(parent)
                 pa = (pe or {}).get("signification", {}).get("interne", [])
@@ -988,6 +1051,8 @@ def generate_html(entries, types_criteres, template):
     _HEADWORDS.update(e["headword"] for e in entries)
     _ENTRIES_BY_HW.clear()
     _ENTRIES_BY_HW.update({e["headword"]: e for e in entries})
+    _MEME_ASPECT.clear()
+    _MEME_ASPECT.update(_meme_aspect(entries))
     op_map = _build_operator_map(entries)
     aspect_index = _build_aspect_index(entries)
     fondateur_index = _build_fondateur_index(sorted_entries)

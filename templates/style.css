@@ -1911,3 +1911,4 @@ html, body {
 .cell-tip.cell-tip--long { white-space: normal; max-width: min(360px, calc(100vw - 32px)); }
 
 .heritage-note { font-size: 0.65rem; color: var(--fg-dim); font-style: italic; margin-top: 0.3rem; }
+

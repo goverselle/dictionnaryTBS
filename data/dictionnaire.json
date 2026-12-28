@@ -2026,7 +2026,26 @@
     "letter": "C",
     "template_syntaxique": "",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "X POUVOIR AVOIR W PT X PRENDRE Y",
+          "fondateur1": "POUVOIR AVOIR",
+          "fondateur2": "PRENDRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Il a choisi le train.",
+              "ea": "Il pouvait avoir le bus, pourtant il a pris le train."
+            }
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {}
+        }
+      ],
       "externe": [
         {
           "quasibloc": "X CHOISIR Y (NEG X PERDRE W)",
@@ -2043,7 +2062,38 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
+  },
+  {
+    "headword": "CHOIX",
+    "letter": "C",
+    "template_syntaxique": "",
+    "nom_de": "CHOISIR",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X POUVOIR AVOIR W PT X PRENDRE Y",
+          "fondateur1": "POUVOIR AVOIR",
+          "fondateur2": "PRENDRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29"
   },
   {
     "headword": "CHOSE",
@@ -2194,6 +2244,18 @@
       "externe": []
     },
     "updated": "2026-12-27"
+  },
+  {
+    "headword": "COMBATTRE",
+    "letter": "C",
+    "template_syntaxique": "",
+    "categorie": "verbe",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
   },
   {
     "headword": "COMMENCER",
@@ -3223,7 +3285,8 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE Y"
   },
   {
     "headword": "DISPARAÎTRE",
@@ -3448,7 +3511,8 @@
     },
     "nb": "Les deux fondateurs sont AVOIR : X AVOIR (passé) et Z AVOIR (présent). Le transfert de possession est au cœur du mot.",
     "template_syntaxique": "X DONNER Y À Z",
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
   },
   {
     "headword": "DOULEUR",
@@ -3623,7 +3687,26 @@
     "letter": "D",
     "template_syntaxique": "",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "X VOULOIR FAIRE Y DC X ALLER FAIRE Y",
+          "fondateur1": "VOULOIR FAIRE",
+          "fondateur2": "ALLER FAIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Il a décidé de partir.",
+              "ea": "Il veut partir, donc il va partir."
+            }
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {}
+        }
+      ],
       "externe": [
         {
           "quasibloc": "(X SAVOIR Y) X DÉCIDER",
@@ -3640,7 +3723,38 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
+  },
+  {
+    "headword": "DÉCISION",
+    "letter": "D",
+    "template_syntaxique": "",
+    "nom_de": "DÉCIDER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOULOIR FAIRE Y DC X ALLER FAIRE Y",
+          "fondateur1": "VOULOIR FAIRE",
+          "fondateur2": "ALLER FAIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29"
   },
   {
     "headword": "DÉCLARER",
@@ -6576,6 +6690,18 @@
     "updated": "2026-04-23"
   },
   {
+    "headword": "LIRE",
+    "letter": "L",
+    "template_syntaxique": "",
+    "categorie": "verbe",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
+  },
+  {
     "headword": "LIRE DANS LES PENSÉES",
     "letter": "L",
     "signification": {
@@ -7175,6 +7301,24 @@
               "remplie_par": "il"
             }
           }
+        },
+        {
+          "aspect": "PERF (X VIVRE) PT NEG X VIVRE",
+          "fondateur1": "VIVRE",
+          "fondateur2": "VIVRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
         }
       ],
       "externe": [
@@ -7193,7 +7337,8 @@
         }
       ]
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T16:30",
+    "nom_de": "MOURIR"
   },
   {
     "headword": "MORT NATURELLE",
@@ -8948,7 +9093,8 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE LA PREUVE DE W",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T16:30",
+    "nom_de": "PROUVER"
   },
   {
     "headword": "PRIX",
@@ -9719,6 +9865,36 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "REFUS",
+    "letter": "R",
+    "template_syntaxique": "",
+    "nom_de": "REFUSER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "Z PROPOSER Y À X PT NEG X ACCEPTER Y",
+          "fondateur1": "PROPOSER",
+          "fondateur2": "ACCEPTER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29"
+  },
+  {
     "headword": "REFUSER",
     "letter": "R",
     "signification": {
@@ -9755,8 +9931,9 @@
       "externe": []
     },
     "template_syntaxique": "X REFUSER Y",
-    "updated": "2026-12-27",
-    "nb": "Refuser lexicalise la face transgressive de Z PROPOSER Y À X DC X ACCEPTER Y. La doxa présupposée est : ce qui est proposé est accepté. Refuser dit le contraire : malgré la proposition, le sujet n'accepte pas. Le présupposé de refuser est qu'il y a eu proposition ou demande — on ne peut refuser que ce qui a été offert."
+    "updated": "2026-12-28T16:29",
+    "nb": "Refuser lexicalise la face transgressive de Z PROPOSER Y À X DC X ACCEPTER Y. La doxa présupposée est : ce qui est proposé est accepté. Refuser dit le contraire : malgré la proposition, le sujet n'accepte pas. Le présupposé de refuser est qu'il y a eu proposition ou demande — on ne peut refuser que ce qui a été offert.",
+    "est_un": "FAIRE"
   },
   {
     "headword": "REGARDER",
@@ -9891,7 +10068,7 @@
       ]
     },
     "nb": "",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28T16:29",
     "verification": {
       "titre": "24 paraphrases argumentatives",
       "texte": [
@@ -10179,7 +10356,8 @@
         "<b>Ce que montre la mesure.</b> L'aspect de l'entrée, PERF(Z DONNER Y À X) DC X DONNER Y À Z («&nbsp;Il m'a donné son vélo, donc je le lui donne&nbsp;»), arrive 2ᵉ (27), juste derrière sa variante avec DEVOIR («&nbsp;…, donc je dois le lui donner&nbsp;»&nbsp;: 32). Le premier transfert doit être accompli&nbsp;: Z AVOIR DONNÉ obtient 25 en moyenne, contre 16 pour Z DONNER, et X AVOIR PRIS 21 contre 12 pour X PRENDRE. Il doit aussi être vu du côté de celui qui a donné&nbsp;: avec X AVOIR REÇU ou X RECEVOIR, les scores tombent à 11 et 10. Comme second segment, DONNER l'emporte sur APPORTER.",
         "Calculs du 03/12/2026, CamemBERT-base et camembert-large, masque sur le participe."
       ]
-    }
+    },
+    "est_un": "DONNER Y"
   },
   {
     "headword": "RESPONSABLE",
@@ -10539,6 +10717,36 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "RÉPONSE",
+    "letter": "R",
+    "template_syntaxique": "",
+    "nom_de": "RÉPONDRE",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "Z POSER UNE QUESTION À X DC X DIRE *Y* À Z",
+          "fondateur1": "POSER UNE QUESTION",
+          "fondateur2": "DIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qu’on dit en répondant",
+              "remplie_par": "la réponse"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29"
+  },
+  {
     "headword": "RÉSILIENCE",
     "letter": "R",
     "paradoxal": false,
@@ -10864,6 +11072,36 @@
     "updated": "2026-12-28T11:38"
   },
   {
+    "headword": "SACRIFICE",
+    "letter": "S",
+    "template_syntaxique": "",
+    "nom_de": "SACRIFIER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "Z AVOIR BESOIN DE Y PT Z DONNER Y À X",
+          "fondateur1": "AVOIR BESOIN",
+          "fondateur2": "DONNER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29"
+  },
+  {
     "headword": "SACRIFIER",
     "letter": "S",
     "signification": {
@@ -10896,7 +11134,8 @@
       "externe": []
     },
     "template_syntaxique": "Z SACRIFIER Y POUR X",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE"
   },
   {
     "headword": "SATISFAIRE",
@@ -13444,6 +13683,18 @@
     "nb": "",
     "template_syntaxique": "X ÉCONOMISER",
     "updated": "2026-12-27"
+  },
+  {
+    "headword": "ÉCRIRE",
+    "letter": "É",
+    "template_syntaxique": "",
+    "categorie": "verbe",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "updated": "2026-12-28T16:29",
+    "est_un": "FAIRE Y"
   },
   {
     "headword": "ÉGAL",
