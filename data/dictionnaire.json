@@ -1361,7 +1361,13 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-25",
+    "formes": {
+      "présent": "a peur",
+      "passé composé": "a eu peur",
+      "subjonctif": "ait peur",
+      "infinitif": "avoir peur"
+    }
   },
   {
     "headword": "BANAL",
@@ -2063,7 +2069,13 @@
       ]
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "choisit",
+      "passé composé": "a choisi",
+      "subjonctif": "choisisse",
+      "infinitif": "choisir"
+    }
   },
   {
     "headword": "CHOIX",
@@ -2093,7 +2105,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29"
+    "updated": "2026-12-28T16:29",
+    "genre": "m"
   },
   {
     "headword": "CHOSE",
@@ -2255,7 +2268,13 @@
       "externe": []
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "combat",
+      "passé composé": "a combattu",
+      "subjonctif": "combatte",
+      "infinitif": "combattre"
+    }
   },
   {
     "headword": "COMMENCER",
@@ -3286,7 +3305,13 @@
       ]
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE Y"
+    "est_un": "FAIRE Y",
+    "formes": {
+      "présent": "dit",
+      "passé composé": "a dit",
+      "subjonctif": "dise",
+      "infinitif": "dire"
+    }
   },
   {
     "headword": "DISPARAÎTRE",
@@ -3724,7 +3749,13 @@
       ]
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "décide",
+      "passé composé": "a décidé",
+      "subjonctif": "décide",
+      "infinitif": "décider"
+    }
   },
   {
     "headword": "DÉCISION",
@@ -3754,7 +3785,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:48"
+    "updated": "2026-12-28T16:48",
+    "genre": "f"
   },
   {
     "headword": "DÉCLARER",
@@ -4861,7 +4893,13 @@
         }
       ]
     },
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-28T11:39",
+    "formes": {
+      "présent": "fait",
+      "passé composé": "a fait",
+      "subjonctif": "fasse",
+      "infinitif": "faire"
+    }
   },
   {
     "headword": "FAIRE ATTENTION",
@@ -5213,7 +5251,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T14:01"
+    "updated": "2026-12-28T14:01",
+    "genre": "m"
   },
   {
     "headword": "GOÛTER",
@@ -5614,7 +5653,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27T20:40"
+    "updated": "2026-12-27T20:40",
+    "genre": "m"
   },
   {
     "headword": "HORIZON",
@@ -6699,7 +6739,13 @@
       "externe": []
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "lit",
+      "passé composé": "a lu",
+      "subjonctif": "lise",
+      "infinitif": "lire"
+    }
   },
   {
     "headword": "LIRE DANS LES PENSÉES",
@@ -6781,7 +6827,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T15:26"
+    "updated": "2026-12-28T15:26",
+    "genre": "m"
   },
   {
     "headword": "LOUER",
@@ -7246,7 +7293,13 @@
         }
       ]
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-25",
+    "formes": {
+      "présent": "montre",
+      "passé composé": "a montré",
+      "subjonctif": "montre",
+      "infinitif": "montrer"
+    }
   },
   {
     "headword": "MORDRE",
@@ -9892,7 +9945,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29"
+    "updated": "2026-12-28T16:29",
+    "genre": "m"
   },
   {
     "headword": "REFUSER",
@@ -9933,7 +9987,13 @@
     "template_syntaxique": "X REFUSER Y",
     "updated": "2026-12-28T16:29",
     "nb": "Refuser lexicalise la face transgressive de Z PROPOSER Y À X DC X ACCEPTER Y. La doxa présupposée est : ce qui est proposé est accepté. Refuser dit le contraire : malgré la proposition, le sujet n'accepte pas. Le présupposé de refuser est qu'il y a eu proposition ou demande — on ne peut refuser que ce qui a été offert.",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "refuse",
+      "passé composé": "a refusé",
+      "subjonctif": "refuse",
+      "infinitif": "refuser"
+    }
   },
   {
     "headword": "REGARDER",
@@ -10744,7 +10804,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29"
+    "updated": "2026-12-28T16:29",
+    "genre": "f"
   },
   {
     "headword": "RÉSILIENCE",
@@ -11099,7 +11160,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T16:29"
+    "updated": "2026-12-28T16:29",
+    "genre": "m"
   },
   {
     "headword": "SACRIFIER",
@@ -11135,7 +11197,13 @@
     },
     "template_syntaxique": "Z SACRIFIER Y POUR X",
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE"
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "sacrifie",
+      "passé composé": "a sacrifié",
+      "subjonctif": "sacrifie",
+      "infinitif": "sacrifier"
+    }
   },
   {
     "headword": "SATISFAIRE",
@@ -11868,7 +11936,8 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T12:04"
+    "updated": "2026-12-28T12:04",
+    "genre": "m"
   },
   {
     "headword": "SOLUTION",
@@ -13694,7 +13763,13 @@
       "externe": []
     },
     "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE Y"
+    "est_un": "FAIRE Y",
+    "formes": {
+      "présent": "écrit",
+      "passé composé": "a écrit",
+      "subjonctif": "écrive",
+      "infinitif": "écrire"
+    }
   },
   {
     "headword": "ÉGAL",
