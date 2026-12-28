@@ -3805,6 +3805,37 @@
     "genre": "f"
   },
   {
+    "headword": "DÉCLARATION",
+    "letter": "D",
+    "template_syntaxique": "",
+    "nom_de": "DÉCLARER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X DIRE Y DC X FAIRE CONNAÎTRE Y",
+          "fondateur1": "DIRE",
+          "fondateur2": "FAIRE CONNAÎTRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T20:00",
+    "genre": "f"
+  },
+  {
     "headword": "DÉCLARER",
     "letter": "D",
     "template_syntaxique": "X DÉCLARER Y",
@@ -3837,8 +3868,15 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T20:00",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "déclare",
+      "imparfait": "déclarait",
+      "passé composé": "a déclaré",
+      "subjonctif": "déclare",
+      "infinitif": "déclarer"
+    }
   },
   {
     "headword": "DÉLICIEUX",
@@ -6293,6 +6331,37 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "INTERDICTION",
+    "letter": "I",
+    "template_syntaxique": "",
+    "nom_de": "INTERDIRE",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "VOULOIR PT NEG AVOIR LE DROIT",
+          "fondateur1": "VOULOIR",
+          "fondateur2": "AVOIR LE DROIT",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T20:00",
+    "genre": "f"
+  },
+  {
     "headword": "INTERDIRE",
     "letter": "I",
     "template_syntaxique": "Z INTERDIRE Y À X",
@@ -6315,8 +6384,15 @@
       "externe": []
     },
     "nb": "INTERDIRE est le converse de PERMETTRE (VOULOIR DC AVOIR LE DROIT). Exemple de l'aspect interne proposé par Claude, à valider.",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T20:00",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "interdit",
+      "imparfait": "interdisait",
+      "passé composé": "a interdit",
+      "subjonctif": "interdise",
+      "infinitif": "interdire"
+    }
   },
   {
     "headword": "INTERMINABLE",
@@ -8368,6 +8444,37 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "PARTAGE",
+    "letter": "P",
+    "template_syntaxique": "",
+    "nom_de": "PARTAGER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X AVOIR Y DC X DONNER Y À Z",
+          "fondateur1": "AVOIR",
+          "fondateur2": "DONNER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T20:00",
+    "genre": "m"
+  },
+  {
     "headword": "PARTAGER",
     "letter": "P",
     "signification": {
@@ -8414,8 +8521,15 @@
       ]
     },
     "template_syntaxique": "X PARTAGER Y AVEC Z",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T20:00",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "partage",
+      "imparfait": "partageait",
+      "passé composé": "a partagé",
+      "subjonctif": "partage",
+      "infinitif": "partager"
+    }
   },
   {
     "headword": "PASSER",
@@ -12534,6 +12648,37 @@
     "updated": "2026-12-28T11:38"
   },
   {
+    "headword": "TENTATIVE",
+    "letter": "T",
+    "template_syntaxique": "",
+    "nom_de": "TENTER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOULOIR AVOIR Y DC X ESSAYER Y",
+          "fondateur1": "VOULOIR AVOIR",
+          "fondateur2": "ESSAYER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-28T20:00",
+    "genre": "f"
+  },
+  {
     "headword": "TENTER",
     "letter": "T",
     "signification": {
@@ -12567,8 +12712,15 @@
     },
     "nb": "Dans d'autres langues, les mêmes paires : essayer/tenter, try/attempt, пробовать/пытаться.",
     "template_syntaxique": "X TENTER Y",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-28T20:00",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "tente",
+      "imparfait": "tentait",
+      "passé composé": "a tenté",
+      "subjonctif": "tente",
+      "infinitif": "tenter"
+    }
   },
   {
     "headword": "TERMINER",
