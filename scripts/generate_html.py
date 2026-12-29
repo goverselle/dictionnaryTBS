@@ -252,6 +252,36 @@ def _render_herite_precise(entry):
     return html
 
 
+def _facon_de_faire(verbe):
+    """MANGER est-il une façon de FAIRE ? (champ est_un, de proche en proche)"""
+    vus = set()
+    while verbe and verbe not in vus:
+        vus.add(verbe)
+        verbe = re.sub(r" [XYZW]$", "", _ENTRIES_BY_HW.get(verbe, {}).get("est_un") or "")
+        if verbe == "FAIRE":
+            return True
+    return False
+
+
+def _precisent(headword, quasibloc):
+    """Les mots qui précisent un quasi-bloc « A (X POUVOIR FAIRE W) » : [(mot, verbe ou None)].
+    Soit par héritage (herite_precise), soit parce que leur aspect est A DC X POUVOIR V, V façon de FAIRE (DENTS : MORDRE)."""
+    m = re.match(r"^([^()]+) \((X POUVOIR) FAIRE W\)$", quasibloc.replace("*", ""))
+    out = {}
+    for h, e in _ENTRIES_BY_HW.items():
+        for x in e.get("herite_precise") or []:
+            if x["de"] == headword and x["general"] == quasibloc:
+                out[h] = x.get("precise")
+        for a in e.get("signification", {}).get("interne", []) if m else []:
+            asp = a.get("aspect", "").replace("*", "")
+            debut = f"{m.group(1)} DC {m.group(2)} "
+            if h not in out and asp.startswith(debut):
+                v = re.sub(r"( (DE|À|AVEC|SUR|DANS))?( [XYZW])?$", "", asp[len(debut):])
+                if _facon_de_faire(v):
+                    out[h] = v
+    return sorted(out.items())
+
+
 def _entry_categories(entry):
     cats = []
     for item in entry.get("signification", {}).get("interne", []):
@@ -1007,10 +1037,11 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                         </div>\n'''
                     qb_norm = re.sub(r"\s+", " ", item["quasibloc"]).strip().lower()
                     sources = qb_source_index.get((headword, qb_norm), [])
-                    if sources:
+                    precisent = [(w, v) for w, v in _precisent(headword, item["quasibloc"]) if w not in sources]
+                    if sources or precisent:
                         links = " · ".join(
-                            f'<span class="tree-label tree-label--entry" data-entry="{w}">{w}</span>'
-                            for w in sources
+                            f'<span class="tree-label tree-label--entry" data-entry="{w}">{w}</span>' + (f' ({v})' if v else '')
+                            for w, v in [(w, None) for w in sources] + precisent
                         )
                         html += f'<div class="qb-source">Lexicalisé par : {links}</div>\n'
                     html += '</div>\n'
