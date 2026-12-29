@@ -3262,23 +3262,23 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X FAIRE PT NEG X AVOIR Y",
+          "aspect": "X VOULOIR FAIRE Y DC X DEVOIR FAIRE UN EFFORT",
           "exemples": [
             {
               "phrase": "C'est difficile à croire.",
-              "ea": "On fait l'effort, pourtant on n'arrive pas à croire."
+              "ea": "On veut le croire, donc on doit faire un effort."
             },
             {
               "phrase": "Un problème difficile.",
-              "ea": "On travaille dessus, pourtant on ne trouve pas la solution."
+              "ea": "On veut le résoudre, donc on doit faire un effort."
             }
           ],
-          "fondateur1": "FAIRE",
-          "fondateur2": "AVOIR",
+          "fondateur1": "VOULOIR FAIRE",
+          "fondateur2": "FAIRE UN EFFORT",
           "criteres": [
             {
-              "type": 5,
-              "texte": "Aspect transgressif du bloc FAIRE — AVOIR."
+              "type": 4,
+              "texte": "Négation : « ce n'est pas difficile » garde X VOULOIR FAIRE Y et donne X VOULOIR FAIRE Y PT NEG X DEVOIR FAIRE UN EFFORT, l'aspect de FACILE."
             }
           ],
           "square_value": null,
@@ -3312,7 +3312,7 @@
       ]
     },
     "template_syntaxique": "Y ÊTRE DIFFICILE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "DILEMME",
@@ -4699,23 +4699,23 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X FAIRE DC X AVOIR Y",
+          "aspect": "X VOULOIR FAIRE Y PT NEG X DEVOIR FAIRE UN EFFORT",
           "exemples": [
             {
               "phrase": "C'est facile à comprendre.",
-              "ea": "On fait l'effort, donc on comprend."
+              "ea": "On veut le comprendre, pourtant on n'est pas obligé de faire un effort."
             },
             {
               "phrase": "Un exercice facile.",
-              "ea": "On le fait, donc on réussit."
+              "ea": "On veut le faire, pourtant on n'est pas obligé de faire un effort."
             }
           ],
-          "fondateur1": "FAIRE",
-          "fondateur2": "AVOIR",
+          "fondateur1": "VOULOIR FAIRE",
+          "fondateur2": "FAIRE UN EFFORT",
           "criteres": [
             {
               "type": 4,
-              "texte": "Lien doxal entre faire et avoir : normalement, quand on fait, on obtient."
+              "texte": "Négation : « ce n'est pas facile » garde X VOULOIR FAIRE Y et donne X VOULOIR FAIRE Y DC X DEVOIR FAIRE UN EFFORT, l'aspect de DIFFICILE."
             }
           ],
           "square_value": null,
@@ -4735,7 +4735,7 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE FACILE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "FAIRE",
