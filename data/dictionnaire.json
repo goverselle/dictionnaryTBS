@@ -14157,10 +14157,23 @@
               "ea": "Il voit l'orage, pourtant l'orage ne doit pas arriver."
             }
           ]
+        },
+        {
+          "quasibloc": "(Y ÊTRE) X VOIR Y",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le livre est là, donc il le voit."
+            },
+            {
+              "phrase": "",
+              "ea": "Le livre n'est pas là, pourtant il le voit."
+            }
+          ]
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "formes": {
       "présent": "voit",
       "imparfait": "voyait",
@@ -14778,10 +14791,23 @@
               "ea": "Il n'a pas été là, pourtant il est là."
             }
           ]
+        },
+        {
+          "quasibloc": "Y ÊTRE (X VOIR Y)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le livre est là, donc il le voit."
+            },
+            {
+              "phrase": "",
+              "ea": "Le livre est là, pourtant il ne le voit pas."
+            }
+          ]
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "formes": {
       "présent": "est",
       "imparfait": "était",
