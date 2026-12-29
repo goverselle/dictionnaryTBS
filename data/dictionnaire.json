@@ -573,8 +573,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-29",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "appuie",
+      "imparfait": "appuyait",
+      "passé composé": "a appuyé",
+      "subjonctif": "appuie",
+      "infinitif": "appuyer"
+    }
   },
   {
     "headword": "ARGENT",
@@ -6900,8 +6907,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-29",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "joue",
+      "imparfait": "jouait",
+      "passé composé": "a joué",
+      "subjonctif": "joue",
+      "infinitif": "jouer"
+    }
   },
   {
     "headword": "JOUET",
@@ -7425,10 +7439,31 @@
     "template_syntaxique": "X MANGER Y",
     "signification": {
       "interne": [],
-      "externe": []
+      "externe": [
+        {
+          "quasibloc": "X MANGER Y (X GOÛTER Y)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il mange le gâteau, donc il le goûte."
+            },
+            {
+              "phrase": "",
+              "ea": "Il mange le gâteau, pourtant il ne le goûte pas."
+            }
+          ]
+        }
+      ]
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-29",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "mange",
+      "imparfait": "mangeait",
+      "passé composé": "a mangé",
+      "subjonctif": "mange",
+      "infinitif": "manger"
+    }
   },
   {
     "headword": "MARCHER",
@@ -12466,8 +12501,8 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
-    "est_un": "FAIRE",
+    "updated": "2026-12-29",
+    "est_un": "UTILISER",
     "formes": {
       "présent": "se sert",
       "imparfait": "se servait",
