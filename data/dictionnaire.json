@@ -2884,6 +2884,56 @@
     "est_un": "FAIRE"
   },
   {
+    "headword": "CURIEUX",
+    "letter": "C",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "NEG X SAVOIR Y PT X VOULOIR SAVOIR Y",
+          "exemples": [
+            {
+              "phrase": "Une fille curieuse.",
+              "ea": "Elle ne sait pas quelque chose, pourtant elle veut le savoir."
+            },
+            {
+              "phrase": "Un objet curieux.",
+              "ea": "Je ne sais pas quelque chose sur cet objet, pourtant je veux le savoir."
+            }
+          ],
+          "fondateur1": "SAVOIR",
+          "fondateur2": "VOULOIR SAVOIR",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X",
+            "Y"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui veut savoir",
+              "exemple": "une fille curieuse",
+              "remplie_par": "la fille"
+            },
+            "Y": {
+              "designe": "ce sur quoi on veut savoir quelque chose",
+              "exemple": "un objet curieux",
+              "remplie_par": "l'objet"
+            }
+          },
+          "priorite": [
+            "X",
+            "Y"
+          ]
+        }
+      ],
+      "externe": []
+    },
+    "nb": "Deux interprétations, selon que le nom remplit X ou Y : « une fille curieuse » est la fille qui veut savoir (X), ou la fille dont on voudrait savoir quelque chose (Y). X est prioritaire. Un nom inanimé ne peut pas être X : il remplit directement Y (« un objet curieux »), et il n'y a pas d'ambiguïté. Antéposé, « une curieuse fille » n'admet que la seconde interprétation.",
+    "template_syntaxique": "X ÊTRE CURIEUX DE Y",
+    "updated": "2026-12-29"
+  },
+  {
     "headword": "DANGER",
     "letter": "D",
     "template_syntaxique": "*Y* ÊTRE UN DANGER POUR X",
@@ -11911,7 +11961,8 @@
       "passé composé": "a su",
       "subjonctif": "sache",
       "infinitif": "savoir"
-    }
+    },
+    "objet_libre": true
   },
   {
     "headword": "SE FIER",
