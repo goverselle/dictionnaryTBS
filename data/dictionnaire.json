@@ -12815,51 +12815,6 @@
     "est_un": "FAIRE"
   },
   {
-    "headword": "SÛR",
-    "letter": "S",
-    "signification": {
-      "interne": [
-        {
-          "aspect": "Y ÊTRE POSSIBLE DC X SAVOIR Y",
-          "exemples": [
-            {
-              "phrase": "Pierre est sûr de l'honnêteté de Paul.",
-              "ea": "L'honnêteté de Paul est possible, donc Pierre le sait."
-            },
-            {
-              "phrase": "Je suis sûr qu'il viendra.",
-              "ea": "Sa venue est possible, donc je le sais."
-            }
-          ],
-          "fondateur1": "ÊTRE POSSIBLE",
-          "fondateur2": "SAVOIR",
-          "criteres": [
-            {
-              "type": 4,
-              "texte": "Lien doxal : quand quelque chose est possible et qu'on a les éléments, on sait."
-            }
-          ],
-          "square_value": null,
-          "categorie": "adjectif",
-          "cellules": [
-            "X"
-          ],
-          "cellules_exemples": {
-            "X": {
-              "designe": "celui qui est sûr",
-              "exemple": "Pierre est sûr de l'honnêteté de Paul",
-              "remplie_par": "Pierre"
-            }
-          }
-        }
-      ],
-      "externe": []
-    },
-    "nb": "SÛR et DOUTER partagent le même bloc POSSIBLE — SAVOIR : SÛR en est l'aspect normatif (DC), DOUTER en est l'aspect transgressif (PT).",
-    "template_syntaxique": "X ÊTRE SÛR DE Y",
-    "updated": "2026-12-27"
-  },
-  {
     "headword": "TEMPS",
     "letter": "T",
     "signification": {
