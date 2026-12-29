@@ -14161,7 +14161,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "NEG X DEVOIR FAIRE PT X FAIRE",
+          "aspect": "NEG X DEVOIR FAIRE Y PT X FAIRE Y",
           "exemples": [
             {
               "phrase": "Pierre est volontaire pour cette mission.",
@@ -14192,7 +14192,7 @@
       "externe": []
     },
     "template_syntaxique": "X ÊTRE VOLONTAIRE",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "VOULOIR",
