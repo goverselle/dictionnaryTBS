@@ -972,8 +972,15 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-29",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "avance",
+      "imparfait": "avançait",
+      "passé composé": "a avancé",
+      "subjonctif": "avance",
+      "infinitif": "avancer"
+    }
   },
   {
     "headword": "AVARE",
@@ -6938,12 +6945,23 @@
               "texte": "L'emploi du mot lent déclenche une recherche du processus. « Le temps passe, pourtant ça n'avance pas » — mais qu'est-ce qui n'avance pas ? On cherche le processus, quelque chose qui se déroule dans le temps et dans l'espace."
             }
           ],
-          "square_value": 1
+          "square_value": 1,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est lent",
+              "exemple": "des études lentes",
+              "remplie_par": "les études"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-10"
+    "updated": "2026-12-29"
   },
   {
     "headword": "LIBRE",
@@ -6961,13 +6979,34 @@
           "fondateur1": "VOULOIR FAIRE",
           "fondateur2": "POUVOIR FAIRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "X",
+            "Y"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui est libre",
+              "exemple": "un homme libre",
+              "remplie_par": "l'homme"
+            },
+            "Y": {
+              "designe": "ce qui est libre",
+              "exemple": "une chaise libre",
+              "remplie_par": "la chaise"
+            }
+          },
+          "priorite": [
+            "X",
+            "Y"
+          ]
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE LIBRE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-29"
   },
   {
     "headword": "LIRE",
@@ -8529,12 +8568,23 @@
           "fondateur1": "SUIVRE",
           "fondateur2": "NEG REJOINDRE",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est parallèle",
+              "exemple": "des parcours parallèles",
+              "remplie_par": "les parcours"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-28T11:38"
+    "updated": "2026-12-29"
   },
   {
     "headword": "PARANOÏAQUE",
@@ -8749,7 +8799,14 @@
         }
       ]
     },
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-29",
+    "formes": {
+      "présent": "passe",
+      "imparfait": "passait",
+      "passé composé": "est passé",
+      "subjonctif": "passe",
+      "infinitif": "passer"
+    }
   },
   {
     "headword": "PASSER SOUS SILENCE",
@@ -14324,12 +14381,23 @@
           "fondateur1": "PARTAGER",
           "fondateur2": "ÊTRE MÊME",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est égal",
+              "exemple": "des droits égaux",
+              "remplie_par": "les droits"
+            }
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-21"
+    "updated": "2026-12-29"
   },
   {
     "headword": "ÉLÉGANT",
