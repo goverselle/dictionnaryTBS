@@ -10143,7 +10143,18 @@
           "fondateur1": "ÊTRE MALADE",
           "fondateur2": "SE VOIR",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est psychosomatique",
+              "exemple": "un trouble psychosomatique",
+              "remplie_par": "le trouble"
+            }
+          }
         }
       ],
       "externe": []
