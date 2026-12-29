@@ -10129,7 +10129,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "NEG X ÊTRE MALADE PT X SE VOIR",
+          "aspect": "NEG X ÊTRE MALADE PT Y SE VOIR",
           "exemples": [
             {
               "phrase": "Ses douleurs sont psychosomatiques.",
@@ -10149,7 +10149,7 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE PSYCHOSOMATIQUE",
-    "updated": "2026-04-23"
+    "updated": "2026-12-29"
   },
   {
     "headword": "PÉRIR",
