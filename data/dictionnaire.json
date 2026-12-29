@@ -947,7 +947,7 @@
   {
     "headword": "AVANCER",
     "letter": "A",
-    "template_syntaxique": "",
+    "template_syntaxique": "X AVANCER VERS W",
     "signification": {
       "interne": [
         {
@@ -2098,7 +2098,7 @@
   {
     "headword": "CHOISIR",
     "letter": "C",
-    "template_syntaxique": "",
+    "template_syntaxique": "X CHOISIR Y",
     "signification": {
       "interne": [
         {
@@ -2136,7 +2136,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T16:29",
+    "updated": "2026-12-29",
     "est_un": "FAIRE",
     "formes": {
       "présent": "choisit",
@@ -2855,7 +2855,7 @@
   {
     "headword": "CUIRE",
     "letter": "C",
-    "template_syntaxique": "",
+    "template_syntaxique": "X CUIRE Y",
     "signification": {
       "interne": [
         {
@@ -2880,7 +2880,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T17:30",
+    "updated": "2026-12-29",
     "est_un": "FAIRE"
   },
   {
@@ -3818,7 +3818,7 @@
   {
     "headword": "DÉCIDER",
     "letter": "D",
-    "template_syntaxique": "",
+    "template_syntaxique": "X DÉCIDER DE Y",
     "signification": {
       "interne": [
         {
@@ -3856,7 +3856,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T16:29",
+    "updated": "2026-12-29",
     "est_un": "FAIRE",
     "formes": {
       "présent": "décide",
@@ -7241,7 +7241,7 @@
   {
     "headword": "MARCHER",
     "letter": "M",
-    "template_syntaxique": "",
+    "template_syntaxique": "X MARCHER",
     "signification": {
       "interne": [
         {
@@ -7280,7 +7280,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
+    "updated": "2026-12-29",
     "est_un": "FAIRE"
   },
   {
@@ -7770,7 +7770,7 @@
   {
     "headword": "MOURIR",
     "letter": "M",
-    "template_syntaxique": "",
+    "template_syntaxique": "X MOURIR",
     "signification": {
       "interne": [
         {
@@ -7866,7 +7866,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "formes": {
       "présent": "meurt",
       "imparfait": "mourait",
@@ -9718,7 +9718,7 @@
   {
     "headword": "PROFITER",
     "letter": "P",
-    "template_syntaxique": "",
+    "template_syntaxique": "X PROFITER DE Y",
     "signification": {
       "interne": [
         {
@@ -9743,7 +9743,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "PROFONDEUR",
@@ -12363,7 +12363,7 @@
   {
     "headword": "SEMBLER",
     "letter": "S",
-    "template_syntaxique": "",
+    "template_syntaxique": "Y SEMBLER W (À X)",
     "signification": {
       "interne": [
         {
@@ -12397,7 +12397,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "SENTIR",
@@ -13565,7 +13565,7 @@
   {
     "headword": "UNIR",
     "letter": "U",
-    "template_syntaxique": "",
+    "template_syntaxique": "X UNIR Y ET W",
     "signification": {
       "interne": [
         {
@@ -13604,7 +13604,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T17:30",
+    "updated": "2026-12-29",
     "est_un": "FAIRE"
   },
   {
