@@ -12256,7 +12256,7 @@
       "interne": [],
       "externe": [
         {
-          "quasibloc": "(NEG X ÊTRE MALADE) NEG X SE VOIR",
+          "quasibloc": "(NEG X ÊTRE MALADE) NEG Y SE VOIR",
           "exemples": [
             {
               "phrase": "",
@@ -12269,7 +12269,7 @@
           ]
         },
         {
-          "quasibloc": "(X ÊTRE MALADE) X SE VOIR",
+          "quasibloc": "(X ÊTRE MALADE) Y SE VOIR",
           "exemples": [
             {
               "phrase": "",
@@ -12283,7 +12283,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "formes": {
       "présent": "se voit",
       "imparfait": "se voyait",
