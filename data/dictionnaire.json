@@ -12343,6 +12343,25 @@
     "updated": "2026-12-27"
   },
   {
+    "headword": "SENTIR",
+    "letter": "S",
+    "template_syntaxique": "",
+    "categorie": "verbe",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "updated": "2026-12-29",
+    "est_un": "SE VOIR",
+    "formes": {
+      "présent": "sent",
+      "imparfait": "sentait",
+      "passé composé": "a senti",
+      "subjonctif": "sente",
+      "infinitif": "sentir"
+    }
+  },
+  {
     "headword": "SERVIR",
     "letter": "S",
     "signification": {
