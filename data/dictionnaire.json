@@ -4270,7 +4270,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "NEG X ÊTRE MALADE DC NEG X SE VOIR",
+          "aspect": "NEG X ÊTRE MALADE DC NEG Y SE VOIR",
           "exemples": [
             {
               "phrase": "Pierre est en bonne santé.",
@@ -4306,7 +4306,7 @@
       "externe": []
     },
     "template_syntaxique": "X ÊTRE EN BONNE SANTÉ",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "EN VAIN",
