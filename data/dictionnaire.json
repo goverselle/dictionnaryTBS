@@ -5316,11 +5316,11 @@
   {
     "headword": "FIABLE",
     "letter": "F",
-    "template_syntaxique": "Z ÊTRE FIABLE",
+    "template_syntaxique": "X ÊTRE FIABLE",
     "signification": {
       "interne": [
         {
-          "aspect": "Z DEVOIR FAIRE Y DC X SE FIER À Z",
+          "aspect": "X DEVOIR FAIRE Y DC Z SE FIER À X",
           "exemples": [
             {
               "phrase": "C'est une voiture fiable.",
@@ -5348,7 +5348,7 @@
             },
             {
               "type": 3,
-              "texte": "Deux candidats écartés. Par la réussite effective : un appareil fiable peut tomber en panne sans cesser d'être fiable, ce n'est donc pas qu'il fait mais qu'il doit faire. Par la solidité : la solidité est une propriété de la chose, la fiabilité un rapport entre elle et qui s'y remet — d'où la présence de X dans le conséquent, absent de l'antécédent."
+              "texte": "Deux candidats écartés. Par la réussite effective : un appareil fiable peut tomber en panne sans cesser d'être fiable, ce n'est donc pas qu'il fait mais qu'il doit faire. Par la solidité : la solidité est une propriété de la chose, la fiabilité un rapport entre elle et qui s'y remet — d'où la présence de Z dans le conséquent, absent de l'antécédent."
             },
             {
               "type": 7,
@@ -5358,10 +5358,10 @@
           "square_value": null,
           "categorie": "adjectif",
           "cellules": [
-            "Z"
+            "X"
           ],
           "cellules_exemples": {
-            "Z": {
+            "X": {
               "designe": "ce qui est fiable",
               "exemple": "une voiture fiable",
               "remplie_par": "la voiture"
@@ -5371,7 +5371,7 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   {
     "headword": "FONCTIONNER",
