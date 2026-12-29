@@ -13426,7 +13426,7 @@
   {
     "headword": "TÉMOIGNER",
     "letter": "T",
-    "template_syntaxique": "",
+    "template_syntaxique": "X TÉMOIGNER DE Y",
     "signification": {
       "interne": [
         {
@@ -13469,7 +13469,7 @@
   {
     "headword": "TÉMOIN",
     "letter": "T",
-    "template_syntaxique": "",
+    "template_syntaxique": "X ÊTRE TÉMOIN DE Y",
     "signification": {
       "interne": [
         {
