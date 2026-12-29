@@ -13287,6 +13287,45 @@
     "genre": "f"
   },
   {
+    "headword": "TENTANT",
+    "letter": "T",
+    "template_syntaxique": "Y ÊTRE TENTANT",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X VOULOIR AVOIR Y",
+          "exemples": [
+            {
+              "phrase": "Un gâteau tentant.",
+              "ea": "On voit le gâteau, donc on veut l'avoir."
+            },
+            {
+              "phrase": "Ce livre n'est pas tentant.",
+              "ea": "On voit le livre, pourtant on ne veut pas l'avoir."
+            }
+          ],
+          "fondateur1": "VOIR",
+          "fondateur2": "VOULOIR AVOIR",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est tentant",
+              "exemple": "un gâteau tentant",
+              "remplie_par": "le gâteau"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-29"
+  },
+  {
     "headword": "TENTER",
     "letter": "T",
     "signification": {
