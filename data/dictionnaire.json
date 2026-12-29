@@ -13393,6 +13393,115 @@
     "est_un": "FAIRE"
   },
   {
+    "headword": "TÉMOIGNAGE",
+    "letter": "T",
+    "template_syntaxique": "",
+    "nom_de": "TÉMOIGNER",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X DIRE Y",
+          "fondateur1": "VOIR",
+          "fondateur2": "DIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [],
+          "categorie": "nom",
+          "cellules": [
+            "BLOC"
+          ],
+          "cellules_exemples": {
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-29",
+    "genre": "m"
+  },
+  {
+    "headword": "TÉMOIGNER",
+    "letter": "T",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X DIRE Y",
+          "fondateur1": "VOIR",
+          "fondateur2": "DIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Pierre a témoigné.",
+              "ea": "Il l'a vu, donc il l'a dit."
+            }
+          ],
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui témoigne",
+              "exemple": "Pierre a témoigné",
+              "remplie_par": "Pierre"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-29",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "témoigne",
+      "imparfait": "témoignait",
+      "passé composé": "a témoigné",
+      "subjonctif": "témoigne",
+      "infinitif": "témoigner"
+    }
+  },
+  {
+    "headword": "TÉMOIN",
+    "letter": "T",
+    "template_syntaxique": "",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X DIRE Y",
+          "fondateur1": "VOIR",
+          "fondateur2": "DIRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un témoin a parlé.",
+              "ea": "Il l'a vu, donc il le dit."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "le témoin lui-même"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-29",
+    "est_un": "ÊTRE (NOM)",
+    "genre": "m"
+  },
+  {
     "headword": "UN",
     "letter": "U",
     "template_syntaxique": "",
