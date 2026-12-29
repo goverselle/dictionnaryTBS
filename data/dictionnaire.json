@@ -641,7 +641,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "l'argent"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "de l'argent",
+        "donc": "il peut acheter quelque chose",
+        "pourtant": "il ne peut rien acheter",
+        "quasibloc": "X AVOIR Y (X POUVOIR ACHETER W)",
+        "precise": "ACHETER"
+      }
+    ]
   },
   {
     "headword": "ARRIVER",
@@ -1204,7 +1215,18 @@
               "phrase": "",
               "ea": "Il a une voiture, pourtant il ne peut pas faire le trajet."
             }
-          ]
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que désigne le nom",
+              "exemple": "il a une voiture",
+              "remplie_par": "une voiture"
+            }
+          }
         },
         {
           "quasibloc": "X AVOIR Y (Y DEVOIR FAIRE)",
@@ -1378,7 +1400,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "formes": {
       "présent": "a",
       "imparfait": "avait",
@@ -1828,7 +1850,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le bouton"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un bouton",
+        "donc": "il peut appuyer dessus",
+        "pourtant": "il ne peut pas appuyer dessus",
+        "quasibloc": "X AVOIR Y (X POUVOIR APPUYER Y)",
+        "precise": "APPUYER"
+      }
+    ]
   },
   {
     "headword": "CAHIER",
@@ -1868,7 +1901,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le cahier"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un cahier",
+        "donc": "il peut écrire dedans",
+        "pourtant": "il ne peut pas écrire dedans",
+        "quasibloc": "X AVOIR Y (X POUVOIR ÉCRIRE DANS Y)",
+        "precise": "ÉCRIRE"
+      }
+    ]
   },
   {
     "headword": "CAUSER",
@@ -5772,7 +5816,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le gâteau"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un gâteau",
+        "donc": "il peut le manger",
+        "pourtant": "il ne peut pas le manger",
+        "quasibloc": "X AVOIR Y (X POUVOIR MANGER Y)",
+        "precise": "MANGER"
+      }
+    ]
   },
   {
     "headword": "GÉNÉREUX",
@@ -6474,7 +6529,16 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "l'instrument"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un instrument",
+        "donc": "il peut faire quelque chose",
+        "pourtant": "il ne peut rien faire"
+      }
+    ]
   },
   {
     "headword": "INTACT",
@@ -6877,7 +6941,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le jouet"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un jouet",
+        "donc": "il peut jouer avec",
+        "pourtant": "il ne peut pas jouer avec",
+        "quasibloc": "X AVOIR Y (X POUVOIR JOUER AVEC Y)",
+        "precise": "JOUER"
+      }
+    ]
   },
   {
     "headword": "JOUIR",
@@ -7210,7 +7285,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le livre"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un livre",
+        "donc": "il peut le lire",
+        "pourtant": "il ne peut pas le lire",
+        "quasibloc": "X AVOIR Y (X POUVOIR LIRE Y)",
+        "precise": "LIRE"
+      }
+    ]
   },
   {
     "headword": "LOUER",
@@ -7874,8 +7960,19 @@
       "externe": []
     },
     "template_syntaxique": "X AVOIR LE MOT Y",
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un mot",
+        "donc": "il peut le dire",
+        "pourtant": "il ne peut pas le dire",
+        "quasibloc": "X AVOIR Y (X POUVOIR DIRE Y)",
+        "precise": "DIRE"
+      }
+    ]
   },
   {
     "headword": "MOURIR",
@@ -8196,7 +8293,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "la nourriture"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "de la nourriture",
+        "donc": "il peut la manger",
+        "pourtant": "il ne peut pas la manger",
+        "quasibloc": "X AVOIR Y (X POUVOIR MANGER Y)",
+        "precise": "MANGER"
+      }
+    ]
   },
   {
     "headword": "NOUVEAU",
@@ -9374,7 +9482,18 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "la pomme"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "une pomme",
+        "donc": "il peut la manger",
+        "pourtant": "il ne peut pas la manger",
+        "quasibloc": "X AVOIR Y (X POUVOIR MANGER Y)",
+        "precise": "MANGER"
+      }
+    ]
   },
   {
     "headword": "PORTE",
@@ -9414,7 +9533,16 @@
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "la porte"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "une porte",
+        "donc": "il peut faire quelque chose",
+        "pourtant": "il ne peut rien faire"
+      }
+    ]
   },
   {
     "headword": "POSER UNE QUESTION",

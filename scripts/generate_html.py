@@ -229,6 +229,29 @@ def _render_qb_herite(entry):
     return html
 
 
+def _render_herite_precise(entry):
+    """Quasi-bloc hérité et précisé par le nom : X AVOIR Y (X POUVOIR FAIRE W) → X AVOIR Y (X POUVOIR MANGER Y).
+    Champ herite_precise : [{de, general, quasibloc?, precise?, nom, donc, pourtant}] ; sans quasibloc, la formule générale."""
+    html = ""
+    for h in entry.get("herite_precise") or []:
+        parent, nom = h["de"], h["nom"]
+        q = next((q for q in _ENTRIES_BY_HW.get(parent, {}).get("signification", {}).get("externe", [])
+                  if q["quasibloc"] == h["general"]), None)
+        if not q:                         # le parent n'a plus ce quasi-bloc : rien à hériter
+            continue
+        item = {"categorie": "nom", "cellules": ["Y"], "cellules_exemples": {"Y": {
+            "designe": f"ce que désigne « {_affiche(entry['headword'])} »", "exemple": f"quelqu'un a {nom}", "remplie_par": nom}}}
+        precise = f' · précisé : FAIRE → {h["precise"]}' if h.get("precise") else ""
+        html += ('<div class="section-title">Quasi-bloc hérité</div>\n<div class="quasibloc">\n'
+                 f'<div class="fondateurs">Hérité de : <span class="tree-label tree-label--entry" '
+                 f'data-entry="{parent}">{_affiche(parent)}</span>{precise}</div>\n'
+                 f'<div class="formula">{render_cells(h.get("quasibloc") or h["general"], item, entry["headword"])}</div>\n')
+        for ea in (f"Quelqu'un a {nom}, donc {h['donc']}.", f"Quelqu'un a {nom}, pourtant {h['pourtant']}."):
+            html += f'<div class="exemple"><span class="ea">{ea}</span></div>\n'
+        html += '</div>\n'
+    return html
+
+
 def _entry_categories(entry):
     cats = []
     for item in entry.get("signification", {}).get("interne", []):
@@ -964,6 +987,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
 
             # Quasi-bloc hérité (noms qu'on peut voir) : lu dans l'entrée parente, jamais recopié
             html += _render_qb_herite(entry)
+            html += _render_herite_precise(entry)
 
             # Signification externe
             if entry["signification"]["externe"]:
