@@ -200,6 +200,35 @@ def render_aspect_formula(item, hw):
     return f'<div class="formula"{same}>{inner}</div>'
 
 
+def _render_qb_herite(entry):
+    """« Quasi-bloc hérité » : le nom remplit le Y du quasi-bloc de son parent
+    (champ herite_quasibloc = {"de": "ÊTRE", "nom": "le livre"})."""
+    h = entry.get("herite_quasibloc")
+    if not h:
+        return ""
+    parent, nom = h["de"], h["nom"]
+    qbs = [q for q in _ENTRIES_BY_HW.get(parent, {}).get("signification", {}).get("externe", [])
+           if q.get("categorie") == "nom" and q.get("cellules")]
+    if nom.startswith("les "):
+        pron, verbe = "les", "existent"
+    else:
+        feminin = nom.startswith("la ") or (nom.startswith("l'") and entry.get("genre") == "f")
+        pron, verbe = ("la" if feminin else "le"), "existe"
+    sujet = nom[0].upper() + nom[1:]
+    html = ""
+    for q in qbs:
+        item = {**q, "cellules_exemples": {c: {"designe": f"ce que désigne « {nom.split(' ')[-1].split(chr(39))[-1]} »",
+                                               "exemple": f"{nom} {verbe}", "remplie_par": nom} for c in q["cellules"]}}
+        html += ('<div class="section-title">Quasi-bloc hérité</div>\n<div class="quasibloc">\n'
+                 f'<div class="fondateurs">Hérité de : <span class="tree-label tree-label--entry" '
+                 f'data-entry="{parent}">{_affiche(parent)}</span></div>\n'
+                 f'<div class="formula">{render_cells(q["quasibloc"], item, entry["headword"])}</div>\n')
+        for ea in (f"{sujet} {verbe}, donc on {pron} voit.", f"{sujet} {verbe}, pourtant on ne {pron} voit pas."):
+            html += f'<div class="exemple"><span class="ea">{ea}</span></div>\n'
+        html += '</div>\n'
+    return html
+
+
 def _entry_categories(entry):
     cats = []
     for item in entry.get("signification", {}).get("interne", []):
@@ -932,6 +961,9 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                 else:
                     html += f'<div class="heritage-note">{parent} n’a pas d’aspect : à compléter.</div>\n'
                 html += '</div></div>\n'
+
+            # Quasi-bloc hérité (noms qu'on peut voir) : lu dans l'entrée parente, jamais recopié
+            html += _render_qb_herite(entry)
 
             # Signification externe
             if entry["signification"]["externe"]:

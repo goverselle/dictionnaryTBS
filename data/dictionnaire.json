@@ -636,8 +636,12 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'argent"
+    }
   },
   {
     "headword": "ARRIVER",
@@ -741,8 +745,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'astre"
+    }
   },
   {
     "headword": "ASYMPTOMATIQUE",
@@ -1815,8 +1823,12 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN BOUTON",
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le bouton"
+    }
   },
   {
     "headword": "CAHIER",
@@ -1851,8 +1863,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le cahier"
+    }
   },
   {
     "headword": "CAUSER",
@@ -2211,8 +2227,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "f"
+    "updated": "2026-12-29",
+    "genre": "f",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la chose"
+    }
   },
   {
     "headword": "CIRCONSTANCE",
@@ -3082,7 +3102,11 @@
       "externe": []
     },
     "template_syntaxique": "X AVOIR DES DENTS",
-    "updated": "2026-04-23"
+    "updated": "2026-12-29",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "les dents"
+    }
   },
   {
     "headword": "DEVENIR",
@@ -5494,8 +5518,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T14:01",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le geste"
+    }
   },
   {
     "headword": "GOÛTER",
@@ -5738,9 +5766,13 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "herite": "NOURRITURE",
-    "genre": "m"
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le gâteau"
+    }
   },
   {
     "headword": "GÉNÉREUX",
@@ -5906,8 +5938,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-27T20:40",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'homme"
+    }
   },
   {
     "headword": "HORIZON",
@@ -5935,7 +5971,11 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE À L'HORIZON",
-    "updated": "2026-04-23"
+    "updated": "2026-12-29",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'horizon"
+    }
   },
   {
     "headword": "HUMAIN",
@@ -6429,8 +6469,12 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN INSTRUMENT",
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'instrument"
+    }
   },
   {
     "headword": "INTACT",
@@ -6828,8 +6872,12 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UN JOUET",
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le jouet"
+    }
   },
   {
     "headword": "JOUIR",
@@ -7157,8 +7205,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T15:26",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le livre"
+    }
   },
   {
     "headword": "LOUER",
@@ -7228,7 +7280,11 @@
     },
     "nb": "MAIN renvoie à l'action concrète, au travail, au faire. Le sens de l'aide émotionnelle n'appartient pas à MAIN mais aux expressions lexicalisées (tendre la main, main sur l'épaule). « Quand je suis triste, elle est une main » n'évoque pas la consolation mais l'accomplissement de tâches. « Avoir la main sur quelque chose » (avoir accès, donc pouvoir intervenir), « prêter la main » (aider à faire) exploitent cet aspect.",
     "template_syntaxique": "X AVOIR UNE MAIN",
-    "updated": "2026-04-23"
+    "updated": "2026-12-29",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la main"
+    }
   },
   {
     "headword": "MAL",
@@ -7470,8 +7526,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "f"
+    "updated": "2026-12-29",
+    "genre": "f",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la mer"
+    }
   },
   {
     "headword": "MESQUIN",
@@ -8131,8 +8191,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "f"
+    "updated": "2026-12-29",
+    "genre": "f",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la nourriture"
+    }
   },
   {
     "headword": "NOUVEAU",
@@ -9304,9 +9368,13 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-29",
     "herite": "NOURRITURE",
-    "genre": "f"
+    "genre": "f",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la pomme"
+    }
   },
   {
     "headword": "PORTE",
@@ -9341,8 +9409,12 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE UNE PORTE",
-    "updated": "2026-12-28T23:45",
-    "genre": "f"
+    "updated": "2026-12-29",
+    "genre": "f",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la porte"
+    }
   },
   {
     "headword": "POSER UNE QUESTION",
@@ -12532,8 +12604,12 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T12:04",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le soldat"
+    }
   },
   {
     "headword": "SOLUTION",
@@ -12815,8 +12891,12 @@
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE EN SURFACE",
-    "updated": "2026-12-28T11:38",
-    "nb": "Surface lexicalise le bloc normatif Z NEG CACHER Y DC X VOIR Y. Ce qui n'est pas caché est vu. Le converse (Z CACHER Y DC NEG X VOIR Y) correspond à la profondeur : ce qui est caché n'est pas vu. Surface présuppose l'existence d'une profondeur — il n'y a de surface que là où quelque chose pourrait être enfoui."
+    "updated": "2026-12-29",
+    "nb": "Surface lexicalise le bloc normatif Z NEG CACHER Y DC X VOIR Y. Ce qui n'est pas caché est vu. Le converse (Z CACHER Y DC NEG X VOIR Y) correspond à la profondeur : ce qui est caché n'est pas vu. Surface présuppose l'existence d'une profondeur — il n'y a de surface que là où quelque chose pourrait être enfoui.",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "la surface"
+    }
   },
   {
     "headword": "SURVENIR",
@@ -13550,7 +13630,11 @@
     },
     "updated": "2026-12-29",
     "est_un": "ÊTRE (NOM)",
-    "genre": "m"
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le témoin"
+    }
   },
   {
     "headword": "UN",
@@ -13935,7 +14019,11 @@
       ],
       "externe": []
     },
-    "updated": "2026-10-23"
+    "updated": "2026-12-29",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le verglas"
+    }
   },
   {
     "headword": "VIEILLOT",
@@ -14848,7 +14936,11 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-29",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "l'être"
+    }
   }
 ]
