@@ -939,7 +939,10 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                 for qb_idx, item in enumerate(entry["signification"]["externe"], 1):
                     html += f'<div class="qb-num">Quasi-bloc {qb_idx}</div>\n'
                     html += '<div class="quasibloc">\n'
-                    html += f'<div class="formula">{colorize_formula(item["quasibloc"])}</div>\n'
+                    # Un quasi-bloc qui déclare ses cellules les encadre comme un aspect interne
+                    formule = (render_cells(item["quasibloc"], item, headword) if item.get("cellules")
+                               else colorize_formula(item["quasibloc"]))
+                    html += f'<div class="formula">{formule}</div>\n'
                     for ex in item["exemples"]:
                         phrase = f'<span class="phrase">{ex["phrase"]}</span>' if ex.get("phrase") else ""
                         html += f'''<div class="exemple">

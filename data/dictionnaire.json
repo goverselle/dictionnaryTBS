@@ -14157,19 +14157,6 @@
               "ea": "Il voit l'orage, pourtant l'orage ne doit pas arriver."
             }
           ]
-        },
-        {
-          "quasibloc": "(Y ÊTRE) X VOIR Y",
-          "exemples": [
-            {
-              "phrase": "",
-              "ea": "Le livre est là, donc il le voit."
-            },
-            {
-              "phrase": "",
-              "ea": "Le livre n'est pas là, pourtant il le voit."
-            }
-          ]
         }
       ]
     },
@@ -14793,17 +14780,28 @@
           ]
         },
         {
-          "quasibloc": "Y ÊTRE (X VOIR Y)",
+          "quasibloc": "*Y* ÊTRE (X VOIR *Y*)",
           "exemples": [
             {
               "phrase": "",
-              "ea": "Le livre est là, donc il le voit."
+              "ea": "Le livre existe, donc on le voit."
             },
             {
               "phrase": "",
-              "ea": "Le livre est là, pourtant il ne le voit pas."
+              "ea": "Le livre existe, pourtant on ne le voit pas."
             }
-          ]
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que désigne le nom",
+              "exemple": "le livre existe",
+              "remplie_par": "le livre"
+            }
+          }
         }
       ]
     },
