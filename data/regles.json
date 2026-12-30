@@ -71,6 +71,19 @@
           "regle": "Un verbe est une façon de *faire* si *faire* peut le **reprendre**.",
           "erreur": "*dire* était noté comme une façon de *faire*. Or *faire* ne reprend pas *dire*.",
           "correction": "Le lien est retiré. *apprendre* le garde : « Il voulait apprendre le russe, et il l’a fait. »"
+        },
+        {
+          "regle": "Pourtant, *dire* peut **mener à** *faire*. Ce n’est pas une façon de *faire* : c’est un quasi-bloc, et il y en a deux.",
+          "exemples": [
+            [
+              "Ordonner",
+              "l’un dit, l’autre fait. `Z DIRE Y À X (X FAIRE Y)` : « Elle lui dit de le faire, donc il le fait. »"
+            ],
+            [
+              "Faire en disant",
+              "on dit quelque chose, et par là on fait quelque chose. `X DIRE Y (X FAIRE W)` : « Il dit “je le promets”, donc il fait une promesse. »"
+            ]
+          ]
         }
       ]
     }

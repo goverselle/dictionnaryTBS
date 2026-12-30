@@ -1120,6 +1120,8 @@ def generate_regles():
                 h += f'<p class="regle-erreur"><span class="regle-etiquette">Erreur</span>{txt(x["erreur"])}</p>\n'
             if x.get("correction"):
                 h += f'<p class="regle-correction"><span class="regle-etiquette">{"Correction" if x.get("erreur") else "Exemple"}</span>{txt(x["correction"])}</p>\n'
+            for nom, x_txt in x.get("exemples", []):
+                h += f'<p class="regle-correction"><span class="regle-etiquette">{nom}</span>{txt(x_txt)}</p>\n'
         ex = note.get("exemple")
         if ex:
             h += f'<div class="section-title">{txt(ex["titre"])}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
