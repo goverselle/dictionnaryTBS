@@ -1113,9 +1113,9 @@ def generate_regles():
         if x.get("correction"):
             h += f'<p class="regle-correction"><span class="regle-etiquette">{"Correction" if x.get("erreur") else "Exemple"}</span>{txt(x["correction"])}</p>\n'
     ex = r["exemple"]
-    h += f'<div class="section-title">{ex["titre"]}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
+    h += f'<div class="section-title">{txt(ex["titre"])}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
     for mot, t in ex["etapes"]:
-        h += f'<li><a href="#{mot}">{mot}</a> : {txt(t)}</li>\n'
+        h += f'<li><a href="#{mot}"><em>{mot.lower()}</em></a> : {txt(t)}</li>\n'
     return h + f'</ol>\n<p>{txt(ex["resultat"])}</p>\n</div>\n'
 
 
