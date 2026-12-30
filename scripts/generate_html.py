@@ -262,14 +262,13 @@ def _render_herite_precise(entry):
         if not q:                         # le parent n'a plus ce quasi-bloc : rien à hériter
             continue
         item = {"categorie": "nom", "cellules": ["Y"], "cellules_exemples": {"Y": {
-            "designe": f"ce que désigne « {_affiche(entry['headword'])} »", "exemple": f"{h['donc']}" if h.get("avant") else f"quelqu'un a {nom}", "remplie_par": nom}}}
-        avant = h.get("avant") or f"Quelqu'un a {nom}"
+            "designe": f"ce que désigne « {_affiche(entry['headword'])} »", "exemple": f"quelqu'un a {nom}", "remplie_par": nom}}}
         precise = f' · précisé : FAIRE → {h["precise"]}' if h.get("precise") else ""
         html += ('<div class="section-title">Quasi-bloc hérité</div>\n<div class="quasibloc">\n'
                  f'<div class="fondateurs">Hérité de : <span class="tree-label tree-label--entry" '
                  f'data-entry="{parent}">{_affiche(parent)}</span>{precise}</div>\n'
                  f'<div class="formula">{render_cells(h.get("quasibloc") or h["general"], item, entry["headword"])}</div>\n')
-        for ea in (f"{avant}, donc {h['donc']}.", f"{avant}, pourtant {h['pourtant']}."):
+        for ea in (f"Quelqu'un a {nom}, donc {h['donc']}.", f"Quelqu'un a {nom}, pourtant {h['pourtant']}."):
             html += f'<div class="exemple"><span class="ea">{ea}</span></div>\n'
         html += '</div>\n'
     return html

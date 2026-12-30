@@ -4573,7 +4573,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X FAIRE *Y* PT NEG *Y* ÊTRE BON",
+          "aspect": "X FAIRE Y PT NEG Y ÊTRE BON",
           "exemples": [
             {
               "phrase": "C'est une erreur de calcul.",
@@ -4586,21 +4586,21 @@
           "square_value": null,
           "categorie": "nom",
           "cellules": [
-            "Y"
+            "BLOC"
           ],
           "cellules_exemples": {
-            "Y": {
-              "designe": "ce que nomme « erreur »",
-              "exemple": "ce calcul est une erreur",
-              "remplie_par": "ce calcul"
+            "BLOC": {
+              "designe": "toute la situation",
+              "remplie_par": "toute la situation"
             }
           }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-28T23:45",
-    "genre": "f"
+    "updated": "2026-12-30",
+    "genre": "f",
+    "nom_de": "SE TROMPER"
   },
   {
     "headword": "ESPÉRER",
@@ -10129,17 +10129,7 @@
     "nb": "PRIX et COÛTER ont le même aspect différencié par l'application : Y (ce qui coûte), W (le prix).",
     "template_syntaxique": "W ÊTRE LE PRIX DE Y",
     "updated": "2026-12-30",
-    "genre": "m",
-    "herite_precise": [
-      {
-        "de": "FAIRE UN EFFORT",
-        "general": "X FAIRE UN EFFORT (X ATTEINDRE Y)",
-        "nom": "le prix",
-        "avant": "Quelqu'un fait un effort",
-        "donc": "il atteint le prix",
-        "pourtant": "il n'atteint pas le prix"
-      }
-    ]
+    "genre": "m"
   },
   {
     "headword": "PROBABLE",
@@ -12951,12 +12941,24 @@
           "fondateur1": "CROIRE",
           "fondateur2": "ÊTRE VRAI",
           "criteres": [],
-          "square_value": null
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {}
         }
       ],
       "externe": []
     },
-    "updated": "2026-06-15"
+    "updated": "2026-12-30",
+    "formes": {
+      "présent": "se trompe",
+      "imparfait": "se trompait",
+      "passé composé": "s'est trompé",
+      "subjonctif": "se trompe",
+      "infinitif": "se tromper"
+    }
   },
   {
     "headword": "SE VOIR",
