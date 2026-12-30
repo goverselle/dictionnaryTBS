@@ -540,6 +540,45 @@
     }
   },
   {
+    "headword": "APPÉTISSANT",
+    "letter": "A",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X VOULOIR MANGER Y",
+          "exemples": [
+            {
+              "phrase": "Un gâteau appétissant.",
+              "ea": "On voit le gâteau, donc on veut le manger."
+            },
+            {
+              "phrase": "Ce gâteau n'est pas appétissant.",
+              "ea": "On voit le gâteau, pourtant on ne veut pas le manger."
+            }
+          ],
+          "fondateur1": "VOIR",
+          "fondateur2": "VOULOIR MANGER",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est appétissant",
+              "exemple": "un gâteau appétissant",
+              "remplie_par": "le gâteau"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "template_syntaxique": "Y ÊTRE APPÉTISSANT",
+    "updated": "2026-12-30"
+  },
+  {
     "headword": "ARGENT",
     "letter": "A",
     "template_syntaxique": "",
@@ -6949,6 +6988,45 @@
     "updated": "2026-12-25"
   },
   {
+    "headword": "LAID",
+    "letter": "L",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC NEG X AIMER Y",
+          "exemples": [
+            {
+              "phrase": "Une porte laide.",
+              "ea": "On voit la porte, donc on ne l'aime pas."
+            },
+            {
+              "phrase": "Cette porte n'est pas laide.",
+              "ea": "On voit la porte, pourtant on l'aime."
+            }
+          ],
+          "fondateur1": "VOIR",
+          "fondateur2": "AIMER",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est laid",
+              "exemple": "une porte laide",
+              "remplie_par": "la porte"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "template_syntaxique": "Y ÊTRE LAID",
+    "updated": "2026-12-30"
+  },
+  {
     "headword": "LANGUE",
     "letter": "L",
     "signification": {
@@ -11086,6 +11164,45 @@
       "subjonctif": "rende",
       "infinitif": "rendre"
     }
+  },
+  {
+    "headword": "REPOUSSANT",
+    "letter": "R",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "X VOIR Y DC X VOULOIR S'ÉLOIGNER DE Y",
+          "exemples": [
+            {
+              "phrase": "Un homme repoussant.",
+              "ea": "On voit cet homme, donc on veut s'éloigner de lui."
+            },
+            {
+              "phrase": "Cet homme n'est pas repoussant.",
+              "ea": "On voit cet homme, pourtant on ne veut pas s'éloigner de lui."
+            }
+          ],
+          "fondateur1": "VOIR",
+          "fondateur2": "VOULOIR S'ÉLOIGNER",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "adjectif",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce qui est repoussant",
+              "exemple": "un homme repoussant",
+              "remplie_par": "l'homme"
+            }
+          }
+        }
+      ],
+      "externe": []
+    },
+    "template_syntaxique": "Y ÊTRE REPOUSSANT",
+    "updated": "2026-12-30"
   },
   {
     "headword": "RESPONSABLE",
