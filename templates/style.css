@@ -1927,3 +1927,8 @@ html, body {
 .regle-etiquette::after { content: '\00a0: '; }
 .regles a { color: inherit; }
 .regle-etapes { margin: 0 0 0.8rem 1.5rem; padding: 0; line-height: 1.6; }
+.regle-note { margin: 0 0 0.8rem; }
+.regle-note > summary { cursor: pointer; font-size: 1.3em; font-weight: 700; list-style: none; margin-bottom: 0.6rem; }
+.regle-note > summary::-webkit-details-marker { display: none; }
+.regle-note > summary::before { content: '▸\00a0'; }
+.regle-note[open] > summary::before { content: '▾\00a0'; }

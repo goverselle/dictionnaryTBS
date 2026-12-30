@@ -1087,7 +1087,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
 
 
 def generate_regles():
-    """Page « Règles d'analyse » (data/regles.json) : une entrée à part, ouverte par #règles."""
+    """Page « Règles d'analyse » (data/regles.json), une note par analyse : une entrée à part, ouverte par #règles."""
     path = DATA_DIR / "regles.json"
     if not path.exists():
         return ""
@@ -1105,18 +1105,23 @@ def generate_regles():
                 out.append(re.sub(r"\*([^*]+)\*", r"<em>\1</em>", part))
         return "".join(out)
 
-    h = f'<div class="entry regles" id="entry-règles">\n<h2 class="headword">{r["titre"]}</h2>\n<p>{txt(r["intro"])}</p>\n'
-    for i, x in enumerate(r["regles"], 1):
-        h += f'<div class="section-title">Règle {i}</div>\n<p class="regle-texte">{txt(x["regle"])}</p>\n'
-        if x.get("erreur"):
-            h += f'<p class="regle-erreur"><span class="regle-etiquette">Erreur</span>{txt(x["erreur"])}</p>\n'
-        if x.get("correction"):
-            h += f'<p class="regle-correction"><span class="regle-etiquette">{"Correction" if x.get("erreur") else "Exemple"}</span>{txt(x["correction"])}</p>\n'
-    ex = r["exemple"]
-    h += f'<div class="section-title">{txt(ex["titre"])}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
-    for mot, t in ex["etapes"]:
-        h += f'<li><a href="#{mot}"><em>{mot.lower()}</em></a> : {txt(t)}</li>\n'
-    return h + f'</ol>\n<p>{txt(ex["resultat"])}</p>\n</div>\n'
+    h = f'<div class="entry regles" id="entry-règles">\n<h2 class="headword">{r["titre"]}</h2>\n'
+    for note in r["notes"]:                     # une note par analyse, repliée au départ
+        h += f'<details class="regle-note">\n<summary>{txt(note["titre"])}</summary>\n<p>{txt(note["intro"])}</p>\n'
+        for i, x in enumerate(note["regles"], 1):
+            h += f'<div class="section-title">Règle {i}</div>\n<p class="regle-texte">{txt(x["regle"])}</p>\n'
+            if x.get("erreur"):
+                h += f'<p class="regle-erreur"><span class="regle-etiquette">Erreur</span>{txt(x["erreur"])}</p>\n'
+            if x.get("correction"):
+                h += f'<p class="regle-correction"><span class="regle-etiquette">{"Correction" if x.get("erreur") else "Exemple"}</span>{txt(x["correction"])}</p>\n'
+        ex = note.get("exemple")
+        if ex:
+            h += f'<div class="section-title">{txt(ex["titre"])}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
+            for mot, t in ex["etapes"]:
+                h += f'<li><a href="#{mot}"><em>{mot.lower()}</em></a> : {txt(t)}</li>\n'
+            h += f'</ol>\n<p>{txt(ex["resultat"])}</p>\n'
+        h += '</details>\n'
+    return h + '</div>\n'
 
 
 def generate_html(entries, types_criteres, template):
