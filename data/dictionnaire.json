@@ -12606,6 +12606,15 @@
               "ea": "Rien ne doit se passer, pourtant il reste."
             }
           ]
+        },
+        {
+          "quasibloc": "(Y ÊTRE) Y SE PASSER",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il y a une fête, donc elle se passe."
+            }
+          ]
         }
       ]
     },
@@ -12616,8 +12625,7 @@
       "passé composé": "s'est passé",
       "subjonctif": "se passe",
       "infinitif": "se passer"
-    },
-    "est_un": "ÊTRE"
+    }
   },
   {
     "headword": "SE PRODUIRE",
@@ -15381,10 +15389,23 @@
               "remplie_par": "le livre"
             }
           }
+        },
+        {
+          "quasibloc": "Y ÊTRE (Y SE PASSER)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il y a une fête, donc elle se passe."
+            },
+            {
+              "phrase": "",
+              "ea": "Il y a une fête, pourtant elle ne se passe pas."
+            }
+          ]
         }
       ]
     },
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "est",
       "imparfait": "était",
