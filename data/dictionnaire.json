@@ -8504,15 +8504,15 @@
     "signification": {
       "interne": [
         {
-          "aspect": "PERF (W SE PASSER) PT Y SE PASSER",
+          "aspect": "PERF (Y' ÊTRE) PT Y'' ÊTRE",
           "exemples": [
             {
               "phrase": "J'ai acheté un nouveau livre sur la linguistique.",
               "ea": "J'avais déjà un livre sur la linguistique, pourtant j'ai acheté un autre livre sur la linguistique."
             }
           ],
-          "fondateur1": "SE PASSER",
-          "fondateur2": "SE PASSER",
+          "fondateur1": "ÊTRE",
+          "fondateur2": "ÊTRE",
           "criteres": [],
           "square_value": null,
           "categorie": "adjectif",
@@ -8525,13 +8525,14 @@
               "exemple": "un nouveau livre",
               "remplie_par": "le livre"
             }
-          }
+          },
+          "note": "Y' et Y'' sont deux exemplaires du même type : il y en avait déjà un, pourtant il y en a un autre. APPARAÎTRE parle d'un seul et même Y."
         }
       ],
       "externe": []
     },
     "template_syntaxique": "Y ÊTRE NOUVEAU",
-    "updated": "2026-12-27"
+    "updated": "2026-12-30"
   },
   {
     "headword": "NÉCESSAIRE",
@@ -12608,14 +12609,15 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "se passe",
       "imparfait": "se passait",
       "passé composé": "s'est passé",
       "subjonctif": "se passe",
       "infinitif": "se passer"
-    }
+    },
+    "est_un": "ÊTRE"
   },
   {
     "headword": "SE PRODUIRE",
