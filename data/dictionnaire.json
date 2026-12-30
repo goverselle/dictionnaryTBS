@@ -5876,12 +5876,39 @@
             "X": "celui qui cuisine",
             "Z": "celui qui mange"
           }
+        },
+        {
+          "aspect": "X AVOIR *Y* DC X POUVOIR MANGER Y",
+          "exemples": [
+            {
+              "phrase": "Paul a un gâteau.",
+              "ea": "Paul a un gâteau, donc il peut le manger (hérité de NOURRITURE)."
+            }
+          ],
+          "fondateur1": "AVOIR",
+          "fondateur2": "POUVOIR MANGER",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « gâteau »",
+              "exemple": "Paul a un gâteau",
+              "remplie_par": "le gâteau"
+            }
+          }
         }
       ],
       "externe": []
     },
     "updated": "2026-12-30",
-    "herite": "PLAT",
+    "herite": [
+      "PLAT",
+      "NOURRITURE"
+    ],
     "genre": "m",
     "herite_quasibloc": {
       "de": "ÊTRE",

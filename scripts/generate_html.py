@@ -931,7 +931,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                          f'{_affiche(tete)}{facon[len(tete):]}</span>' if tete else facon) + '</div>\n')
             if entry.get("herite"):
                 html += '<div class="section-title">Hérite de</div>\n'
-                html += f'<div class="fondateur-de">{_lien(entry["herite"])}</div>\n'
+                html += f'<div class="fondateur-de">{" · ".join(_lien(h) for h in ([entry["herite"]] if isinstance(entry["herite"], str) else entry["herite"]))}</div>\n'
             if entry.get("pas_facon_de"):
                 html += '<div class="section-title">N’est pas une façon de</div>\n'
                 html += '<div class="fondateur-de">' + " · ".join(_lien(v) for v in entry["pas_facon_de"]) + '</div>\n'
