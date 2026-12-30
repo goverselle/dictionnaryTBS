@@ -819,15 +819,15 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X AVANCER VERS Y DC X ÊTRE À Y",
+          "aspect": "X AVANCER VERS Y DC X AVOIR Y",
           "exemples": [
             {
-              "phrase": "Elle a atteint le sommet.",
-              "ea": "Elle a avancé vers le sommet, donc elle y est."
+              "phrase": "Pierre a atteint le niveau A2.",
+              "ea": "Pierre a avancé vers le niveau A2, donc il a le niveau A2."
             }
           ],
           "fondateur1": "AVANCER",
-          "fondateur2": "ÊTRE",
+          "fondateur2": "AVOIR",
           "criteres": [],
           "square_value": null,
           "categorie": "verbe",
@@ -837,8 +837,8 @@
           "cellules_exemples": {
             "X": {
               "designe": "celui qui atteint quelque chose",
-              "exemple": "elle a atteint le sommet",
-              "remplie_par": "elle"
+              "exemple": "Pierre a atteint le niveau A2",
+              "remplie_par": "Pierre"
             }
           }
         }
