@@ -200,6 +200,28 @@ def render_aspect_formula(item, hw):
     return f'<div class="formula"{same}>{inner}</div>'
 
 
+def _render_presuppose(entry):
+    """L'aspect hérité par tous les noms : dire Y présuppose que Y est (quasi-bloc marqué presuppose = "tous les noms", dans ÊTRE)."""
+    if not any(a.get("categorie") == "nom" for a in entry["signification"].get("interne") or []):
+        return ""
+    mot = re.sub(r"\s*\(.*", "", entry["headword"].lower())
+    nom = (entry.get("herite_quasibloc") or {}).get("nom") or (
+        "l'" + mot if mot[0] in "aeiouyhéèêâîôû" else ("la " if entry.get("genre") == "f" else "le ") + mot)
+    html = ""
+    for parent, e in _ENTRIES_BY_HW.items():
+        for q in e.get("signification", {}).get("externe", []):
+            if q.get("presuppose") != "tous les noms":
+                continue
+            aspect = re.sub(r"^(.*) \((.*)\)$", r"\1 DC \2", q["quasibloc"])
+            verbe = "existent" if nom.startswith("les ") else "existe"
+            item = {**q, "cellules_exemples": {"Y": {"designe": f"ce que désigne « {mot} »", "exemple": f"on dit « {nom} »", "remplie_par": nom}}}
+            html += ('<div class="section-title">Aspect hérité</div>\n<div class="quasibloc">\n'
+                     f'<div class="fondateurs">Hérité de : <span class="tree-label tree-label--entry" data-entry="{parent}">{_affiche(parent)}</span>, comme tous les noms</div>\n'
+                     f'<div class="formula">{render_cells(aspect, item, entry["headword"])}</div>\n'
+                     f'<div class="exemple"><span class="ea">{nom[0].upper() + nom[1:]} {verbe}, donc on dit « {nom} ».</span></div>\n</div>\n')
+    return html
+
+
 def _render_qb_herite(entry):
     """« Quasi-bloc hérité » : le nom remplit le Y du quasi-bloc de son parent
     (champ herite_quasibloc = {"de": "ÊTRE", "nom": "le livre"})."""
@@ -208,7 +230,7 @@ def _render_qb_herite(entry):
         return ""
     parent, nom = h["de"], h["nom"]
     qbs = [q for q in _ENTRIES_BY_HW.get(parent, {}).get("signification", {}).get("externe", [])
-           if q.get("categorie") == "nom" and q.get("cellules")]
+           if q.get("categorie") == "nom" and q.get("cellules") and not q.get("presuppose")]
     if nom.startswith("les "):
         pron, verbe = "les", "existent"
     else:
@@ -1022,6 +1044,7 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
                 html += '</div></div>\n'
 
             # Quasi-bloc hérité (noms qu'on peut voir) : lu dans l'entrée parente, jamais recopié
+            html += _render_presuppose(entry)
             html += _render_qb_herite(entry)
             html += _render_herite_precise(entry)
 

@@ -3567,6 +3567,30 @@
               "ea": "Il dit « je le promets », pourtant il ne fait pas de promesse."
             }
           ]
+        },
+        {
+          "quasibloc": "(*Y* ÊTRE) X DIRE *Y*",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le livre existe, donc on dit « le livre »."
+            },
+            {
+              "phrase": "",
+              "ea": "Le livre n'existe pas, pourtant on dit « le livre »."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que désigne le nom",
+              "exemple": "on dit « le livre »",
+              "remplie_par": "le livre"
+            }
+          }
         }
       ]
     },
@@ -15367,20 +15391,6 @@
           ]
         },
         {
-          "quasibloc": "PERF (Y ÊTRE) (Y ÊTRE)",
-          "presuppose": "tous les noms",
-          "exemples": [
-            {
-              "phrase": "",
-              "ea": "Il y a eu un livre, donc il y a un livre."
-            },
-            {
-              "phrase": "",
-              "ea": "Il y a eu un livre, pourtant il n'y a pas de livre."
-            }
-          ]
-        },
-        {
           "quasibloc": "*Y* ÊTRE (X VOIR *Y*)",
           "exemples": [
             {
@@ -15416,6 +15426,31 @@
               "ea": "Il y a une fête, pourtant elle ne se passe pas."
             }
           ]
+        },
+        {
+          "quasibloc": "*Y* ÊTRE (X DIRE *Y*)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Le livre existe, donc on dit « le livre »."
+            },
+            {
+              "phrase": "",
+              "ea": "Le livre existe, pourtant on ne dit pas « le livre »."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que désigne le nom",
+              "exemple": "on dit « le livre »",
+              "remplie_par": "le livre"
+            }
+          },
+          "presuppose": "tous les noms"
         }
       ]
     },
