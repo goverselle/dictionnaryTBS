@@ -54,9 +54,13 @@
           [
             "LIVRE",
             "hérite de `X AVOIR Y (X POUVOIR FAIRE W)` et le précise : `X AVOIR Y (X POUVOIR LIRE Y)`"
+          ],
+          [
+            "LIVRE",
+            "son deuxième aspect, `X LIRE Y DC X APPRENDRE W`"
           ]
         ],
-        "resultat": "*utiliser* et *livre* relient tous les deux *avoir* et *faire*. Pour un livre, *faire*, c’est *lire*. Se servir d’un livre, c’est donc le lire : `X LIRE LIVRE DC X AVOIR W`. Quelqu’un lit le livre, donc il a quelque chose."
+        "resultat": "*utiliser* et *livre* relient tous les deux *avoir* et *faire*. Pour un livre, *faire*, c’est *lire*. Se servir d’un livre, c’est donc le lire : `X LIRE LIVRE DC X AVOIR W`. *livre* dit aussi ce qu’on obtient en lisant : *avoir* devient *apprendre*, `X LIRE LIVRE DC X APPRENDRE W`. Quelqu’un lit le livre, donc il apprend quelque chose."
       }
     }
   ]

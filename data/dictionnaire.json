@@ -504,8 +504,15 @@
     },
     "nb": "Négation métalinguistique : « Tu ne m'as rien appris, je le savais déjà. »",
     "template_syntaxique": "X APPRENDRE Y",
-    "updated": "2026-12-28T17:30",
-    "est_un": "FAIRE"
+    "updated": "2026-12-30",
+    "est_un": "FAIRE",
+    "formes": {
+      "présent": "apprend",
+      "imparfait": "apprenait",
+      "passé composé": "a appris",
+      "subjonctif": "apprenne",
+      "infinitif": "apprendre"
+    }
   },
   {
     "headword": "APPUYER",
@@ -7333,11 +7340,39 @@
             "X": "l'auteur",
             "Z": "le lecteur"
           }
+        },
+        {
+          "aspect": "X LIRE *Y* DC X APPRENDRE W",
+          "fondateur1": "LIRE",
+          "fondateur2": "APPRENDRE",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un livre.",
+              "ea": "On lit le livre, donc on apprend quelque chose."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « livre » : ce qu'on lit et qui apprend quelque chose",
+              "exemple": "un livre",
+              "remplie_par": "le livre"
+            }
+          },
+          "note": "X = le lecteur. C'est l'utilité du livre : quand on le lit, on apprend quelque chose.",
+          "roles": {
+            "X": "le lecteur"
+          }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "genre": "m",
     "herite_quasibloc": {
       "de": "ÊTRE",
