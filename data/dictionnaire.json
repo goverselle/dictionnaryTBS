@@ -3538,15 +3538,17 @@
         }
       ]
     },
-    "updated": "2026-12-28T16:29",
-    "est_un": "FAIRE Y",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "dit",
       "imparfait": "disait",
       "passé composé": "a dit",
       "subjonctif": "dise",
       "infinitif": "dire"
-    }
+    },
+    "pas_facon_de": [
+      "FAIRE"
+    ]
   },
   {
     "headword": "DISPARAÎTRE",
@@ -13981,13 +13983,14 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "est_un": "ÊTRE (NOM)",
     "genre": "m",
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "le témoin"
-    }
+    },
+    "nom_de": "TÉMOIGNER"
   },
   {
     "headword": "UN",

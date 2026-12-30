@@ -62,6 +62,17 @@
         ],
         "resultat": "*utiliser* et *livre* relient tous les deux *avoir* et *faire*. Pour un livre, *faire*, c’est *lire*. Se servir d’un livre, c’est donc le lire : `X LIRE LIVRE DC X AVOIR W`. *livre* dit aussi ce qu’on obtient en lisant : *avoir* devient *apprendre*, `X LIRE LIVRE DC X APPRENDRE W`. Quelqu’un lit le livre, donc il apprend quelque chose."
       }
+    },
+    {
+      "titre": "*dire* et *faire*",
+      "intro": "Comment savoir si un verbe est une façon de *faire*.",
+      "regles": [
+        {
+          "regle": "Un verbe est une façon de *faire* si *faire* peut le **reprendre**.",
+          "erreur": "*dire* était noté comme une façon de *faire*. Or *faire* ne reprend pas *dire*.",
+          "correction": "Le lien est retiré. *apprendre* le garde : « Il voulait apprendre le russe, et il l’a fait. »"
+        }
+      ]
     }
   ]
 }
