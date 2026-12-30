@@ -223,50 +223,6 @@
     }
   },
   {
-    "headword": "ANCIEN",
-    "letter": "A",
-    "signification": {
-      "interne": [
-        {
-          "aspect": "Y ÊTRE VIEUX PT Y ÊTRE BEAU",
-          "exemples": [
-            {
-              "phrase": "Un meuble ancien.",
-              "ea": "Ce meuble est vieux, pourtant il est beau."
-            },
-            {
-              "phrase": "Les temps anciens.",
-              "ea": "Ces temps sont vieux, pourtant ils sont beaux."
-            }
-          ],
-          "fondateur1": "ÊTRE VIEUX",
-          "fondateur2": "ÊTRE BEAU",
-          "criteres": [
-            {
-              "type": 5,
-              "texte": "Aspect transgressif : la doxa veut que ce qui est vieux ne soit pas beau, pourtant ANCIEN dit que c'est beau."
-            }
-          ],
-          "square_value": null,
-          "categorie": "adjectif",
-          "cellules": [
-            "Y"
-          ],
-          "cellules_exemples": {
-            "Y": {
-              "designe": "ce qui est ancien",
-              "exemple": "un meuble ancien",
-              "remplie_par": "le meuble"
-            }
-          }
-        }
-      ],
-      "externe": []
-    },
-    "template_syntaxique": "Y ÊTRE ANCIEN",
-    "updated": "2026-12-27"
-  },
-  {
     "headword": "ANONYME",
     "letter": "A",
     "template_syntaxique": "",
