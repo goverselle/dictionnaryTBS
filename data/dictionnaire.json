@@ -817,7 +817,32 @@
     "letter": "A",
     "template_syntaxique": "",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "X AVANCER VERS Y DC X ÊTRE À Y",
+          "exemples": [
+            {
+              "phrase": "Elle a atteint le sommet.",
+              "ea": "Elle a avancé vers le sommet, donc elle y est."
+            }
+          ],
+          "fondateur1": "AVANCER",
+          "fondateur2": "ÊTRE",
+          "criteres": [],
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui atteint quelque chose",
+              "exemple": "elle a atteint le sommet",
+              "remplie_par": "elle"
+            }
+          }
+        }
+      ],
       "externe": [
         {
           "quasibloc": "(X FAIRE UN EFFORT) X ATTEINDRE Y",
@@ -847,7 +872,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T23:45",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "atteint",
       "imparfait": "atteignait",
@@ -10102,8 +10127,18 @@
     },
     "nb": "PRIX et COÛTER ont le même aspect différencié par l'application : Y (ce qui coûte), W (le prix).",
     "template_syntaxique": "W ÊTRE LE PRIX DE Y",
-    "updated": "2026-12-28T23:45",
-    "genre": "m"
+    "updated": "2026-12-30",
+    "genre": "m",
+    "herite_precise": [
+      {
+        "de": "FAIRE UN EFFORT",
+        "general": "X FAIRE UN EFFORT (X ATTEINDRE Y)",
+        "nom": "le prix",
+        "avant": "Quelqu'un fait un effort",
+        "donc": "il atteint le prix",
+        "pourtant": "il n'atteint pas le prix"
+      }
+    ]
   },
   {
     "headword": "PROBABLE",
