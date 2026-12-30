@@ -3535,6 +3535,19 @@
               "ea": "Il ne veut pas le faire, pourtant il dit « je le fais »."
             }
           ]
+        },
+        {
+          "quasibloc": "X DIRE Y (X FAIRE W)",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il dit « je le promets », donc il fait une promesse."
+            },
+            {
+              "phrase": "",
+              "ea": "Il dit « je le promets », pourtant il ne fait pas de promesse."
+            }
+          ]
         }
       ]
     },
@@ -5198,10 +5211,23 @@
               "ea": "Il peut le faire, pourtant il ne le fait pas."
             }
           ]
+        },
+        {
+          "quasibloc": "(X DIRE Y) X FAIRE W",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il dit « je le promets », donc il fait une promesse."
+            },
+            {
+              "phrase": "",
+              "ea": "Il ne dit pas « je le promets », pourtant il fait une promesse."
+            }
+          ]
         }
       ]
     },
-    "updated": "2026-12-28T11:39",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "fait",
       "imparfait": "faisait",
