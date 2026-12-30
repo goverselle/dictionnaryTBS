@@ -1168,15 +1168,15 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR BESOIN DE W (X DEVOIR AVOIR Y)",
+          "quasibloc": "X AVOIR BESOIN DE FAIRE W (X DEVOIR AVOIR Y)",
           "exemples": [
             {
               "phrase": "",
-              "ea": "Il a besoin de cette voiture, donc il doit avoir de l'argent."
+              "ea": "Il a besoin de faire ce voyage, donc il doit avoir de l'argent."
             },
             {
               "phrase": "",
-              "ea": "Il a besoin de cette voiture, pourtant il ne doit pas avoir d'argent."
+              "ea": "Il a besoin de faire ce voyage, pourtant il ne doit pas avoir d'argent."
             }
           ]
         },
@@ -1402,7 +1402,7 @@
       ]
     },
     "nb": "Primitif sémantique. Non décomposable.",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "formes": {
       "présent": "a",
       "imparfait": "avait",
@@ -1646,15 +1646,15 @@
           ]
         },
         {
-          "quasibloc": "X AVOIR BESOIN DE W (X DEVOIR AVOIR Y)",
+          "quasibloc": "X AVOIR BESOIN DE FAIRE W (X DEVOIR AVOIR Y)",
           "exemples": [
             {
               "phrase": "",
-              "ea": "Il a besoin de cette voiture, donc il doit avoir de l'argent."
+              "ea": "Il a besoin de faire ce voyage, donc il doit avoir de l'argent."
             },
             {
               "phrase": "",
-              "ea": "Il a besoin de cette voiture, pourtant il ne doit pas avoir d'argent."
+              "ea": "Il a besoin de faire ce voyage, pourtant il ne doit pas avoir d'argent."
             }
           ]
         },
@@ -1699,7 +1699,7 @@
         }
       ]
     },
-    "updated": "2026-12-28T11:39"
+    "updated": "2026-12-30"
   },
   {
     "headword": "BLASÉ",
@@ -8425,7 +8425,7 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X AVOIR BESOIN DE W DC X DEVOIR AVOIR *Y*",
+          "aspect": "X AVOIR BESOIN DE FAIRE W DC X DEVOIR AVOIR *Y*",
           "exemples": [
             {
               "phrase": "Tu as le temps nécessaire pour finir la tâche.",
@@ -8436,12 +8436,12 @@
               "ea": "Tu as besoin de faire le voyage, donc tu dois avoir l'argent."
             }
           ],
-          "fondateur1": "AVOIR BESOIN",
+          "fondateur1": "AVOIR BESOIN DE FAIRE",
           "fondateur2": "DEVOIR AVOIR",
           "criteres": [
             {
               "type": 4,
-              "texte": "Lien doxal : avoir besoin de quelque chose implique devoir avoir les moyens."
+              "texte": "Lien doxal : avoir besoin de faire quelque chose implique devoir avoir les moyens."
             }
           ],
           "square_value": null,
@@ -8476,7 +8476,7 @@
     },
     "nb": "Quasi-bloc externe doxal : ce qui est nécessaire ne coûte pas beaucoup (NEG Z COÛTER BEAUCOUP). C'est le chaînon manquant pour l'échelle PAUVRE/CHER/GRATUIT : si X NEG POUVOIR AVOIR le nécessaire — et que le nécessaire NEG COÛTER BEAUCOUP —, alors a fortiori NEG POUVOIR AVOIR ce qui COÛTE BEAUCOUP (CHER). GRATUIT (NEG COÛTER) reste en dessous du nécessaire, donc non bloqué. Échelle : GRATUIT < NÉCESSAIRE/BON MARCHÉ < CHER.",
     "template_syntaxique": "Y ÊTRE NÉCESSAIRE POUR W",
-    "updated": "2026-12-28T11:38"
+    "updated": "2026-12-30"
   },
   {
     "headword": "NÉGLIGER",
