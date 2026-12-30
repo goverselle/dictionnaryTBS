@@ -15367,6 +15367,20 @@
           ]
         },
         {
+          "quasibloc": "PERF (Y ÊTRE) (Y ÊTRE)",
+          "presuppose": "tous les noms",
+          "exemples": [
+            {
+              "phrase": "",
+              "ea": "Il y a eu un livre, donc il y a un livre."
+            },
+            {
+              "phrase": "",
+              "ea": "Il y a eu un livre, pourtant il n'y a pas de livre."
+            }
+          ]
+        },
+        {
           "quasibloc": "*Y* ÊTRE (X VOIR *Y*)",
           "exemples": [
             {
