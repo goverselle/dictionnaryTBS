@@ -15138,15 +15138,15 @@
   {
     "headword": "ÉGAL",
     "letter": "É",
-    "template_syntaxique": "",
+    "template_syntaxique": "X ÊTRE ÉGAL À Z",
     "signification": {
       "interne": [
         {
           "aspect": "X PARTAGER Y AVEC Z DC X ÊTRE MÊME QUE Z",
           "exemples": [
             {
-              "phrase": "Nous sommes égaux en droit.",
-              "ea": "Nous partageons la citoyenneté, donc nous avons les mêmes droits."
+              "phrase": "Pierre est égal à Georges.",
+              "ea": "Pierre partage la citoyenneté avec Georges, donc il est égal à Georges."
             }
           ],
           "fondateur1": "PARTAGER",
@@ -15155,20 +15155,31 @@
           "square_value": null,
           "categorie": "adjectif",
           "cellules": [
-            "Y"
+            "X",
+            "Z"
           ],
           "cellules_exemples": {
-            "Y": {
-              "designe": "ce qui est égal",
-              "exemple": "des droits égaux",
-              "remplie_par": "les droits"
+            "X": {
+              "designe": "celui qui est égal à Z",
+              "exemple": "Pierre est égal à Georges",
+              "remplie_par": "Pierre"
+            },
+            "Z": {
+              "designe": "celui à qui X est égal",
+              "exemple": "Pierre est égal à Georges",
+              "remplie_par": "Georges"
             }
-          }
+          },
+          "note": "Au sens humain : X et Z sont égaux. Y est ce qu'ils partagent.",
+          "priorite": [
+            "X",
+            "Z"
+          ]
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   {
     "headword": "ÉLÉGANT",
