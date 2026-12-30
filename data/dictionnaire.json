@@ -2278,27 +2278,27 @@
     "signification": {
       "interne": [
         {
-          "aspect": "*X* ÊTRE PT NEG *X* VOULOIR FAIRE Y",
+          "aspect": "*Y* ÊTRE DC NEG *Y* FAIRE",
           "fondateur1": "ÊTRE",
-          "fondateur2": "VOULOIR FAIRE",
+          "fondateur2": "FAIRE",
           "criteres": [],
           "square_value": null,
           "exemples": [
             {
-              "phrase": "Une chose.",
-              "ea": "La table est, pourtant elle ne veut rien faire."
+              "phrase": "La table est une chose.",
+              "ea": "La table existe, donc elle ne fait rien."
             }
           ],
           "categorie": "nom",
           "cellules": [
-            "X"
+            "Y"
           ],
           "cellules_exemples": {
-            "X": {
+            "Y": {
               "designe": "la chose elle-même",
               "exemple": "la table est une chose",
               "remplie_par": "la table",
-              "explication": "X est la chose elle-même : ce qui est, mais ne veut rien faire."
+              "explication": "Y est la chose elle-même : ce qui existe et ne fait rien."
             }
           }
         }
