@@ -2966,6 +2966,25 @@
     "est_un": "FAIRE"
   },
   {
+    "headword": "CUISINER",
+    "letter": "C",
+    "template_syntaxique": "X CUISINER Y",
+    "categorie": "verbe",
+    "signification": {
+      "interne": [],
+      "externe": []
+    },
+    "updated": "2026-12-30",
+    "est_un": "FAIRE Y",
+    "formes": {
+      "présent": "cuisine",
+      "imparfait": "cuisinait",
+      "passé composé": "a cuisiné",
+      "subjonctif": "cuisine",
+      "infinitif": "cuisiner"
+    }
+  },
+  {
     "headword": "CURIEUX",
     "letter": "C",
     "signification": {
@@ -5830,17 +5849,17 @@
     "signification": {
       "interne": [
         {
-          "aspect": "X AVOIR *Y* DC X POUVOIR MANGER Y",
-          "exemples": [
-            {
-              "phrase": "Paul a un gâteau.",
-              "ea": "Paul a un gâteau, donc il peut le manger (hérité de NOURRITURE)."
-            }
-          ],
-          "fondateur1": "AVOIR",
+          "aspect": "PERF (X CUISINER *Y*) DC Z POUVOIR MANGER *Y*",
+          "fondateur1": "CUISINER",
           "fondateur2": "POUVOIR MANGER",
           "criteres": [],
           "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un gâteau.",
+              "ea": "Quelqu'un a cuisiné le gâteau, donc on peut le manger (hérité de PLAT)."
+            }
+          ],
           "categorie": "nom",
           "cellules": [
             "Y"
@@ -5848,16 +5867,21 @@
           "cellules_exemples": {
             "Y": {
               "designe": "ce que nomme « gâteau »",
-              "exemple": "Paul a un gâteau",
+              "exemple": "un gâteau",
               "remplie_par": "le gâteau"
             }
+          },
+          "note": "X = celui qui cuisine, Z = celui qui mange.",
+          "roles": {
+            "X": "celui qui cuisine",
+            "Z": "celui qui mange"
           }
         }
       ],
       "externe": []
     },
-    "updated": "2026-12-29",
-    "herite": "NOURRITURE",
+    "updated": "2026-12-30",
+    "herite": "PLAT",
     "genre": "m",
     "herite_quasibloc": {
       "de": "ÊTRE",
@@ -9583,6 +9607,62 @@
     "template_syntaxique": "Z PERSUADER X DE Y",
     "updated": "2026-12-28T17:30",
     "est_un": "FAIRE"
+  },
+  {
+    "headword": "PLAT",
+    "letter": "P",
+    "template_syntaxique": "UN PLAT",
+    "signification": {
+      "interne": [
+        {
+          "aspect": "PERF (X CUISINER *Y*) DC Z POUVOIR MANGER *Y*",
+          "fondateur1": "CUISINER",
+          "fondateur2": "POUVOIR MANGER",
+          "criteres": [],
+          "square_value": null,
+          "exemples": [
+            {
+              "phrase": "Un plat.",
+              "ea": "Quelqu'un a cuisiné le plat, donc on peut le manger."
+            }
+          ],
+          "categorie": "nom",
+          "cellules": [
+            "Y"
+          ],
+          "cellules_exemples": {
+            "Y": {
+              "designe": "ce que nomme « plat » : ce qu'on cuisine et qu'on mange",
+              "exemple": "un plat",
+              "remplie_par": "le plat"
+            }
+          },
+          "note": "X = celui qui cuisine, Z = celui qui mange.",
+          "roles": {
+            "X": "celui qui cuisine",
+            "Z": "celui qui mange"
+          }
+        }
+      ],
+      "externe": []
+    },
+    "updated": "2026-12-30",
+    "genre": "m",
+    "herite_quasibloc": {
+      "de": "ÊTRE",
+      "nom": "le plat"
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "un plat",
+        "donc": "il peut le manger",
+        "pourtant": "il ne peut pas le manger",
+        "quasibloc": "X AVOIR Y (X POUVOIR MANGER Y)",
+        "precise": "MANGER"
+      }
+    ]
   },
   {
     "headword": "POMME",
