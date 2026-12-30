@@ -2273,12 +2273,21 @@
       ],
       "externe": []
     },
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "genre": "f",
     "herite_quasibloc": {
       "de": "ÊTRE",
       "nom": "la chose"
-    }
+    },
+    "herite_precise": [
+      {
+        "de": "AVOIR",
+        "general": "X AVOIR Y (X POUVOIR FAIRE W)",
+        "nom": "une chose",
+        "donc": "il peut faire quelque chose",
+        "pourtant": "il ne peut rien faire"
+      }
+    ]
   },
   {
     "headword": "CIRCONSTANCE",
