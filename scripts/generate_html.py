@@ -1086,6 +1086,39 @@ def generate_entries(by_letter, types_criteres, decomp_map, op_map, aspect_index
     return html
 
 
+def generate_regles():
+    """Page « Règles d'analyse » (data/regles.json) : une entrée à part, ouverte par #règles."""
+    path = DATA_DIR / "regles.json"
+    if not path.exists():
+        return ""
+    with open(path, encoding="utf-8") as f:
+        r = json.load(f)
+
+    def txt(t):
+        out = []
+        t = t.replace("« ", "«\u00a0").replace(" »", "\u00a0»").replace(" :", "\u00a0:")
+        for k, part in enumerate(t.split("`")):
+            if k % 2:
+                out.append(f'<span class="formula">{colorize_formula(part)}</span>')
+            else:
+                part = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", part)
+                out.append(re.sub(r"\*([^*]+)\*", r"<em>\1</em>", part))
+        return "".join(out)
+
+    h = f'<div class="entry regles" id="entry-règles">\n<h2 class="headword">{r["titre"]}</h2>\n<p>{txt(r["intro"])}</p>\n'
+    for i, x in enumerate(r["regles"], 1):
+        h += f'<div class="section-title">Règle {i}</div>\n<p class="regle-texte">{txt(x["regle"])}</p>\n'
+        if x.get("erreur"):
+            h += f'<p class="regle-erreur"><span class="regle-etiquette">Erreur</span>{txt(x["erreur"])}</p>\n'
+        if x.get("correction"):
+            h += f'<p class="regle-correction"><span class="regle-etiquette">{"Correction" if x.get("erreur") else "Exemple"}</span>{txt(x["correction"])}</p>\n'
+    ex = r["exemple"]
+    h += f'<div class="section-title">{ex["titre"]}</div>\n<p>{txt(ex["intro"])}</p>\n<ol class="regle-etapes">\n'
+    for mot, t in ex["etapes"]:
+        h += f'<li><a href="#{mot}">{mot}</a> : {txt(t)}</li>\n'
+    return h + f'</ol>\n<p>{txt(ex["resultat"])}</p>\n</div>\n'
+
+
 def generate_html(entries, types_criteres, template):
     # Trier par headword
     sorted_entries = sorted(entries, key=lambda e: e["headword"].lower())
@@ -1134,6 +1167,7 @@ def generate_html(entries, types_criteres, template):
     html = html.replace("{{BLOCS_COUNT}}", str(len(by_bloc)))
     build_same_aspect_index(entries)
     html = html.replace("{{CAT_FILTERS}}", generate_cat_filters(sorted_entries))
+    html = html.replace("{{REGLES}}", generate_regles())
     html = html.replace("{{SIDEBAR}}", generate_sidebar(by_letter))
     html = html.replace("{{SIDEBAR_LETTERS}}", generate_toc_letters(by_letter))
     decomp_map = _build_decomp_map(entries)

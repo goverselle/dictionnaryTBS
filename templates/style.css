@@ -1912,3 +1912,15 @@ html, body {
 
 .heritage-note { font-size: 0.65rem; color: var(--fg-dim); font-style: italic; margin-top: 0.3rem; }
 
+
+/* Page « Règles d'analyse » */
+.regles-lien { margin-left: auto; align-self: center; font-size: 0.75rem; font-weight: 600; color: inherit; }
+.regles p { margin: 0.5rem 0; line-height: 1.6; max-width: 46rem; }
+.regles .section-title { margin-top: 1.6rem; }
+.regle-texte { font-size: 1.05em; }
+.regle-erreur, .regle-correction { padding-left: 0.8rem; border-left: 3px solid #c0392b; }
+.regle-correction { border-left-color: #3a7d2c; }
+.regle-etiquette { display: block; font-size: 0.7rem; font-weight: 700; color: #c0392b; }
+.regle-correction > .regle-etiquette { color: #3a7d2c; }
+.regles a { color: inherit; }
+.regle-etapes { margin: 0.5rem 0 0.5rem 1.4rem; line-height: 1.8; }

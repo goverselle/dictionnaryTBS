@@ -28,6 +28,7 @@
                 <button class="filter-btn" data-filter="normatif">DC</button>
                 <button class="filter-btn" data-filter="transgressif">PT</button>
                 <button class="filter-btn" data-filter="paradoxal">Paradoxal</button>
+                <a class="regles-lien" id="regles-lien" href="#règles">Règles</a>
             </div>
 
             <div class="sb-catfilters">
@@ -63,6 +64,7 @@
                     </div>
                 </div>
             </div>
+            {{REGLES}}
             {{ENTRIES}}
         </main>
     </div>
@@ -370,6 +372,18 @@
                 history.replaceState({ hw: initialHw }, '', location.hash);
             }
         }
+
+        // Page des règles d'analyse, et ses liens vers les mots
+        document.getElementById('regles-lien').addEventListener('click', function (e) {
+            e.preventDefault();
+            showEntry('règles', null);
+        });
+        document.querySelectorAll('.regles a[href^="#"]').forEach(function (a) {
+            a.addEventListener('click', function (e) {
+                e.preventDefault();
+                showEntry(decodeURIComponent(this.getAttribute('href').slice(1)), null);
+            });
+        });
 
         // Recherche filtrée (utilise applyFilters qui combine recherche + filtre)
         searchInput.addEventListener('input', function () {

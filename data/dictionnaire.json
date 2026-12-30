@@ -12564,9 +12564,43 @@
   {
     "headword": "SE SERVIR",
     "letter": "S",
-    "template_syntaxique": "",
+    "template_syntaxique": "X SE SERVIR DE Y",
     "signification": {
-      "interne": [],
+      "interne": [
+        {
+          "aspect": "X VOULOIR AVOIR W DC X UTILISER Y",
+          "exemples": [
+            {
+              "phrase": "Il se sert de son téléphone.",
+              "ea": "Il veut avoir les nouvelles, donc il utilise son téléphone."
+            },
+            {
+              "phrase": "Il ne se sert pas de son téléphone.",
+              "ea": "Il veut avoir les nouvelles, pourtant il n'utilise pas son téléphone."
+            }
+          ],
+          "fondateur1": "VOULOIR AVOIR",
+          "fondateur2": "UTILISER",
+          "criteres": [
+            {
+              "type": 4,
+              "texte": "Aspect doxal : SE SERVIR ajoute un but à UTILISER. On utilise Y pour avoir W. Ce qu'on obtient n'est pas dans le mot : on peut s'en servir et ne rien obtenir (INUTILE)."
+            }
+          ],
+          "square_value": null,
+          "categorie": "verbe",
+          "cellules": [
+            "X"
+          ],
+          "cellules_exemples": {
+            "X": {
+              "designe": "celui qui se sert de quelque chose",
+              "exemple": "Pierre se sert de son téléphone",
+              "remplie_par": "Pierre"
+            }
+          }
+        }
+      ],
       "externe": [
         {
           "quasibloc": "X SE SERVIR DE Y (X AVOIR W)",
@@ -12583,7 +12617,7 @@
         }
       ]
     },
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "est_un": "UTILISER",
     "formes": {
       "présent": "se sert",
