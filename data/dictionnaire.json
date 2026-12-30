@@ -10120,7 +10120,8 @@
               "exemple": "le prix de ce manteau est 200 euros",
               "remplie_par": "200 euros"
             }
-          }
+          },
+          "note": "On atteint W (la somme), mais on a Y (la chose) : on avance jusqu'au prix, donc on a le manteau. Pour un niveau ou une cible, ce qu'on atteint et ce qu'on a sont la même chose."
         }
       ],
       "externe": []
